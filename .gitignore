@@ -9,3 +9,4 @@ coverage/
 .aistudio/
 .antigravity/
 *.tsbuildinfo
+firebase-applet-config.json
