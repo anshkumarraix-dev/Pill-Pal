@@ -1,0 +1,53 @@
+name: Vercel Prebuilt Deploy
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+env:
+  VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+  VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
+  VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+
+jobs:
+  deploy:
+    # Enable automatic CLI deploys by setting repository variable VERCEL_CLI_DEPLOY=true
+    # (or trigger manually via workflow_dispatch) after adding VERCEL_TOKEN, VERCEL_ORG_ID, and VERCEL_PROJECT_ID secrets.
+    if: github.event_name == 'workflow_dispatch' || vars.VERCEL_CLI_DEPLOY == 'true'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Install Vercel CLI (pinned)
+        run: npm install --global vercel@41.4.1
+
+      - name: Pull Vercel environment (Preview)
+        if: github.ref != 'refs/heads/main'
+        run: vercel pull --yes --environment=preview
+
+      - name: Build project artifacts (Preview)
+        if: github.ref != 'refs/heads/main'
+        run: vercel build --yes
+
+      - name: Deploy preview to Vercel
+        if: github.ref != 'refs/heads/main'
+        run: vercel deploy --prebuilt --yes
+
+      - name: Pull Vercel environment (Production)
+        if: github.ref == 'refs/heads/main'
+        run: vercel pull --yes --environment=production
+
+      - name: Build project artifacts (Production)
+        if: github.ref == 'refs/heads/main'
+        run: vercel build --prod --yes
+
+      - name: Deploy production to Vercel
+        if: github.ref == 'refs/heads/main'
+        run: vercel deploy --prebuilt --prod --yes
