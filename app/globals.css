@@ -1,0 +1,672 @@
+@import "tailwindcss";
+
+:root {
+  /* Modern Clinic colour palette */
+  --bg: #F3F9F8;
+  --surface: #FFFFFF;
+  --surface-tint: #E3F4F2;
+  --border: #CFE2DF;
+  --border-strong: #9FC2BD;
+  --ink: #0B1F24;
+  --muted: #3F5A60;
+  --primary: #0B6E6E;
+  --primary-hover: #085858;
+  --primary-press: #064646;
+  --primary-soft: #CFEFEA;
+
+  /* Semantic status tokens (always opaque, 2px ink border, icon + word) */
+  --danger-bg: #FDECEC;
+  --danger-ink: #9B1C1C;
+  --caution-bg: #FFF4DB;
+  --caution-ink: #7A4200;
+  --safe-bg: #E7F6EC;
+  --safe-ink: #14532D;
+  --info-bg: #E3F4F2;
+  --info-ink: #064646;
+
+  /* Z-index tokens (use ONLY these) */
+  --z-base: 0;
+  --z-sticky: 20;
+  --z-dropdown: 30;
+  --z-modal: 50;
+  --z-toast: 60;
+
+  /* Radii (concentric: outer 16px - 8px padding = 8px inner; controls 12px) */
+  --r-outer: 16px;
+  --r-inner: 8px;
+  --r-control: 12px;
+
+  /* Typography */
+  --base-font-size: 18px;
+  --display: var(--font-figtree), var(--font-noto-devanagari), var(--font-noto-arabic), Arial, sans-serif;
+  --body: var(--font-public-sans), var(--font-noto-devanagari), var(--font-noto-arabic), Arial, sans-serif;
+  --mono: var(--font-ibm-plex-mono), ui-monospace, monospace;
+
+  /* Motion tokens */
+  --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in: cubic-bezier(0.7, 0, 0.84, 0);
+  --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --d-micro: 140ms;
+  --d-panel: 240ms;
+  --d-max: 400ms;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-tint: var(--surface-tint);
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+  --color-ink: var(--ink);
+  --color-muted: var(--muted);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-press: var(--primary-press);
+  --color-primary-soft: var(--primary-soft);
+  --font-display: var(--display);
+  --font-sans: var(--body);
+  --font-mono: var(--mono);
+}
+
+@layer base {
+  html {
+    font-size: var(--base-font-size, 18px);
+    color: var(--ink);
+    background-color: var(--bg);
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100dvh;
+    background-color: var(--bg);
+    color: var(--ink);
+    font-family: var(--body);
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.55;
+    -webkit-font-smoothing: antialiased;
+    overflow-x: clip;
+  }
+
+  ::selection {
+    background-color: var(--primary-soft);
+    color: var(--ink);
+  }
+
+  /* Universal accessible focus ring: 3px solid --primary with 2px white gap */
+  a:focus-visible,
+  button:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible,
+  [tabindex]:focus-visible {
+    outline: 3px solid var(--primary);
+    outline-offset: 2px;
+    box-shadow: 0 0 0 2px #FFFFFF;
+  }
+}
+
+/* Shared layout container — header, every page, and footer share one exact left edge */
+.clinic-container {
+  width: 100%;
+  max-width: 72rem; /* max-w-6xl */
+  margin-inline: auto;
+  padding-inline: clamp(20px, 4.4vw, 72px);
+}
+
+/* Safe-area insets for sticky header and bottom tab bar */
+.pt-safe {
+  padding-top: env(safe-area-inset-top, 0px);
+}
+
+.pb-safe {
+  padding-bottom: max(4px, env(safe-area-inset-bottom, 0px));
+}
+
+/* Container query utility */
+.clinic-cq {
+  container-type: inline-size;
+}
+
+/* Typography roles */
+.clinic-h1 {
+  font-family: var(--display);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.01em;
+  font-size: clamp(1.78rem, 4.6vw, 3.1rem); /* ~32px to 56px at 18px base, scales with rem */
+  text-wrap: balance;
+  color: var(--ink);
+}
+
+.clinic-h1-inner {
+  font-family: var(--display);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.01em;
+  font-size: clamp(1.55rem, 3.8vw, 2.45rem); /* ~28px to 44px at 18px base */
+  text-wrap: balance;
+  color: var(--ink);
+}
+
+.clinic-h2 {
+  font-family: var(--display);
+  font-weight: 700;
+  line-height: 1.18;
+  font-size: clamp(1.22rem, 2.4vw, 1.56rem); /* ~22px to 28px */
+  text-wrap: balance;
+  color: var(--ink);
+}
+
+.clinic-h3 {
+  font-family: var(--display);
+  font-weight: 700;
+  line-height: 1.25;
+  font-size: 1.12rem;
+  color: var(--ink);
+}
+
+.clinic-body {
+  font-family: var(--body);
+  font-weight: 400;
+  font-size: 1rem;
+  line-height: 1.55;
+  color: var(--ink);
+}
+
+.clinic-muted {
+  font-family: var(--body);
+  font-weight: 400;
+  font-size: max(16px, 0.94rem);
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+.clinic-label {
+  font-family: var(--body);
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  font-size: max(14px, 0.78rem);
+  color: var(--muted);
+}
+
+.clinic-mono {
+  font-family: var(--mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Hindi & Arabic typography overrides: turn OFF uppercase and letter-spacing, line-height 1.7 */
+html[lang="hi"] {
+  --display: var(--font-noto-devanagari), var(--font-figtree), Arial, sans-serif;
+  --body: var(--font-noto-devanagari), var(--font-public-sans), Arial, sans-serif;
+}
+
+html[lang="ar"] {
+  --display: var(--font-noto-arabic), var(--font-figtree), Arial, sans-serif;
+  --body: var(--font-noto-arabic), var(--font-public-sans), Arial, sans-serif;
+}
+
+html[lang="hi"] *,
+html[lang="ar"] * {
+  text-transform: none !important;
+  letter-spacing: normal !important;
+}
+
+html[lang="hi"] body,
+html[lang="ar"] body,
+html[lang="hi"] .clinic-body,
+html[lang="ar"] .clinic-body,
+html[lang="hi"] .clinic-muted,
+html[lang="ar"] .clinic-muted {
+  line-height: 1.7;
+}
+
+html[lang="hi"] .clinic-h1,
+html[lang="ar"] .clinic-h1,
+html[lang="hi"] .clinic-h1-inner,
+html[lang="ar"] .clinic-h1-inner,
+html[lang="hi"] .clinic-h2,
+html[lang="ar"] .clinic-h2 {
+  line-height: 1.35;
+}
+
+/* Interactive controls — distinct hover, focus-visible, tactile press, disabled */
+.btn-primary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 52px;
+  padding-inline: 1.35rem;
+  padding-block: 0.65rem;
+  border-radius: var(--r-control);
+  background-color: var(--primary);
+  color: #FFFFFF;
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 1rem;
+  line-height: 1.2;
+  border: 2px solid var(--primary);
+  cursor: pointer;
+  transition: background-color var(--d-micro) var(--ease-in-out),
+    border-color var(--d-micro) var(--ease-in-out),
+    transform 100ms var(--ease-in-out),
+    opacity var(--d-micro) var(--ease-in-out);
+}
+
+.btn-primary:hover:not(:disabled) {
+  background-color: var(--primary-hover);
+  border-color: var(--primary-hover);
+}
+
+.btn-primary:active:not(:disabled) {
+  background-color: var(--primary-press);
+  border-color: var(--primary-press);
+  transform: scale(0.98);
+}
+
+.btn-primary:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 52px;
+  padding-inline: 1.35rem;
+  padding-block: 0.65rem;
+  border-radius: var(--r-control);
+  background-color: var(--surface);
+  color: var(--primary);
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 1rem;
+  line-height: 1.2;
+  border: 2px solid var(--primary);
+  cursor: pointer;
+  transition: background-color var(--d-micro) var(--ease-in-out),
+    color var(--d-micro) var(--ease-in-out),
+    transform 100ms var(--ease-in-out),
+    opacity var(--d-micro) var(--ease-in-out);
+}
+
+.btn-secondary:hover:not(:disabled) {
+  background-color: var(--primary-soft);
+}
+
+.btn-secondary:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.btn-secondary:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.btn-danger {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  min-height: 48px;
+  padding-inline: 1.2rem;
+  padding-block: 0.55rem;
+  border-radius: var(--r-control);
+  background-color: var(--danger-ink);
+  color: #FFFFFF;
+  font-family: var(--display);
+  font-weight: 700;
+  font-size: 0.95rem;
+  line-height: 1.2;
+  border: 2px solid var(--danger-ink);
+  cursor: pointer;
+  transition: opacity var(--d-micro) var(--ease-in-out),
+    transform 100ms var(--ease-in-out);
+}
+
+.btn-danger:hover:not(:disabled) {
+  opacity: 0.9;
+}
+
+.btn-danger:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.btn-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 48px;
+  color: var(--primary);
+  font-family: var(--body);
+  font-weight: 600;
+  font-size: 1rem;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+  text-decoration-thickness: 1.5px;
+  background: transparent;
+  border: 0;
+  cursor: pointer;
+  transition: text-decoration-thickness var(--d-micro) var(--ease-in-out),
+    color var(--d-micro) var(--ease-in-out),
+    transform 100ms var(--ease-in-out);
+}
+
+.btn-link:hover:not(:disabled) {
+  color: var(--primary-hover);
+  text-decoration-thickness: 3.5px;
+}
+
+.btn-link:active:not(:disabled) {
+  transform: scale(0.98);
+}
+
+.btn-link:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+/* Semantic status blocks — always opaque, 2px solid ink border, 16px outer radius */
+.clinic-danger {
+  background-color: var(--danger-bg);
+  color: var(--danger-ink);
+  border: 2px solid var(--danger-ink);
+  border-radius: var(--r-outer);
+}
+
+.clinic-caution {
+  background-color: var(--caution-bg);
+  color: var(--caution-ink);
+  border: 2px solid var(--caution-ink);
+  border-radius: var(--r-outer);
+}
+
+.clinic-safe {
+  background-color: var(--safe-bg);
+  color: var(--safe-ink);
+  border: 2px solid var(--safe-ink);
+  border-radius: var(--r-outer);
+}
+
+.clinic-info {
+  background-color: var(--info-bg);
+  color: var(--info-ink);
+  border: 2px solid var(--info-ink);
+  border-radius: var(--r-outer);
+}
+
+/* Patient leaflet guidance card — white surface, 1px border, 16px radius, logical 4px teal start rule */
+.leaflet-card {
+  background-color: var(--surface);
+  border: 1px solid var(--border);
+  border-inline-start: 4px solid var(--primary);
+  border-radius: var(--r-outer);
+  transition: background-color 160ms var(--ease-in-out);
+}
+
+.leaflet-card[data-speaking="true"] {
+  background-color: var(--primary-soft);
+}
+
+/* Container-query responsive two-column layout for side-by-side English reference */
+.translation-pair-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 1rem;
+}
+
+@container (min-width: 620px) {
+  .translation-pair-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 1.5rem;
+  }
+}
+
+/* Clean pharmacy table */
+.clinic-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: start;
+}
+
+.clinic-table thead th {
+  border-bottom: 2px solid var(--border-strong);
+  padding-block: 0.75rem;
+  padding-inline: 0.75rem;
+  text-align: start;
+  background-color: var(--surface-tint);
+}
+
+.clinic-table tbody td {
+  border-bottom: 1px solid var(--border);
+  padding-block: 0.9rem;
+  padding-inline: 0.75rem;
+  vertical-align: top;
+}
+
+/* Modal shadow (ONLY modals receive a shadow) */
+.clinic-modal-shadow {
+  box-shadow: 0 20px 44px rgba(11, 31, 36, 0.22);
+}
+
+/* ==========================================================================
+   MOTION SYSTEM (CSS keyframes — transform & opacity only; no bounce)
+   ========================================================================== */
+
+@keyframes ecg-draw {
+  from {
+    stroke-dashoffset: 260;
+  }
+  to {
+    stroke-dashoffset: 0;
+  }
+}
+
+@keyframes ecg-sweep {
+  0% {
+    stroke-dashoffset: 260;
+    opacity: 0.85;
+  }
+  50% {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+  100% {
+    stroke-dashoffset: -260;
+    opacity: 0.85;
+  }
+}
+
+@keyframes pulse-dot {
+  0%, 100% {
+    opacity: 0.3;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes skeleton-pulse {
+  0%, 100% {
+    opacity: 0.55;
+  }
+  50% {
+    opacity: 1;
+  }
+}
+
+@keyframes check-drop {
+  from {
+    transform: scale(0.96);
+    opacity: 0.7;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes alert-fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes card-settle {
+  from {
+    opacity: 0;
+    transform: translateY(-10px) scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.ecg-path-once {
+  stroke-dasharray: 260;
+  stroke-dashoffset: 0;
+  animation: ecg-draw 700ms var(--ease-out) both;
+}
+
+.ecg-path-reading {
+  stroke-dasharray: 120 140;
+  animation: ecg-sweep 1.25s linear infinite;
+}
+
+.loading-dot {
+  display: inline-block;
+  width: 0.55rem;
+  height: 0.55rem;
+  border-radius: 9999px;
+  background-color: var(--primary);
+  animation: pulse-dot 1.1s var(--ease-in-out) infinite;
+}
+
+.clinic-skeleton {
+  background-color: var(--surface-tint);
+  border-radius: var(--r-inner);
+  animation: skeleton-pulse 1.4s var(--ease-in-out) infinite;
+}
+
+.clinic-check-done {
+  animation: check-drop 240ms var(--ease-in-out) both;
+}
+
+.clinic-alert-enter {
+  animation: alert-fade-in 200ms var(--ease-out) both;
+}
+
+.clinic-card-settle {
+  animation: card-settle 280ms var(--ease-out) both;
+}
+
+.scroll-reveal {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity var(--d-panel) var(--ease-out),
+    transform var(--d-panel) var(--ease-out);
+}
+
+.scroll-reveal[data-visible="true"] {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Reduced motion: disable cycling/flights/drops/ECG/sweeps; <= 150ms opacity only */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  .ecg-path-once,
+  .ecg-path-reading,
+  .loading-dot,
+  .clinic-skeleton,
+  .clinic-check-done {
+    animation: none !important;
+    stroke-dasharray: none !important;
+    stroke-dashoffset: 0 !important;
+  }
+
+  .clinic-alert-enter,
+  .clinic-card-settle {
+    animation: alert-fade-in 140ms ease-out both;
+  }
+
+  .scroll-reveal {
+    transform: none !important;
+    transition: opacity 140ms ease-out;
+  }
+
+  .btn-primary,
+  .btn-secondary,
+  .btn-danger,
+  .btn-link {
+    transition: opacity 140ms ease-out, background-color 140ms ease-out;
+  }
+
+  .btn-primary:active,
+  .btn-secondary:active,
+  .btn-danger:active,
+  .btn-link:active {
+    transform: none !important;
+  }
+}
+
+/* Print-only medicine list layout (A4 and Letter, high contrast, no colour dependence) */
+.print-only {
+  display: none;
+}
+
+@media print {
+  @page {
+    margin: 14mm;
+  }
+
+  body {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+  }
+
+  header,
+  nav,
+  footer,
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+    color: #000000 !important;
+    background: #FFFFFF !important;
+  }
+
+  .print-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 11pt;
+  }
+
+  .print-table th,
+  .print-table td {
+    border: 1px solid #000000;
+    padding: 6pt 8pt;
+    text-align: start;
+    vertical-align: top;
+    color: #000000 !important;
+    background: #FFFFFF !important;
+  }
+
+  .print-table th {
+    font-weight: 700;
+  }
+}

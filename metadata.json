@@ -1,0 +1,1 @@
+{"name":"PillPal","description":"Global medicine safety guide that reads medicine labels and explains local knowledge-base guidance in your language with voice playback, interaction alerts, and daily scheduling.","requestFramePermissions":["camera"],"majorCapabilities":["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]}

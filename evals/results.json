@@ -1,0 +1,79 @@
+{
+  "runAt": "2026-12-15T13:53:37.362Z",
+  "matcher": {
+    "totalCases": 92,
+    "statusCorrectCount": 92,
+    "correctStatusRate": 100,
+    "wrongMatchCount": 0,
+    "falseSafeCount": 0,
+    "categories": {
+      "clear-inn": {
+        "total": 8,
+        "passed": 8,
+        "failed": 0
+      },
+      "regional-name": {
+        "total": 9,
+        "passed": 9,
+        "failed": 0
+      },
+      "salt-form": {
+        "total": 8,
+        "passed": 8,
+        "failed": 0
+      },
+      "brand-only": {
+        "total": 8,
+        "passed": 8,
+        "failed": 0
+      },
+      "brand-plus-ingredient": {
+        "total": 9,
+        "passed": 9,
+        "failed": 0
+      },
+      "non-latin-script": {
+        "total": 8,
+        "passed": 8,
+        "failed": 0
+      },
+      "typo": {
+        "total": 8,
+        "passed": 8,
+        "failed": 0
+      },
+      "combination": {
+        "total": 9,
+        "passed": 9,
+        "failed": 0
+      },
+      "look-alike-trap": {
+        "total": 8,
+        "passed": 8,
+        "failed": 0
+      },
+      "unreadable": {
+        "total": 9,
+        "passed": 9,
+        "failed": 0
+      },
+      "empty": {
+        "total": 8,
+        "passed": 8,
+        "failed": 0
+      }
+    },
+    "failures": []
+  },
+  "expiry": {
+    "totalCases": 42,
+    "passedCount": 42,
+    "passRate": 100,
+    "failures": []
+  },
+  "realPhotoTrials": {
+    "count": 0,
+    "correctCount": 0,
+    "correctRate": null
+  }
+}

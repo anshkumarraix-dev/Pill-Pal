@@ -1,0 +1,194 @@
+[
+  {
+    "id": "warfarin-aspirin",
+    "a": "warfarin",
+    "b": "aspirin",
+    "severity": "red",
+    "message": {
+      "en": "Taking warfarin and aspirin together greatly increases the risk of serious internal bleeding. Do not combine unless a doctor specifically monitors both.",
+      "es": "Tomar warfarina y aspirina juntas aumenta mucho el riesgo de sangrado interno grave. No las combine salvo indicación y control médico directo.",
+      "fr": "Prendre de la warfarine et de l'aspirine ensemble augmente fortement le risque de saignement interne grave. Ne les associez pas sans suivi médical strict.",
+      "pt": "Tomar varfarina e aspirina juntas aumenta muito o risco de sangramento interno grave. Não combine sem acompanhamento médico específico.",
+      "hi": "वारफारिन और एस्पिरिन को एक साथ लेने से गंभीर आंतरिक रक्तस्राव का खतरा बहुत बढ़ जाता है। जब तक डॉक्टर विशेष निगरानी में न कहें, इन्हें साथ न लें।",
+      "ar": "تناول الوارفارين والأسبرين معاً يزيد بشكل كبير من خطر النزيف الداخلي الخطير. لا تجمع بينهما إلا تحت إشراف ومتابعة طبية مباشرة."
+    },
+    "sources": [],
+    "sourceStatus": "needs-verification"
+  },
+  {
+    "id": "warfarin-ibuprofen",
+    "a": "warfarin",
+    "b": "ibuprofen",
+    "severity": "red",
+    "message": {
+      "en": "Combining warfarin with ibuprofen can cause severe stomach or internal bleeding. Ask a doctor or pharmacist for a safer pain reliever.",
+      "es": "Combinar warfarina con ibuprofeno puede causar sangrado grave en el estómago o interno. Pregunte a un médico o farmacéutico por una opción más segura.",
+      "fr": "Associer la warfarine à l'ibuprofène peut provoquer un saignement grave de l'estomac ou interne. Demandez une alternative plus sûre à un médecin ou pharmacien.",
+      "pt": "Combinar varfarina com ibuprofeno pode causar sangramento grave no estômago ou interno. Peça a um médico ou farmacêutico uma opção mais segura.",
+      "hi": "वारफारिन के साथ इबुप्रोफेन लेने से पेट में या अंदरूनी गंभीर रक्तस्राव हो सकता है। दर्द के लिए सुरक्षित विकल्प हेतु डॉक्टर या फार्मासिस्ट से पूछें।",
+      "ar": "الجمع بين الوارفارين والإيبوبروفين قد يسبب نزيفاً خطيراً في المعدة أو نزيفاً داخلياً. اسأل طبيباً أو صيدلياً عن مسكن أكثر أماناً."
+    },
+    "sources": [],
+    "sourceStatus": "needs-verification"
+  },
+  {
+    "id": "ibuprofen-aspirin",
+    "a": "ibuprofen",
+    "b": "aspirin",
+    "severity": "red",
+    "message": {
+      "en": "Taking ibuprofen and aspirin together raises the risk of stomach bleeding and ulcers, and ibuprofen may reduce aspirin's heart-protective effect.",
+      "es": "Tomar ibuprofeno y aspirina juntos aumenta el riesgo de sangrado y úlceras estomacales, y el ibuprofeno puede reducir el efecto protector cardíaco de la aspirina.",
+      "fr": "Prendre de l'ibuprofène et de l'aspirine ensemble augmente le risque d'ulcère et de saignement gastrique, et peut réduire l'effet protecteur de l'aspirine sur le cœur.",
+      "pt": "Tomar ibuprofeno e aspirina juntos aumenta o risco de sangramento e úlceras no estômago, e pode reduzir o efeito protetor cardíaco da aspirina.",
+      "hi": "इबुप्रोफेन और एस्पिरिन को साथ लेने से पेट में अल्सर और रक्तस्राव का खतरा बढ़ता है, और इबुप्रोफेन एस्पिरिन के हृदय-सुरक्षा प्रभाव को कम कर सकता है।",
+      "ar": "تناول الإيبوبروفين والأسبرين معاً يرفع خطر قرحة ونزيف المعدة، وقد يقلل الإيبوبروفين من تأثير الأسبرين الواقي للقلب."
+    },
+    "sources": [],
+    "sourceStatus": "needs-verification"
+  },
+  {
+    "id": "enalapril-losartan",
+    "a": "enalapril",
+    "b": "losartan",
+    "severity": "red",
+    "message": {
+      "en": "Combining enalapril and losartan is generally avoided because together they can cause dangerously low blood pressure, kidney strain, or high blood potassium.",
+      "es": "Generalmente se evita combinar enalapril y losartán porque juntos pueden causar presión arterial muy baja, daño renal o potasio alto en sangre.",
+      "fr": "L'association d'énalapril et de losartan est généralement évitée car elle peut provoquer une baisse excessive de la tension, une atteinte rénale ou un excès de potassium.",
+      "pt": "Combinar enalapril e losartana geralmente é evitado pois juntos podem causar pressão muito baixa, sobrecarga nos rins ou potássio alto no sangue.",
+      "hi": "एनालाप्रिल और लोसार्टन को एक साथ लेने से आमतौर पर बचा जाता है क्योंकि इससे रक्तचाप बहुत कम हो सकता है, किडनी पर दबाव पड़ सकता है या पोटेशियम बढ़ सकता है।",
+      "ar": "يُتجنب عادةً الجمع بين إنالابريل ولوسارتان لأنهما معاً قد يسببان هبوطاً شديداً في ضغط الدم أو إجهاداً للكلى أو ارتفاعاً في بوتاسيوم الدم."
+    },
+    "sources": [],
+    "sourceStatus": "needs-verification"
+  },
+  {
+    "id": "warfarin-azithromycin",
+    "a": "warfarin",
+    "b": "azithromycin",
+    "severity": "yellow",
+    "message": {
+      "en": "Azithromycin may strengthen the blood-thinning effect of warfarin. Watch for unusual bruising or bleeding and inform your doctor or pharmacist.",
+      "es": "La azitromicina puede potenciar el efecto anticoagulante de la warfarina. Vigile moretones o sangrados inusuales y avise a su médico o farmacéutico.",
+      "fr": "L'azithromycine peut renforcer l'effet anticoagulant de la warfarine. Surveillez tout bleu ou saignement inhabituel et informez votre médecin ou pharmacien.",
+      "pt": "A azitromicina pode aumentar o efeito anticoagulante da varfarina. Observe hematomas ou sangramentos incomuns e avise seu médico ou farmacêutico.",
+      "hi": "एज़िथ्रोमाइसिन वारफारिन के खून पतला करने के असर को बढ़ा सकता है। असामान्य नील पड़ने या रक्तस्राव पर ध्यान दें और डॉक्टर या फार्मासिस्ट को बताएं।",
+      "ar": "قد يزيد أزيثروميسين من تأثير الوارفارين المميع للدم. راقب ظهور أي كدمات أو نزيف غير معتاد وأخبر طبيبك أو الصيدلي."
+    },
+    "sources": [],
+    "sourceStatus": "needs-verification"
+  },
+  {
+    "id": "warfarin-paracetamol",
+    "a": "warfarin",
+    "b": "paracetamol",
+    "severity": "yellow",
+    "message": {
+      "en": "Regular daily use of paracetamol for several days may increase warfarin's blood-thinning effect. Occasional short-term doses are usually safer, but check with a pharmacist.",
+      "es": "El uso diario y repetido de paracetamol durante varios días puede aumentar el efecto de la warfarina. Consulte a un médico o farmacéutico si lo toma varios días.",
+      "fr": "La prise quotidienne de paracétamol pendant plusieurs jours peut augmenter l'effet de la warfarine. Demandez conseil à un médecin ou pharmacien en cas d'usage répété.",
+      "pt": "O uso diário de paracetamol por vários dias pode aumentar o efeito da varfarina. Consulte um médico ou farmacêutico se precisar usar com frequência.",
+      "hi": "कई दिनों तक लगातार पैरासिटामोल लेने से वारफारिन का असर बढ़ सकता है। यदि इसे नियमित लेना हो तो डॉक्टर या फार्मासिस्ट से सलाह लें।",
+      "ar": "الاستخدام اليومي المنتظم للباراسيتامول لعدة أيام قد يزيد من تأثير الوارفارين المميع للدم. استشر طبيباً أو صيدلياً عند الحاجة لاستخدامه بشكل متكرر."
+    },
+    "sources": [],
+    "sourceStatus": "needs-verification"
+  },
+  {
+    "id": "ibuprofen-enalapril",
+    "a": "ibuprofen",
+    "b": "enalapril",
+    "severity": "yellow",
+    "message": {
+      "en": "Ibuprofen can make enalapril less effective for blood pressure and may put extra strain on the kidneys, especially if you are dehydrated.",
+      "es": "El ibuprofeno puede reducir el efecto del enalapril sobre la presión arterial y sobrecargar los riñones, sobre todo si hay deshidratación.",
+      "fr": "L'ibuprofène peut réduire l'efficacité de l'énalapril sur la tension artérielle et fatiguer les reins, surtout en cas de déshydratation.",
+      "pt": "O ibuprofeno pode reduzir o efeito do enalapril na pressão arterial e sobrecarregar os rins, especialmente em caso de desidratação.",
+      "hi": "इबुप्रोफेन रक्तचाप के लिए एनालाप्रिल के असर को कम कर सकता है और किडनी पर अतिरिक्त दबाव डाल सकता है, खासकर शरीर में पानी की कमी होने पर।",
+      "ar": "قد يقلل الإيبوبروفين من فعالية إنالابريل في خفض ضغط الدم وقد يشكل عبئاً إضافياً على الكلى، خاصةً عند الجفاف."
+    },
+    "sources": [],
+    "sourceStatus": "needs-verification"
+  },
+  {
+    "id": "ibuprofen-losartan",
+    "a": "ibuprofen",
+    "b": "losartan",
+    "severity": "yellow",
+    "message": {
+      "en": "Ibuprofen can weaken losartan's blood-pressure control and increase kidney strain. Ask a doctor or pharmacist before combining them.",
+      "es": "El ibuprofeno puede debilitar el control de presión arterial del losartán y sobrecargar los riñones. Consulte a un médico o farmacéutico antes de combinarlos.",
+      "fr": "L'ibuprofène peut diminuer l'effet du losartan sur la tension et fatiguer les reins. Demandez conseil à un médecin ou pharmacien avant de les associer.",
+      "pt": "O ibuprofeno pode diminuir o controle da pressão pela losartana e sobrecarregar os rins. Pergunte a um médico ou farmacêutico antes de combiná-los.",
+      "hi": "इबुप्रोफेन लोसार्टन के रक्तचाप नियंत्रण को कमजोर कर सकता है और किडनी पर दबाव बढ़ा सकता है। साथ लेने से पहले डॉक्टर या फार्मासिस्ट से पूछें।",
+      "ar": "قد يضعف الإيبوبروفين تحكم لوسارتان في ضغط الدم ويزيد الإجهاد على الكلى. استشر طبيباً أو صيدلياً قبل الجمع بينهما."
+    },
+    "sources": [],
+    "sourceStatus": "needs-verification"
+  },
+  {
+    "id": "ibuprofen-prednisolone",
+    "a": "ibuprofen",
+    "b": "prednisolone",
+    "severity": "yellow",
+    "message": {
+      "en": "Taking ibuprofen and prednisolone together increases irritation of the stomach lining and the risk of ulcers or bleeding.",
+      "es": "Tomar ibuprofeno y prednisolona juntos aumenta la irritación del estómago y el riesgo de úlceras o sangrado.",
+      "fr": "Associer l'ibuprofène et la prednisolone augmente l'irritation de l'estomac ainsi que le risque d'ulcère ou de saignement.",
+      "pt": "Tomar ibuprofeno e prednisolona juntos aumenta a irritação do estômago e o risco de úlceras ou sangramento.",
+      "hi": "इबुप्रोफेन और प्रेडनिसोलोन को साथ लेने से पेट की परत में जलन तथा अल्सर या रक्तस्राव का खतरा बढ़ जाता है।",
+      "ar": "تناول الإيبوبروفين وبريدنيزولون معاً يزيد من تهيج بطانة المعدة وخطر الإصابة بالقرحة أو النزيف."
+    },
+    "sources": [],
+    "sourceStatus": "needs-verification"
+  },
+  {
+    "id": "aspirin-prednisolone",
+    "a": "aspirin",
+    "b": "prednisolone",
+    "severity": "yellow",
+    "message": {
+      "en": "Using aspirin with prednisolone raises the risk of stomach irritation, ulcers, or digestive bleeding. Discuss stomach protection with your doctor.",
+      "es": "Usar aspirina con prednisolona aumenta el riesgo de irritación estomacal, úlceras o sangrado digestivo. Consulte con su médico sobre protección gástrica.",
+      "fr": "Utiliser l'aspirine avec la prednisolone accroît le risque d'irritation, d'ulcère ou de saignement digestif. Parlez-en à votre médecin ou pharmacien.",
+      "pt": "Usar aspirina com prednisolona eleva o risco de irritação gástrica, úlceras ou sangramento digestivo. Converse com seu médico ou farmacêutico.",
+      "hi": "प्रेडनिसोलोन के साथ एस्पिरिन लेने से पेट में जलन, अल्सर या पाचन तंत्र में रक्तस्राव का खतरा बढ़ जाता है। अपने डॉक्टर या फार्मासिस्ट से बात करें।",
+      "ar": "استخدام الأسبرين مع بريدنيزولون يرفع خطر تهيج المعدة أو القرحة أو النزيف الهضمي. استشر طبيبك أو الصيدلي حول حماية المعدة."
+    },
+    "sources": [],
+    "sourceStatus": "needs-verification"
+  },
+  {
+    "id": "metformin-enalapril",
+    "a": "metformin",
+    "b": "enalapril",
+    "severity": "yellow",
+    "message": {
+      "en": "Enalapril can occasionally make blood sugar drop lower when taken with metformin. Watch for shakiness, sweating, or dizziness.",
+      "es": "El enalapril puede hacer que el azúcar en sangre baje más al tomarlo con metformina. Esté atento a temblores, sudoración o mareos.",
+      "fr": "L'énalapril peut parfois accentuer la baisse de glycémie avec la metformine. Surveillez les tremblements, sueurs ou vertiges.",
+      "pt": "O enalapril pode ocasionalmente baixar mais o açúcar no sangue quando usado com metformina. Observe tremores, suor frio ou tontura.",
+      "hi": "मेटफॉर्मिन के साथ एनालाप्रिल लेने पर कभी-कभी ब्लड शुगर अधिक कम हो सकती है। कंपकंपी, पसीना या चक्कर आने जैसे लक्षणों पर ध्यान दें।",
+      "ar": "قد يسبب إنالابريل أحياناً انخفاضاً إضافياً في سكر الدم عند تناوله مع ميتفورمين. راقب أعراض الارتجاف أو التعرق أو الدوخة."
+    },
+    "sources": [],
+    "sourceStatus": "needs-verification"
+  },
+  {
+    "id": "atorvastatin-azithromycin",
+    "a": "atorvastatin",
+    "b": "azithromycin",
+    "severity": "yellow",
+    "message": {
+      "en": "Combining atorvastatin with azithromycin carries a small risk of muscle pain or weakness. Tell a doctor promptly if you notice unexplained muscle aches or dark urine.",
+      "es": "Combinar atorvastatina con azitromicina conlleva un pequeño riesgo de dolor o debilidad muscular. Avise a un médico si nota dolores musculares inexplicables u orina oscura.",
+      "fr": "Associer l'atorvastatine et l'azithromycine comporte un faible risque de douleurs ou faiblesse musculaires. Consultez rapidement en cas de douleurs inhabituelles ou d'urines foncées.",
+      "pt": "Combinar atorvastatina com azitromicina traz um pequeno risco de dor ou fraqueza muscular. Procure um médico se notar dores musculares sem causa ou urina escura.",
+      "hi": "एटोरवास्टेटिन और एज़िथ्रोमाइसिन को साथ लेने से मांसपेशियों में दर्द या कमजोरी का थोड़ा जोखिम हो सकता है। बिना कारण मांसपेशियों में दर्द या गहरे रंग का पेशाब होने पर तुरंत डॉक्टर को बताएं।",
+      "ar": "الجمع بين أتورفاستاتين وأزيثروميسين يحمل خطراً بسيطاً لآلام أو ضعف العضلات. أخبر الطبيب فوراً إذا لاحظت آلاماً عضلية غير مبررة أو بولاً داكناً."
+    },
+    "sources": [],
+    "sourceStatus": "needs-verification"
+  }
+]

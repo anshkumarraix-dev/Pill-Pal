@@ -1,0 +1,52 @@
+{
+  "_comment": "Ground truth must be reviewed by a human before results are quoted. Evaluated against referenceDate 2026-06-15.",
+  "referenceDate": "2026-06-15",
+  "cases": [
+    { "id": "exp-01", "raw": "12/2027", "expectedIso": "2027-12-31", "expectedStatus": "ok" },
+    { "id": "exp-02", "raw": "02/2028", "expectedIso": "2028-02-29", "expectedStatus": "ok" },
+    { "id": "exp-03", "raw": "02/2027", "expectedIso": "2027-02-28", "expectedStatus": "ok" },
+    { "id": "exp-04", "raw": "2027-09", "expectedIso": "2027-09-30", "expectedStatus": "ok" },
+    { "id": "exp-05", "raw": "06/2026", "expectedIso": "2026-06-30", "expectedStatus": "expiring-soon" },
+    { "id": "exp-06", "raw": "05/2026", "expectedIso": "2026-05-31", "expectedStatus": "expired" },
+    { "id": "exp-07", "raw": "01/2025", "expectedIso": "2025-01-31", "expectedStatus": "expired" },
+    { "id": "exp-08", "raw": "11-2027", "expectedIso": "2027-11-30", "expectedStatus": "ok" },
+
+    { "id": "exp-09", "raw": "03/07/2027", "expectedIso": "2027-03-07", "expectedStatus": "ok" },
+    { "id": "exp-10", "raw": "04/05/2027", "expectedIso": "2027-04-05", "expectedStatus": "ok" },
+    { "id": "exp-11", "raw": "10/12/2027", "expectedIso": "2027-10-12", "expectedStatus": "ok" },
+    { "id": "exp-12", "raw": "27/03/2027", "expectedIso": "2027-03-27", "expectedStatus": "ok" },
+    { "id": "exp-13", "raw": "31/08/2027", "expectedIso": "2027-08-31", "expectedStatus": "ok" },
+    { "id": "exp-14", "raw": "15/06/2026", "expectedIso": "2026-06-15", "expectedStatus": "expiring-soon" },
+    { "id": "exp-15", "raw": "14/06/2026", "expectedIso": "2026-06-14", "expectedStatus": "expired" },
+    { "id": "exp-16", "raw": "2027-10-15", "expectedIso": "2027-10-15", "expectedStatus": "ok" },
+
+    { "id": "exp-17", "raw": "EXP AUG 2027", "expectedIso": "2027-08-31", "expectedStatus": "ok" },
+    { "id": "exp-18", "raw": "EXP 15 MAR 2027", "expectedIso": "2027-03-15", "expectedStatus": "ok" },
+    { "id": "exp-19", "raw": "CAD ENE 2028", "expectedIso": "2028-01-31", "expectedStatus": "ok" },
+    { "id": "exp-20", "raw": "ABR 2027", "expectedIso": "2027-04-30", "expectedStatus": "ok" },
+    { "id": "exp-21", "raw": "DIC 2027", "expectedIso": "2027-12-31", "expectedStatus": "ok" },
+    { "id": "exp-22", "raw": "JANV 2028", "expectedIso": "2028-01-31", "expectedStatus": "ok" },
+    { "id": "exp-23", "raw": "FÉV 2027", "expectedIso": "2027-02-28", "expectedStatus": "ok" },
+    { "id": "exp-24", "raw": "AOÛT 2027", "expectedIso": "2027-08-31", "expectedStatus": "ok" },
+    { "id": "exp-25", "raw": "DÉC 2027", "expectedIso": "2027-12-31", "expectedStatus": "ok" },
+    { "id": "exp-26", "raw": "MAI 2027", "expectedIso": "2027-05-31", "expectedStatus": "ok" },
+    { "id": "exp-27", "raw": "OUT 2027", "expectedIso": "2027-10-31", "expectedStatus": "ok" },
+    { "id": "exp-28", "raw": "DEZ 2027", "expectedIso": "2027-12-31", "expectedStatus": "ok" },
+
+    { "id": "exp-29", "raw": "08/27", "expectedIso": "2027-08-31", "expectedStatus": "ok" },
+    { "id": "exp-30", "raw": "12/28", "expectedIso": "2028-12-31", "expectedStatus": "ok" },
+    { "id": "exp-31", "raw": "03/25", "expectedIso": "2025-03-31", "expectedStatus": "expired" },
+    { "id": "exp-32", "raw": "06/26", "expectedIso": "2026-06-30", "expectedStatus": "expiring-soon" },
+    { "id": "exp-33", "raw": "15/08/27", "expectedIso": "2027-08-15", "expectedStatus": "ok" },
+    { "id": "exp-34", "raw": "04/09/27", "expectedIso": "2027-04-09", "expectedStatus": "ok" },
+
+    { "id": "exp-35", "raw": "", "expectedIso": null, "expectedStatus": "unknown" },
+    { "id": "exp-36", "raw": "   ", "expectedIso": null, "expectedStatus": "unknown" },
+    { "id": "exp-37", "raw": "LOT 123456", "expectedIso": null, "expectedStatus": "unknown" },
+    { "id": "exp-38", "raw": "29/02/2027", "expectedIso": null, "expectedStatus": "unknown" },
+    { "id": "exp-39", "raw": "13/2027", "expectedIso": null, "expectedStatus": "unknown" },
+    { "id": "exp-40", "raw": "99/99/9999", "expectedIso": null, "expectedStatus": "unknown" },
+    { "id": "exp-41", "raw": "N/A", "expectedIso": null, "expectedStatus": "unknown" },
+    { "id": "exp-42", "raw": "See bottom", "expectedIso": null, "expectedStatus": "unknown" }
+  ]
+}

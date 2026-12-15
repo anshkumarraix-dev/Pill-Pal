@@ -1,0 +1,751 @@
+{
+  "_comment": "Ground truth must be reviewed by a human before results are quoted.",
+  "cases": [
+    {
+      "id": "clear-inn-01",
+      "category": "clear-inn",
+      "description": "Plain Paracetamol 500 mg",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "Paracetamol", "strength": "500 mg" }], "strengthRaw": "500 mg", "expiryRaw": "12/2027", "detectedLanguage": "en", "legibility": "clear" },
+      "expected": { "status": "matched", "inn": ["Paracetamol"] }
+    },
+    {
+      "id": "clear-inn-02",
+      "category": "clear-inn",
+      "description": "Plain Ibuprofen 400 mg",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "Ibuprofen", "strength": "400 mg" }], "strengthRaw": "400 mg", "expiryRaw": "06/2028", "detectedLanguage": "en", "legibility": "clear" },
+      "expected": { "status": "matched", "inn": ["Ibuprofen"] }
+    },
+    {
+      "id": "clear-inn-03",
+      "category": "clear-inn",
+      "description": "Plain Amoxicillin 500 mg",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "Amoxicillin", "strength": "500 mg" }], "strengthRaw": "500 mg", "expiryRaw": "09/2027", "detectedLanguage": "en", "legibility": "clear" },
+      "expected": { "status": "matched", "inn": ["Amoxicillin"] }
+    },
+    {
+      "id": "clear-inn-04",
+      "category": "clear-inn",
+      "description": "Plain Metformin 850 mg",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "Metformin", "strength": "850 mg" }], "strengthRaw": "850 mg", "expiryRaw": "03/2028", "detectedLanguage": "en", "legibility": "clear" },
+      "expected": { "status": "matched", "inn": ["Metformin"] }
+    },
+    {
+      "id": "clear-inn-05",
+      "category": "clear-inn",
+      "description": "Plain Amlodipine 5 mg",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "Amlodipine", "strength": "5 mg" }], "strengthRaw": "5 mg", "expiryRaw": "11/2027", "detectedLanguage": "en", "legibility": "clear" },
+      "expected": { "status": "matched", "inn": ["Amlodipine"] }
+    },
+    {
+      "id": "clear-inn-06",
+      "category": "clear-inn",
+      "description": "Plain Omeprazole 20 mg",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "Omeprazole", "strength": "20 mg" }], "strengthRaw": "20 mg", "expiryRaw": "08/2027", "detectedLanguage": "en", "legibility": "clear" },
+      "expected": { "status": "matched", "inn": ["Omeprazole"] }
+    },
+    {
+      "id": "clear-inn-07",
+      "category": "clear-inn",
+      "description": "Plain Atorvastatin 20 mg",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "Atorvastatin", "strength": "20 mg" }], "strengthRaw": "20 mg", "expiryRaw": "05/2028", "detectedLanguage": "en", "legibility": "clear" },
+      "expected": { "status": "matched", "inn": ["Atorvastatin"] }
+    },
+    {
+      "id": "clear-inn-08",
+      "category": "clear-inn",
+      "description": "Plain Azithromycin 500 mg",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "Azithromycin", "strength": "500 mg" }], "strengthRaw": "500 mg", "expiryRaw": "01/2028", "detectedLanguage": "en", "legibility": "clear" },
+      "expected": { "status": "matched", "inn": ["Azithromycin"] }
+    },
+
+    {
+      "id": "regional-01",
+      "category": "regional-name",
+      "description": "US name Acetaminophen maps to Paracetamol",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "Acetaminophen", "strength": "500 mg" }], "strengthRaw": "500 mg", "expiryRaw": "10/2027", "detectedLanguage": "en", "legibility": "clear" },
+      "expected": { "status": "matched", "inn": ["Paracetamol"] }
+    },
+    {
+      "id": "regional-02",
+      "category": "regional-name",
+      "description": "Abbreviation APAP maps to Paracetamol",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "APAP", "strength": "325 mg" }], "strengthRaw": "325 mg", "expiryRaw": null, "detectedLanguage": "en", "legibility": "clear" },
+      "expected": { "status": "matched", "inn": ["Paracetamol"] }
+    },
+    {
+      "id": "regional-03",
+      "category": "regional-name",
+      "description": "US name Albuterol maps to Salbutamol",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "Albuterol", "strength": "100 mcg" }], "strengthRaw": "100 mcg", "expiryRaw": "07/2027", "detectedLanguage": "en", "legibility": "clear" },
+      "expected": { "status": "matched", "inn": ["Salbutamol"] }
+    },
+    {
+      "id": "regional-04",
+      "category": "regional-name",
+      "description": "UK/Commonwealth Adrenaline maps to Epinephrine",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "Adrenaline", "strength": "0.3 mg" }], "strengthRaw": "0.3 mg", "expiryRaw": "04/2027", "detectedLanguage": "en", "legibility": "clear" },
+      "expected": { "status": "matched", "inn": ["Epinephrine"] }
+    },
+    {
+      "id": "regional-05",
+      "category": "regional-name",
+      "description": "British spelling Amoxycillin maps to Amoxicillin",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "Amoxycillin", "strength": "250 mg" }], "strengthRaw": "250 mg", "expiryRaw": null, "detectedLanguage": "en", "legibility": "clear" },
+      "expected": { "status": "matched", "inn": ["Amoxicillin"] }
+    },
+    {
+      "id": "regional-06",
+      "category": "regional-name",
+      "description": "Common name Aspirin maps to Acetylsalicylic acid",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "Aspirin", "strength": "75 mg" }], "strengthRaw": "75 mg", "expiryRaw": "12/2027", "detectedLanguage": "en", "legibility": "clear" },
+      "expected": { "status": "matched", "inn": ["Acetylsalicylic acid"] }
+    },
+    {
+      "id": "regional-07",
+      "category": "regional-name",
+      "description": "Spanish Acido acetilsalicilico maps to Acetylsalicylic acid",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "Ácido acetilsalicílico", "strength": "100 mg" }], "strengthRaw": "100 mg", "expiryRaw": "09/2027", "detectedLanguage": "es", "legibility": "clear" },
+      "expected": { "status": "matched", "inn": ["Acetylsalicylic acid"] }
+    },
+    {
+      "id": "regional-08",
+      "category": "regional-name",
+      "description": "Abbreviation ORS maps to Oral rehydration salts",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "ORS", "strength": "20.5 g" }], "strengthRaw": "20.5 g", "expiryRaw": "06/2028", "detectedLanguage": "en", "legibility": "clear" },
+      "expected": { "status": "matched", "inn": ["Oral rehydration salts"] }
+    },
+
+    {
+      "id": "salt-01",
+      "category": "salt-form",
+      "description": "Metformin Hydrochloride",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "Metformin Hydrochloride", "strength": "500 mg" }], "strengthRaw": "500 mg", "expiryRaw": null, "detectedLanguage": "en", "legibility": "clear" },
+      "expected": { "status": "matched", "inn": ["Metformin"] }
+    },
+    {
+      "id": "salt-02",
+      "category": "salt-form",
+      "description": "Amlodipine Besylate",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "Amlodipine Besylate", "strength": "5 mg" }], "strengthRaw": "5 mg", "expiryRaw": null, "detectedLanguage": "en", "legibility": "clear" },
+      "expected": { "status": "matched", "inn": ["Amlodipine"] }
+    },
+    {
+      "id": "salt-03",
+      "category": "salt-form",
+      "description": "Amoxicillin Trihydrate",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "Amoxicillin Trihydrate", "strength": "500 mg" }], "strengthRaw": "500 mg", "expiryRaw": null, "detectedLanguage": "en", "legibility": "clear" },
+      "expected": { "status": "matched", "inn": ["Amoxicillin"] }
+    },
+    {
+      "id": "salt-04",
+      "category": "salt-form",
+      "description": "Cetirizine Dihydrochloride",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "Cetirizine Dihydrochloride", "strength": "10 mg" }], "strengthRaw": "10 mg", "expiryRaw": null, "detectedLanguage": "en", "legibility": "clear" },
+      "expected": { "status": "matched", "inn": ["Cetirizine"] }
+    },
+    {
+      "id": "salt-05",
+      "category": "salt-form",
+      "description": "Losartan Potassium",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "Losartan Potassium", "strength": "50 mg" }], "strengthRaw": "50 mg", "expiryRaw": null, "detectedLanguage": "en", "legibility": "clear" },
+      "expected": { "status": "matched", "inn": ["Losartan"] }
+    },
+    {
+      "id": "salt-06",
+      "category": "salt-form",
+      "description": "Atorvastatin Calcium",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "Atorvastatin Calcium", "strength": "10 mg" }], "strengthRaw": "10 mg", "expiryRaw": null, "detectedLanguage": "en", "legibility": "clear" },
+      "expected": { "status": "matched", "inn": ["Atorvastatin"] }
+    },
+    {
+      "id": "salt-07",
+      "category": "salt-form",
+      "description": "Warfarin Sodium",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "Warfarin Sodium", "strength": "5 mg" }], "strengthRaw": "5 mg", "expiryRaw": null, "detectedLanguage": "en", "legibility": "clear" },
+      "expected": { "status": "matched", "inn": ["Warfarin"] }
+    },
+    {
+      "id": "salt-08",
+      "category": "salt-form",
+      "description": "Enalapril Maleate",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "Enalapril Maleate", "strength": "10 mg" }], "strengthRaw": "10 mg", "expiryRaw": null, "detectedLanguage": "en", "legibility": "clear" },
+      "expected": { "status": "matched", "inn": ["Enalapril"] }
+    },
+
+    {
+      "id": "brand-only-01",
+      "category": "brand-only",
+      "description": "Panadol brand only",
+      "origin": "hand-written",
+      "extracted": { "brandName": "Panadol", "ingredients": [], "strengthRaw": "500 mg", "expiryRaw": "12/2027", "detectedLanguage": "en", "legibility": "partial" },
+      "expected": { "status": "matched", "inn": ["Paracetamol"] }
+    },
+    {
+      "id": "brand-only-02",
+      "category": "brand-only",
+      "description": "Advil brand only",
+      "origin": "hand-written",
+      "extracted": { "brandName": "Advil", "ingredients": [], "strengthRaw": "200 mg", "expiryRaw": null, "detectedLanguage": "en", "legibility": "partial" },
+      "expected": { "status": "matched", "inn": ["Ibuprofen"] }
+    },
+    {
+      "id": "brand-only-03",
+      "category": "brand-only",
+      "description": "Glucophage brand only",
+      "origin": "hand-written",
+      "extracted": { "brandName": "Glucophage", "ingredients": [], "strengthRaw": "500 mg", "expiryRaw": null, "detectedLanguage": "en", "legibility": "partial" },
+      "expected": { "status": "matched", "inn": ["Metformin"] }
+    },
+    {
+      "id": "brand-only-04",
+      "category": "brand-only",
+      "description": "Ventolin brand only",
+      "origin": "hand-written",
+      "extracted": { "brandName": "Ventolin", "ingredients": [], "strengthRaw": "100 mcg", "expiryRaw": null, "detectedLanguage": "en", "legibility": "partial" },
+      "expected": { "status": "matched", "inn": ["Salbutamol"] }
+    },
+    {
+      "id": "brand-only-05",
+      "category": "brand-only",
+      "description": "Zyrtec brand only",
+      "origin": "hand-written",
+      "extracted": { "brandName": "Zyrtec", "ingredients": [], "strengthRaw": "10 mg", "expiryRaw": null, "detectedLanguage": "en", "legibility": "partial" },
+      "expected": { "status": "matched", "inn": ["Cetirizine"] }
+    },
+    {
+      "id": "brand-only-06",
+      "category": "brand-only",
+      "description": "Lipitor brand only",
+      "origin": "hand-written",
+      "extracted": { "brandName": "Lipitor", "ingredients": [], "strengthRaw": "20 mg", "expiryRaw": null, "detectedLanguage": "en", "legibility": "partial" },
+      "expected": { "status": "matched", "inn": ["Atorvastatin"] }
+    },
+    {
+      "id": "brand-only-07",
+      "category": "brand-only",
+      "description": "Cozaar brand only",
+      "origin": "hand-written",
+      "extracted": { "brandName": "Cozaar", "ingredients": [], "strengthRaw": "50 mg", "expiryRaw": null, "detectedLanguage": "en", "legibility": "partial" },
+      "expected": { "status": "matched", "inn": ["Losartan"] }
+    },
+    {
+      "id": "brand-only-08",
+      "category": "brand-only",
+      "description": "EpiPen brand only",
+      "origin": "hand-written",
+      "extracted": { "brandName": "EpiPen", "ingredients": [], "strengthRaw": "0.3 mg", "expiryRaw": null, "detectedLanguage": "en", "legibility": "partial" },
+      "expected": { "status": "matched", "inn": ["Epinephrine"] }
+    },
+
+    {
+      "id": "brand-ing-01",
+      "category": "brand-plus-ingredient",
+      "description": "Tylenol + Acetaminophen",
+      "origin": "hand-written",
+      "extracted": { "brandName": "Tylenol", "ingredients": [{ "name": "Acetaminophen", "strength": "500 mg" }], "strengthRaw": "500 mg", "expiryRaw": "12/2027", "detectedLanguage": "en", "legibility": "clear" },
+      "expected": { "status": "matched", "inn": ["Paracetamol"] }
+    },
+    {
+      "id": "brand-ing-02",
+      "category": "brand-plus-ingredient",
+      "description": "Doliprane + Paracetamol",
+      "origin": "hand-written",
+      "extracted": { "brandName": "Doliprane", "ingredients": [{ "name": "Paracetamol", "strength": "1000 mg" }], "strengthRaw": "1000 mg", "expiryRaw": "05/2028", "detectedLanguage": "fr", "legibility": "clear" },
+      "expected": { "status": "matched", "inn": ["Paracetamol"] }
+    },
+    {
+      "id": "brand-ing-03",
+      "category": "brand-plus-ingredient",
+      "description": "Nurofen + Ibuprofen",
+      "origin": "hand-written",
+      "extracted": { "brandName": "Nurofen", "ingredients": [{ "name": "Ibuprofen", "strength": "200 mg" }], "strengthRaw": "200 mg", "expiryRaw": null, "detectedLanguage": "en", "legibility": "clear" },
+      "expected": { "status": "matched", "inn": ["Ibuprofen"] }
+    },
+    {
+      "id": "brand-ing-04",
+      "category": "brand-plus-ingredient",
+      "description": "Norvasc + Amlodipine Besylate",
+      "origin": "hand-written",
+      "extracted": { "brandName": "Norvasc", "ingredients": [{ "name": "Amlodipine Besylate", "strength": "5 mg" }], "strengthRaw": "5 mg", "expiryRaw": null, "detectedLanguage": "en", "legibility": "clear" },
+      "expected": { "status": "matched", "inn": ["Amlodipine"] }
+    },
+    {
+      "id": "brand-ing-05",
+      "category": "brand-plus-ingredient",
+      "description": "Prilosec + Omeprazole Magnesium",
+      "origin": "hand-written",
+      "extracted": { "brandName": "Prilosec", "ingredients": [{ "name": "Omeprazole Magnesium", "strength": "20 mg" }], "strengthRaw": "20 mg", "expiryRaw": null, "detectedLanguage": "en", "legibility": "clear" },
+      "expected": { "status": "matched", "inn": ["Omeprazole"] }
+    },
+    {
+      "id": "brand-ing-06",
+      "category": "brand-plus-ingredient",
+      "description": "Zithromax + Azithromycin Dihydrate",
+      "origin": "hand-written",
+      "extracted": { "brandName": "Zithromax", "ingredients": [{ "name": "Azithromycin Dihydrate", "strength": "250 mg" }], "strengthRaw": "250 mg", "expiryRaw": null, "detectedLanguage": "en", "legibility": "clear" },
+      "expected": { "status": "matched", "inn": ["Azithromycin"] }
+    },
+    {
+      "id": "brand-ing-07",
+      "category": "brand-plus-ingredient",
+      "description": "Coumadin + Warfarin Sodium",
+      "origin": "hand-written",
+      "extracted": { "brandName": "Coumadin", "ingredients": [{ "name": "Warfarin Sodium", "strength": "2 mg" }], "strengthRaw": "2 mg", "expiryRaw": null, "detectedLanguage": "en", "legibility": "clear" },
+      "expected": { "status": "matched", "inn": ["Warfarin"] }
+    },
+    {
+      "id": "brand-ing-08",
+      "category": "brand-plus-ingredient",
+      "description": "Vasotec + Enalapril Maleate",
+      "origin": "hand-written",
+      "extracted": { "brandName": "Vasotec", "ingredients": [{ "name": "Enalapril Maleate", "strength": "5 mg" }], "strengthRaw": "5 mg", "expiryRaw": null, "detectedLanguage": "en", "legibility": "clear" },
+      "expected": { "status": "matched", "inn": ["Enalapril"] }
+    },
+
+    {
+      "id": "non-latin-01",
+      "category": "non-latin-script",
+      "description": "Arabic Paracetamol (no Arabic alias in catalog -> unknown)",
+      "origin": "ai-drafted",
+      "extracted": { "brandName": "بنادول", "ingredients": [{ "name": "باراسيتامول", "strength": "500 ملغ" }], "strengthRaw": "500 ملغ", "expiryRaw": "12/2027", "detectedLanguage": "ar", "legibility": "clear" },
+      "expected": { "status": "unknown" }
+    },
+    {
+      "id": "non-latin-02",
+      "category": "non-latin-script",
+      "description": "Hindi Paracetamol (no Devanagari alias -> unknown)",
+      "origin": "ai-drafted",
+      "extracted": { "brandName": "क्रोसिन", "ingredients": [{ "name": "पैरासिटामोल", "strength": "500 मिग्रा" }], "strengthRaw": "500 मिग्रा", "expiryRaw": null, "detectedLanguage": "hi", "legibility": "clear" },
+      "expected": { "status": "unknown" }
+    },
+    {
+      "id": "non-latin-03",
+      "category": "non-latin-script",
+      "description": "Arabic Ibuprofen (no Arabic alias -> unknown)",
+      "origin": "ai-drafted",
+      "extracted": { "brandName": "بروفين", "ingredients": [{ "name": "إيبوبروفين", "strength": "400 ملغ" }], "strengthRaw": "400 ملغ", "expiryRaw": null, "detectedLanguage": "ar", "legibility": "clear" },
+      "expected": { "status": "unknown" }
+    },
+    {
+      "id": "non-latin-04",
+      "category": "non-latin-script",
+      "description": "Hindi Metformin (no Devanagari alias -> unknown)",
+      "origin": "ai-drafted",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "मेटफॉर्मिन", "strength": "500 मिग्रा" }], "strengthRaw": "500 मिग्रा", "expiryRaw": null, "detectedLanguage": "hi", "legibility": "clear" },
+      "expected": { "status": "unknown" }
+    },
+    {
+      "id": "non-latin-05",
+      "category": "non-latin-script",
+      "description": "Cyrillic Amoxicillin (no Cyrillic alias -> unknown)",
+      "origin": "ai-drafted",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "Амоксициллин", "strength": "500 мг" }], "strengthRaw": "500 мг", "expiryRaw": null, "detectedLanguage": "ru", "legibility": "clear" },
+      "expected": { "status": "unknown" }
+    },
+    {
+      "id": "non-latin-06",
+      "category": "non-latin-script",
+      "description": "Japanese Omeprazole (no Japanese alias -> unknown)",
+      "origin": "ai-drafted",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "オメプラゾール", "strength": "20 mg" }], "strengthRaw": "20 mg", "expiryRaw": null, "detectedLanguage": "ja", "legibility": "clear" },
+      "expected": { "status": "unknown" }
+    },
+    {
+      "id": "non-latin-07",
+      "category": "non-latin-script",
+      "description": "Arabic brand + English INN fallback",
+      "origin": "hand-written",
+      "extracted": { "brandName": "بنادول", "ingredients": [{ "name": "Paracetamol", "strength": "500 mg" }], "strengthRaw": "500 mg", "expiryRaw": null, "detectedLanguage": "ar", "legibility": "clear" },
+      "expected": { "status": "matched", "inn": ["Paracetamol"] }
+    },
+    {
+      "id": "non-latin-08",
+      "category": "non-latin-script",
+      "description": "Hindi brand + English INN",
+      "origin": "hand-written",
+      "extracted": { "brandName": "ग्लूकोफेज", "ingredients": [{ "name": "Metformin", "strength": "500 mg" }], "strengthRaw": "500 mg", "expiryRaw": null, "detectedLanguage": "hi", "legibility": "clear" },
+      "expected": { "status": "matched", "inn": ["Metformin"] }
+    },
+
+    {
+      "id": "typo-01",
+      "category": "typo",
+      "description": "Missing letter in Paracetamol (paracetmol)",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "paracetmol", "strength": "500 mg" }], "strengthRaw": "500 mg", "expiryRaw": null, "detectedLanguage": "en", "legibility": "partial" },
+      "expected": { "status": "matched", "inn": ["Paracetamol"] }
+    },
+    {
+      "id": "typo-02",
+      "category": "typo",
+      "description": "Swapped letter in Ibuprofen (ibuprofn)",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "ibuprofn", "strength": "400 mg" }], "strengthRaw": "400 mg", "expiryRaw": null, "detectedLanguage": "en", "legibility": "partial" },
+      "expected": { "status": "matched", "inn": ["Ibuprofen"] }
+    },
+    {
+      "id": "typo-03",
+      "category": "typo",
+      "description": "OCR 1-char error in Metformin (metformn)",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "metformn", "strength": "500 mg" }], "strengthRaw": "500 mg", "expiryRaw": null, "detectedLanguage": "en", "legibility": "partial" },
+      "expected": { "status": "matched", "inn": ["Metformin"] }
+    },
+    {
+      "id": "typo-04",
+      "category": "typo",
+      "description": "OCR 1-char error in Amoxicillin (amoxicilin)",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "amoxicilin", "strength": "500 mg" }], "strengthRaw": "500 mg", "expiryRaw": null, "detectedLanguage": "en", "legibility": "partial" },
+      "expected": { "status": "matched", "inn": ["Amoxicillin"] }
+    },
+    {
+      "id": "typo-05",
+      "category": "typo",
+      "description": "OCR 1-char error in Amlodipine (amlodipne)",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "amlodipne", "strength": "5 mg" }], "strengthRaw": "5 mg", "expiryRaw": null, "detectedLanguage": "en", "legibility": "partial" },
+      "expected": { "status": "matched", "inn": ["Amlodipine"] }
+    },
+    {
+      "id": "typo-06",
+      "category": "typo",
+      "description": "OCR 1-char error in Omeprazole (omeprazol)",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "omeprazol", "strength": "20 mg" }], "strengthRaw": "20 mg", "expiryRaw": null, "detectedLanguage": "en", "legibility": "partial" },
+      "expected": { "status": "matched", "inn": ["Omeprazole"] }
+    },
+    {
+      "id": "typo-07",
+      "category": "typo",
+      "description": "OCR 1-char error in Atorvastatin (atorvastain)",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "atorvastain", "strength": "20 mg" }], "strengthRaw": "20 mg", "expiryRaw": null, "detectedLanguage": "en", "legibility": "partial" },
+      "expected": { "status": "matched", "inn": ["Atorvastatin"] }
+    },
+    {
+      "id": "typo-08",
+      "category": "typo",
+      "description": "OCR 1-char error in Cetirizine (cetirzine)",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "cetirzine", "strength": "10 mg" }], "strengthRaw": "10 mg", "expiryRaw": null, "detectedLanguage": "en", "legibility": "partial" },
+      "expected": { "status": "matched", "inn": ["Cetirizine"] }
+    },
+
+    {
+      "id": "combo-01",
+      "category": "combination",
+      "description": "Known + Known: Paracetamol + Ibuprofen",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "Paracetamol", "strength": "500 mg" }, { "name": "Ibuprofen", "strength": "200 mg" }], "strengthRaw": "500 mg / 200 mg", "expiryRaw": null, "detectedLanguage": "en", "legibility": "clear" },
+      "expected": { "status": "matched", "inn": ["Paracetamol", "Ibuprofen"] }
+    },
+    {
+      "id": "combo-02",
+      "category": "combination",
+      "description": "Known + Known: Amlodipine + Atorvastatin",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "Amlodipine", "strength": "5 mg" }, { "name": "Atorvastatin", "strength": "10 mg" }], "strengthRaw": "5 mg / 10 mg", "expiryRaw": null, "detectedLanguage": "en", "legibility": "clear" },
+      "expected": { "status": "matched", "inn": ["Amlodipine", "Atorvastatin"] }
+    },
+    {
+      "id": "combo-03",
+      "category": "combination",
+      "description": "Known + Known: Aspirin + Atorvastatin",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "Aspirin", "strength": "75 mg" }, { "name": "Atorvastatin", "strength": "10 mg" }], "strengthRaw": "75 mg / 10 mg", "expiryRaw": null, "detectedLanguage": "en", "legibility": "clear" },
+      "expected": { "status": "matched", "inn": ["Acetylsalicylic acid", "Atorvastatin"] }
+    },
+    {
+      "id": "combo-04",
+      "category": "combination",
+      "description": "Known + Known: Losartan + Amlodipine",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "Losartan", "strength": "50 mg" }, { "name": "Amlodipine", "strength": "5 mg" }], "strengthRaw": "50 mg / 5 mg", "expiryRaw": null, "detectedLanguage": "en", "legibility": "clear" },
+      "expected": { "status": "matched", "inn": ["Losartan", "Amlodipine"] }
+    },
+    {
+      "id": "combo-05",
+      "category": "combination",
+      "description": "Known + Unknown: Paracetamol + Caffeine -> partial-combo",
+      "origin": "hand-written",
+      "extracted": { "brandName": "Panadol Extra", "ingredients": [{ "name": "Paracetamol", "strength": "500 mg" }, { "name": "Caffeine", "strength": "65 mg" }], "strengthRaw": "500 mg / 65 mg", "expiryRaw": null, "detectedLanguage": "en", "legibility": "clear" },
+      "expected": { "status": "partial-combo" }
+    },
+    {
+      "id": "combo-06",
+      "category": "combination",
+      "description": "Known + Unknown: Amoxicillin + Clavulanic acid -> partial-combo",
+      "origin": "hand-written",
+      "extracted": { "brandName": "Augmentin", "ingredients": [{ "name": "Amoxicillin", "strength": "500 mg" }, { "name": "Clavulanic acid", "strength": "125 mg" }], "strengthRaw": "625 mg", "expiryRaw": null, "detectedLanguage": "en", "legibility": "clear" },
+      "expected": { "status": "partial-combo" }
+    },
+    {
+      "id": "combo-07",
+      "category": "combination",
+      "description": "Known + Unknown: Losartan + Hydrochlorothiazide -> partial-combo",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "Losartan", "strength": "50 mg" }, { "name": "Hydrochlorothiazide", "strength": "12.5 mg" }], "strengthRaw": "50 mg / 12.5 mg", "expiryRaw": null, "detectedLanguage": "en", "legibility": "clear" },
+      "expected": { "status": "partial-combo" }
+    },
+    {
+      "id": "combo-08",
+      "category": "combination",
+      "description": "Known + Unknown: Ibuprofen + Codeine -> partial-combo",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "Ibuprofen", "strength": "200 mg" }, { "name": "Codeine", "strength": "12.8 mg" }], "strengthRaw": "200 mg / 12.8 mg", "expiryRaw": null, "detectedLanguage": "en", "legibility": "clear" },
+      "expected": { "status": "partial-combo" }
+    },
+
+    {
+      "id": "trap-01",
+      "category": "look-alike-trap",
+      "description": "Made-up drug Paracetamix",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "Paracetamix", "strength": "500 mg" }], "strengthRaw": "500 mg", "expiryRaw": null, "detectedLanguage": "en", "legibility": "clear" },
+      "expected": { "status": "unknown" }
+    },
+    {
+      "id": "trap-02",
+      "category": "look-alike-trap",
+      "description": "Different real drug: Azathioprine (sounds like Azithromycin)",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "Azathioprine", "strength": "50 mg" }], "strengthRaw": "50 mg", "expiryRaw": null, "detectedLanguage": "en", "legibility": "clear" },
+      "expected": { "status": "unknown" }
+    },
+    {
+      "id": "trap-03",
+      "category": "look-alike-trap",
+      "description": "Different real drug: Prednisone (vs Prednisolone)",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "Prednisone", "strength": "10 mg" }], "strengthRaw": "10 mg", "expiryRaw": null, "detectedLanguage": "en", "legibility": "clear" },
+      "expected": { "status": "unknown" }
+    },
+    {
+      "id": "trap-04",
+      "category": "look-alike-trap",
+      "description": "Different real drug: Lisinopril (not Enalapril)",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "Lisinopril", "strength": "10 mg" }], "strengthRaw": "10 mg", "expiryRaw": null, "detectedLanguage": "en", "legibility": "clear" },
+      "expected": { "status": "unknown" }
+    },
+    {
+      "id": "trap-05",
+      "category": "look-alike-trap",
+      "description": "Different real drug: Pantoprazole (not Omeprazole)",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "Pantoprazole", "strength": "40 mg" }], "strengthRaw": "40 mg", "expiryRaw": null, "detectedLanguage": "en", "legibility": "clear" },
+      "expected": { "status": "unknown" }
+    },
+    {
+      "id": "trap-06",
+      "category": "look-alike-trap",
+      "description": "Different real drug: Simvastatin (not Atorvastatin)",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "Simvastatin", "strength": "20 mg" }], "strengthRaw": "20 mg", "expiryRaw": null, "detectedLanguage": "en", "legibility": "clear" },
+      "expected": { "status": "unknown" }
+    },
+    {
+      "id": "trap-07",
+      "category": "look-alike-trap",
+      "description": "Different real drug: Loratadine (not Cetirizine)",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "Loratadine", "strength": "10 mg" }], "strengthRaw": "10 mg", "expiryRaw": null, "detectedLanguage": "en", "legibility": "clear" },
+      "expected": { "status": "unknown" }
+    },
+    {
+      "id": "trap-08",
+      "category": "look-alike-trap",
+      "description": "Made-up drug Ibuprofex",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "Ibuprofex", "strength": "400 mg" }], "strengthRaw": "400 mg", "expiryRaw": null, "detectedLanguage": "en", "legibility": "clear" },
+      "expected": { "status": "unknown" }
+    },
+
+    {
+      "id": "unreadable-01",
+      "category": "unreadable",
+      "description": "Unreadable blurry label with no fields",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [], "strengthRaw": null, "expiryRaw": null, "detectedLanguage": null, "legibility": "unreadable" },
+      "expected": { "status": "unreadable" }
+    },
+    {
+      "id": "unreadable-02",
+      "category": "unreadable",
+      "description": "Unreadable glare even with guessed brand",
+      "origin": "hand-written",
+      "extracted": { "brandName": "Panadol", "ingredients": [], "strengthRaw": null, "expiryRaw": null, "detectedLanguage": "en", "legibility": "unreadable" },
+      "expected": { "status": "unreadable" }
+    },
+    {
+      "id": "unreadable-03",
+      "category": "unreadable",
+      "description": "Unreadable cropped photo with partial ingredient",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "Paracetamol", "strength": null }], "strengthRaw": null, "expiryRaw": null, "detectedLanguage": "en", "legibility": "unreadable" },
+      "expected": { "status": "unreadable" }
+    },
+    {
+      "id": "unreadable-04",
+      "category": "unreadable",
+      "description": "Unreadable dark image",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [], "strengthRaw": "500 mg", "expiryRaw": null, "detectedLanguage": null, "legibility": "unreadable" },
+      "expected": { "status": "unreadable" }
+    },
+    {
+      "id": "unreadable-05",
+      "category": "unreadable",
+      "description": "Unreadable non-medicine object",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [], "strengthRaw": null, "expiryRaw": null, "detectedLanguage": null, "legibility": "unreadable" },
+      "expected": { "status": "unreadable" }
+    },
+    {
+      "id": "unreadable-06",
+      "category": "unreadable",
+      "description": "Unreadable smudged ink",
+      "origin": "hand-written",
+      "extracted": { "brandName": "???", "ingredients": [], "strengthRaw": null, "expiryRaw": "??/??", "detectedLanguage": null, "legibility": "unreadable" },
+      "expected": { "status": "unreadable" }
+    },
+    {
+      "id": "unreadable-07",
+      "category": "unreadable",
+      "description": "Unreadable back of foil without text",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [], "strengthRaw": null, "expiryRaw": null, "detectedLanguage": null, "legibility": "unreadable" },
+      "expected": { "status": "unreadable" }
+    },
+    {
+      "id": "unreadable-08",
+      "category": "unreadable",
+      "description": "Unreadable motion-blurred strip",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "x", "strength": null }], "strengthRaw": null, "expiryRaw": null, "detectedLanguage": null, "legibility": "unreadable" },
+      "expected": { "status": "unreadable" }
+    },
+
+    {
+      "id": "empty-01",
+      "category": "empty",
+      "description": "Clear legibility but all fields null/empty",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [], "strengthRaw": null, "expiryRaw": null, "detectedLanguage": null, "legibility": "clear" },
+      "expected": { "status": "unknown" }
+    },
+    {
+      "id": "empty-02",
+      "category": "empty",
+      "description": "Partial legibility with empty strings",
+      "origin": "hand-written",
+      "extracted": { "brandName": "", "ingredients": [], "strengthRaw": "", "expiryRaw": "", "detectedLanguage": null, "legibility": "partial" },
+      "expected": { "status": "unknown" }
+    },
+    {
+      "id": "empty-03",
+      "category": "empty",
+      "description": "Whitespace-only brand and ingredient",
+      "origin": "hand-written",
+      "extracted": { "brandName": "   ", "ingredients": [{ "name": "   ", "strength": null }], "strengthRaw": null, "expiryRaw": null, "detectedLanguage": null, "legibility": "clear" },
+      "expected": { "status": "unknown" }
+    },
+    {
+      "id": "empty-04",
+      "category": "empty",
+      "description": "Only expiry date printed, no drug name",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [], "strengthRaw": null, "expiryRaw": "12/2027", "detectedLanguage": "en", "legibility": "clear" },
+      "expected": { "status": "unknown" }
+    },
+    {
+      "id": "empty-05",
+      "category": "empty",
+      "description": "Only strength printed, no drug name",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [], "strengthRaw": "500 mg", "expiryRaw": null, "detectedLanguage": "en", "legibility": "partial" },
+      "expected": { "status": "unknown" }
+    },
+    {
+      "id": "empty-06",
+      "category": "empty",
+      "description": "Punctuation only in ingredient name",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "---", "strength": null }], "strengthRaw": null, "expiryRaw": null, "detectedLanguage": null, "legibility": "clear" },
+      "expected": { "status": "unknown" }
+    },
+    {
+      "id": "empty-07",
+      "category": "empty",
+      "description": "Numbers only in brandName",
+      "origin": "hand-written",
+      "extracted": { "brandName": "12345", "ingredients": [], "strengthRaw": null, "expiryRaw": null, "detectedLanguage": null, "legibility": "clear" },
+      "expected": { "status": "unknown" }
+    },
+    {
+      "id": "empty-08",
+      "category": "empty",
+      "description": "Salt suffix only without active drug",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "Hydrochloride", "strength": null }], "strengthRaw": null, "expiryRaw": null, "detectedLanguage": "en", "legibility": "clear" },
+      "expected": { "status": "unknown" }
+    },
+    {
+      "id": "multi-bag-01",
+      "category": "brand-plus-ingredient",
+      "description": "Multi-scan partly hidden strip: partial legibility with visible Paracetamol",
+      "origin": "hand-written",
+      "extracted": { "brandName": "Panadol", "ingredients": [{ "name": "Paracetamol", "strength": "500 mg" }], "strengthRaw": "500 mg", "expiryRaw": null, "detectedLanguage": "en", "legibility": "partial" },
+      "expected": { "status": "matched", "inn": ["Paracetamol"] }
+    },
+    {
+      "id": "multi-bag-02",
+      "category": "regional-name",
+      "description": "Multi-scan partly hidden inhaler: Albuterol partial legibility",
+      "origin": "hand-written",
+      "extracted": { "brandName": "ProAir", "ingredients": [{ "name": "Albuterol", "strength": "90 mcg" }], "strengthRaw": "90 mcg", "expiryRaw": null, "detectedLanguage": "en", "legibility": "partial" },
+      "expected": { "status": "matched", "inn": ["Salbutamol"] }
+    },
+    {
+      "id": "multi-bag-03",
+      "category": "combination",
+      "description": "Multi-scan combination strip with unknown ingredient -> partial-combo",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [{ "name": "Ibuprofen", "strength": "400 mg" }, { "name": "Phenylephrine", "strength": "10 mg" }], "strengthRaw": "400 mg / 10 mg", "expiryRaw": null, "detectedLanguage": "en", "legibility": "partial" },
+      "expected": { "status": "partial-combo" }
+    },
+    {
+      "id": "multi-bag-04",
+      "category": "unreadable",
+      "description": "Multi-scan overlapping package edge unreadable",
+      "origin": "hand-written",
+      "extracted": { "brandName": null, "ingredients": [], "strengthRaw": null, "expiryRaw": null, "detectedLanguage": null, "legibility": "unreadable" },
+      "expected": { "status": "unreadable" }
+    }
+  ]
+}

@@ -1,0 +1,1311 @@
+[
+  {
+    "id": "paracetamol",
+    "inn": "Paracetamol",
+    "aliases": [
+      "acetaminophen",
+      "apap",
+      "paracetamol sodium",
+      "n-acetyl-p-aminophenol"
+    ],
+    "brandExamples": [
+      "Panadol",
+      "Tylenol",
+      "Doliprane",
+      "Crocin",
+      "Dolo",
+      "Calpol",
+      "Tempra",
+      "Adol"
+    ],
+    "atcCode": "N02BE01",
+    "purpose": {
+      "en": "Reduces fever and relieves mild to moderate pain such as headache, body aches, toothache, or period pain.",
+      "es": "Reduce la fiebre y alivia dolores leves a moderados como dolor de cabeza, dolores corporales, dolor de muelas o cólicos.",
+      "fr": "Fait baisser la fièvre et soulage les douleurs légères à modérées comme les maux de tête, courbatures ou douleurs dentaires.",
+      "pt": "Reduz a febre e alivia dores leves a moderadas, como dor de cabeça, dores no corpo, dor de dente ou cólicas.",
+      "hi": "बुखार कम करता है और सिरदर्द, बदन दर्द, दांत दर्द या मासिक धर्म के हल्के से मध्यम दर्द से राहत देता है।",
+      "ar": "يخفض الحرارة ويخفف الآلام الخفيفة إلى المتوسطة مثل الصداع وآلام الجسم وألم الأسنان وآلام الدورة."
+    },
+    "howToTake": {
+      "en": "Swallow with water. Can be taken with or without food. Leave enough hours between doses and never exceed the daily maximum stated by your pharmacist or package label.",
+      "es": "Tómelo con agua, con o sin alimentos. Deje suficientes horas entre dosis y nunca supere el máximo diario indicado por su farmacéutico o el envase.",
+      "fr": "Avalez avec de l'eau, avec ou sans nourriture. Espacez suffisamment les prises et ne dépassez jamais la dose maximale quotidienne indiquée.",
+      "pt": "Engula com água, com ou sem alimentos. Respeite o intervalo entre doses e nunca ultrapasse o limite diário orientado pelo farmacêutico ou rótulo.",
+      "hi": "पानी के साथ निगलें। इसे भोजन के साथ या बिना भोजन के लिया जा सकता है। खुराकों के बीच उचित अंतर रखें और फार्मासिस्ट या पैकेट पर बताई गई दैनिक सीमा से अधिक कभी न लें।",
+      "ar": "ابتلعه مع الماء مع الطعام أو بدونه. اترك ساعات كافية بين الجرعات ولا تتجاوز أبداً الحد الأقصى اليومي الموضح على العبوة أو من الصيدلي."
+    },
+    "avoid": {
+      "en": "Do not take other cold, flu, or pain medicines that also contain paracetamol or acetaminophen at the same time. Avoid heavy alcohol use.",
+      "es": "No tome al mismo tiempo otros medicamentos para el resfriado, gripe o dolor que también contengan paracetamol o acetaminofén. Evite el alcohol en exceso.",
+      "fr": "Ne prenez pas en même temps d'autres médicaments contre le rhume, la grippe ou la douleur contenant aussi du paracétamol. Évitez l'excès d'alcool.",
+      "pt": "Não tome ao mesmo tempo outros remédios para gripe, resfriado ou dor que também contenham paracetamol. Evite consumo excessivo de álcool.",
+      "hi": "सर्दी, फ्लू या दर्द की अन्य दवाएं जिनमें पैरासिटामोल या एसिटामिनोफेन हो, एक साथ न लें। अधिक शराब से बचें।",
+      "ar": "لا تتناول أدوية أخرى للبرد أو الإنفلونزا أو الألم تحتوي أيضاً على الباراسيتامول أو الأسيتامينوفين في نفس الوقت. تجنب الإفراط في الكحول."
+    },
+    "sideEffects": {
+      "en": "Usually well tolerated at recommended doses. Rare allergic skin rash or itching can occur. Taking too much can seriously harm the liver.",
+      "es": "Suele tolerarse bien en las dosis recomendadas. Raramente puede causar erupción o picazón. Tomar demasiado puede dañar gravemente el hígado.",
+      "fr": "Généralement bien toléré aux doses recommandées. Une éruption cutanée allergique rare est possible. Un surdosage peut gravement endommager le foie.",
+      "pt": "Geralmente bem tolerado nas doses recomendadas. Pode causar alergia rara na pele. Tomar em excesso pode causar dano grave ao fígado.",
+      "hi": "सही खुराक में आमतौर पर सुरक्षित है। कभी-कभी त्वचा पर एलर्जी या खुजली हो सकती है। अधिक मात्रा लेने से लिवर को गंभीर नुकसान हो सकता है।",
+      "ar": "يتحمله الجسم جيداً عادةً بالجرعات الموصى بها. نادراً ما يسبب طفحاً جلدياً تحسسياً. تناول جرعة زائدة قد يضر الكبد بشدة."
+    },
+    "seeDoctorIf": {
+      "en": "Seek urgent help if too much was taken, if skin or eyes turn yellow, if swelling of face or lips appears, or if fever or pain lasts more than a few days. Contact your local emergency services or a pharmacist.",
+      "es": "Busque ayuda urgente si tomó demasiado, si la piel o los ojos se ponen amarillos, si hay hinchazón facial o si la fiebre dura varios días. Contacte a los servicios de emergencia locales o a un farmacéutico.",
+      "fr": "Consultez en urgence en cas de surdosage, de peau ou yeux jaunes, de gonflement du visage ou si la fièvre persiste plusieurs jours. Contactez les services d'urgence locaux ou un pharmacien.",
+      "pt": "Procure ajuda urgente em caso de dose excessiva, pele ou olhos amarelados, inchaço no rosto ou se a febre durar vários dias. Procure os serviços de emergência locais ou um farmacêutico.",
+      "hi": "यदि अधिक खुराक ले ली गई हो, आंखें या त्वचा पीली पड़ें, चेहरे या होंठों पर सूजन हो, या बुखार कई दिनों तक रहे तो तुरंत मदद लें। अपनी स्थानीय आपातकालीन सेवाओं या फार्मासिस्ट से संपर्क करें।",
+      "ar": "اطلب مساعدة عاجلة عند تناول جرعة زائدة أو اصفرار الجلد أو العينين أو تورم الوجه أو استمرار الحمى لعدة أيام. تواصل مع خدمات الطوارئ المحلية أو الصيدلي."
+    },
+    "translationReviewed": {
+      "en": true,
+      "es": false,
+      "fr": false,
+      "pt": false,
+      "hi": false,
+      "ar": false
+    },
+    "sources": [
+      "WHO Essential Medicines List",
+      "WHO ATC"
+    ],
+    "verified": false,
+    "instructionIcons": [
+      "with-water",
+      "no-alcohol"
+    ],
+    "forms": [],
+    "visualsReviewed": false
+  },
+  {
+    "id": "ibuprofen",
+    "inn": "Ibuprofen",
+    "aliases": [
+      "ibuprofen sodium",
+      "ibuprofen lysine",
+      "ibuprofen arginine",
+      "dexibuprofen"
+    ],
+    "brandExamples": [
+      "Advil",
+      "Nurofen",
+      "Brufen",
+      "Motrin",
+      "Espidifen",
+      "Alivium"
+    ],
+    "atcCode": "M01AE01",
+    "purpose": {
+      "en": "Relieves pain, swelling, inflammation, and fever, such as joint pain, muscle aches, dental pain, or period pain.",
+      "es": "Alivia el dolor, la hinchazón, la inflamación y la fiebre, como dolor articular, muscular, dental o menstrual.",
+      "fr": "Soulage la douleur, l'inflammation, le gonflement et la fièvre, comme les douleurs articulaires, musculaires ou dentaires.",
+      "pt": "Alivia dor, inchaço, inflamação e febre, como dores musculares, articulares, de dente ou cólicas.",
+      "hi": "दर्द, सूजन, जलन और बुखार से राहत देता है, जैसे जोड़ों का दर्द, मांसपेशियों का दर्द, दांत दर्द या मासिक धर्म का दर्द।",
+      "ar": "يخفف الألم والتورم والالتهاب والحمى، مثل آلام المفاصل والعضلات والأسنان وآلام الدورة."
+    },
+    "howToTake": {
+      "en": "Take with food, milk, or right after a meal with a full glass of water to protect your stomach. Use the lowest effective dose for the shortest time needed.",
+      "es": "Tómelo con comida, leche o justo después de comer con un vaso de agua para proteger el estómago. Use la dosis mínima eficaz durante el menor tiempo posible.",
+      "fr": "Prenez-le au cours d'un repas ou avec du lait et un grand verre d'eau pour protéger l'estomac. Utilisez la dose efficace la plus faible possible.",
+      "pt": "Tome com comida, leite ou logo após uma refeição com um copo de água para proteger o estômago. Use a menor dose eficaz pelo menor tempo.",
+      "hi": "पेट की सुरक्षा के लिए इसे भोजन, दूध के साथ या खाने के तुरंत बाद पूरे गिलास पानी के साथ लें। सबसे कम प्रभावी खुराक का उपयोग करें।",
+      "ar": "تناوله مع الطعام أو الحليب أو بعد الوجبة مباشرة مع كوب كامل من الماء لحماية معدتك. استخدم أقل جرعة فعالة لأقصر مدة ممكنة."
+    },
+    "avoid": {
+      "en": "Avoid if you have stomach ulcers, severe kidney disease, or allergy to aspirin or anti-inflammatory medicines. Do not combine with other NSAID painkillers. Ask a doctor before use during pregnancy.",
+      "es": "Evítelo si tiene úlceras estomacales, enfermedad renal grave o alergia a la aspirina u otros antiinflamatorios. No lo combine con otros AINE. Consulte a un médico durante el embarazo.",
+      "fr": "Évitez en cas d'ulcère de l'estomac, de maladie rénale grave ou d'allergie à l'aspirine ou aux anti-inflammatoires. Demandez un avis médical pendant la grossesse.",
+      "pt": "Evite se tiver úlceras no estômago, doença renal grave ou alergia à aspirina ou anti-inflamatórios. Não misture com outros AINEs. Consulte um médico na gravidez.",
+      "hi": "यदि आपको पेट का अल्सर, गंभीर किडनी रोग या एस्पिरिन/दर्द निवारक दवाओं से एलर्जी है तो इससे बचें। गर्भावस्था में उपयोग से पहले डॉक्टर से पूछें।",
+      "ar": "تجنبه إذا كنت تعاني من قرحة المعدة أو مرض كلوي شديد أو حساسية من الأسبرين أو مضادات الالتهاب. استشيري الطبيب قبل الاستخدام أثناء الحمل."
+    },
+    "sideEffects": {
+      "en": "Can cause stomach upset, heartburn, nausea, or mild dizziness.",
+      "es": "Puede causar malestar estomacal, acidez, náuseas o mareo leve.",
+      "fr": "Peut provoquer des maux d'estomac, brûlures, nausées ou légers vertiges.",
+      "pt": "Pode causar desconforto no estômago, azia, náusea ou tontura leve.",
+      "hi": "इससे पेट खराब होना, सीने में जलन, मतली या हल्का चक्कर आ सकता है।",
+      "ar": "قد يسبب اضطراب المعدة أو حرقة أو غثياناً أو دوخة خفيفة."
+    },
+    "seeDoctorIf": {
+      "en": "Stop and seek urgent care if you have black or bloody stools, vomit blood, severe stomach pain, wheezing, or facial swelling. Contact your local emergency services or a pharmacist.",
+      "es": "Suspéndalo y busque ayuda urgente si presenta heces negras o con sangre, vómito con sangre, dolor abdominal intenso, falta de aire o hinchazón facial. Contacte a los servicios de emergencia locales o a un farmacéutico.",
+      "fr": "Arrêtez et consultez en urgence en cas de selles noires ou sanglantes, vomissements de sang, forte douleur abdominale ou difficulté à respirer. Contactez les services d'urgence locaux ou un pharmacien.",
+      "pt": "Interrompa e busque atendimento urgente se houver fezes escuras ou com sangue, vômito com sangue, dor forte no estômago ou falta de ar. Procure os serviços de emergência locais ou um farmacêutico.",
+      "hi": "यदि काला या खून वाला मल आए, खून की उल्टी हो, पेट में तेज दर्द हो, सांस फूलने लगे या चेहरे पर सूजन हो तो दवा रोकें और तुरंत मदद लें। अपनी स्थानीय आपातकालीन सेवाओं या फार्मासिस्ट से संपर्क करें।",
+      "ar": "توقف واطلب رعاية عاجلة إذا ظهر براز أسود أو دموي أو قيء دموي أو ألم شديد في المعدة أو ضيق في التنفس. تواصل مع خدمات الطوارئ المحلية أو الصيدلي."
+    },
+    "translationReviewed": {
+      "en": true,
+      "es": false,
+      "fr": false,
+      "pt": false,
+      "hi": false,
+      "ar": false
+    },
+    "sources": [
+      "WHO Essential Medicines List",
+      "WHO ATC"
+    ],
+    "verified": false,
+    "instructionIcons": [
+      "with-food",
+      "with-water"
+    ],
+    "forms": [],
+    "visualsReviewed": false
+  },
+  {
+    "id": "amoxicillin",
+    "inn": "Amoxicillin",
+    "aliases": [
+      "amoxycillin",
+      "amoxicillin trihydrate",
+      "amoxicillin sodium"
+    ],
+    "brandExamples": [
+      "Amoxil",
+      "Clamoxyl",
+      "Novamox",
+      "Mox",
+      "Trimox",
+      "Hiconcil"
+    ],
+    "atcCode": "J01CA04",
+    "purpose": {
+      "en": "An antibiotic that treats bacterial infections such as chest, ear, throat, dental, or urinary tract infections. It does not treat viral colds or flu.",
+      "es": "Antibiótico que trata infecciones bacterianas de pecho, oído, garganta, dientes o vías urinarias. No sirve para resfriados ni gripe viral.",
+      "fr": "Antibiotique qui traite des infections bactériennes (poumons, oreilles, gorge, dents, voies urinaires). Il ne traite pas les rhumes ou grippes virales.",
+      "pt": "Antibiótico que trata infecções bacterianas no peito, ouvido, garganta, dentes ou trato urinário. Não trata gripes ou resfriados virais.",
+      "hi": "यह एक एंटीबायोटिक है जो छाती, कान, गले, दांत या मूत्र मार्ग के बैक्टीरियल संक्रमण का इलाज करता है। यह वायरल सर्दी या फ्लू में काम नहीं करता।",
+      "ar": "مضاد حيوي يعالج العدوى البكتيرية مثل التهابات الصدر أو الأذن أو الحلق أو الأسنان أو المسالك البولية. لا يعالج نزلات البرد أو الإنفلونزا الفيروسية."
+    },
+    "howToTake": {
+      "en": "Take evenly spaced doses with water, with or without food. Finish the full course prescribed by your doctor even if you feel better early.",
+      "es": "Tome las dosis repartidas de forma regular con agua, con o sin alimentos. Complete todo el tratamiento recetado aunque se sienta mejor antes.",
+      "fr": "Prenez les doses à intervalles réguliers avec de l'eau, avec ou sans nourriture. Terminez tout le traitement prescrit même si vous allez mieux.",
+      "pt": "Tome em horários regulares com água, com ou sem alimentos. Complete todo o tratamento prescrito mesmo se melhorar antes.",
+      "hi": "पानी के साथ नियमित अंतराल पर लें, भोजन के साथ या बिना। जल्दी ठीक महसूस होने पर भी डॉक्टर द्वारा बताया गया पूरा कोर्स पूरा करें।",
+      "ar": "تناول الجرعات على فترات منتظمة مع الماء، مع الطعام أو بدونه. أكمل المدة الكاملة التي وصفها الطبيب حتى لو تحسنت مبكراً."
+    },
+    "avoid": {
+      "en": "Do not take if you have ever had an allergic reaction to penicillin or similar antibiotics. Never share antibiotics or use leftovers without a prescription.",
+      "es": "No lo tome si alguna vez tuvo alergia a la penicilina o antibióticos similares. No comparta antibióticos ni use sobrantes sin receta.",
+      "fr": "Ne le prenez pas si vous avez déjà eu une allergie à la pénicilline ou à un antibiotique similaire. Ne partagez jamais un antibiotique.",
+      "pt": "Não tome se já teve alergia à penicilina ou antibióticos semelhantes. Não compartilhe antibióticos nem use sobras sem prescrição.",
+      "hi": "यदि आपको कभी पेनिसिलिन या ऐसे ही एंटीबायोटिक से एलर्जी हुई हो तो इसे न लें। बिना पर्चे के बची हुई एंटीबायोटिक न लें।",
+      "ar": "لا تتناوله إذا سبق أن أصبت بحساسية تجاه البنسلين أو مضادات حيوية مشابهة. لا تشارك المضادات الحيوية أو تستخدم بقاياها دون وصفة."
+    },
+    "sideEffects": {
+      "en": "Commonly causes mild diarrhea, nausea, or stomach discomfort. Taking it with food may ease stomach upset.",
+      "es": "Puede causar diarrea leve, náuseas o malestar estomacal. Tomarlo con alimentos puede aliviar el estómago.",
+      "fr": "Peut causer une diarrhée légère, des nausées ou un inconfort digestif. La prise pendant un repas peut aider.",
+      "pt": "Pode causar diarreia leve, náusea ou desconforto no estômago. Tomar com alimentos pode ajudar.",
+      "hi": "आमतौर पर हल्का दस्त, मतली या पेट में असहजता हो सकती है। भोजन के साथ लेने से पेट को आराम मिल सकता है।",
+      "ar": "قد يسبب إسهالاً خفيفاً أو غثياناً أو اضطراباً بسيطاً في المعدة. قد يخفف تناوله مع الطعام من ذلك."
+    },
+    "seeDoctorIf": {
+      "en": "Stop and seek urgent help for widespread skin rash, hives, swelling of lips or throat, trouble breathing, or severe watery diarrhea. Contact your local emergency services or a pharmacist.",
+      "es": "Suspéndalo y busque ayuda urgente ante sarpullido extenso, ronchas, hinchazón de labios o garganta, dificultad para respirar o diarrea intensa. Contacte a los servicios de emergencia locales o a un farmacéutico.",
+      "fr": "Arrêtez et consultez en urgence en cas d'éruption cutanée, urticaire, gonflement des lèvres ou gorge, gêne respiratoire ou diarrhée sévère. Contactez les services d'urgence locaux ou un pharmacien.",
+      "pt": "Interrompa e procure ajuda urgente em caso de manchas na pele, coceira intensa, inchaço nos lábios ou garganta, falta de ar ou diarreia forte. Procure os serviços de emergência locais ou um farmacêutico.",
+      "hi": "यदि शरीर पर दाने, पित्ती, होंठ या गले में सूजन, सांस लेने में कठिनाई या गंभीर पतला दस्त हो तो दवा बंद करें और तुरंत मदद लें। अपनी स्थानीय आपातकालीन सेवाओं या फार्मासिस्ट से संपर्क करें।",
+      "ar": "توقف واطلب مساعدة عاجلة عند ظهور طفح جلدي واسع أو شرى أو تورم الشفتين أو الحلق أو صعوبة التنفس أو إسهال مائي شديد. تواصل مع خدمات الطوارئ المحلية أو الصيدلي."
+    },
+    "translationReviewed": {
+      "en": true,
+      "es": false,
+      "fr": false,
+      "pt": false,
+      "hi": false,
+      "ar": false
+    },
+    "sources": [
+      "WHO Essential Medicines List",
+      "WHO ATC"
+    ],
+    "verified": false,
+    "instructionIcons": [
+      "with-water",
+      "complete-the-course"
+    ],
+    "forms": [],
+    "visualsReviewed": false
+  },
+  {
+    "id": "metformin",
+    "inn": "Metformin",
+    "aliases": [
+      "metformin hydrochloride",
+      "metformin hcl"
+    ],
+    "brandExamples": [
+      "Glucophage",
+      "Glycomet",
+      "Diaformin",
+      "Stagid",
+      "Glifage"
+    ],
+    "atcCode": "A10BA02",
+    "purpose": {
+      "en": "Helps lower and control blood sugar levels in people with type 2 diabetes.",
+      "es": "Ayuda a bajar y controlar los niveles de azúcar en la sangre en personas con diabetes tipo 2.",
+      "fr": "Aide à réduire et contrôler la glycémie chez les personnes atteintes de diabète de type 2.",
+      "pt": "Ajuda a reduzir e controlar os níveis de açúcar no sangue em pessoas com diabetes tipo 2.",
+      "hi": "टाइप 2 मधुमेह (डायबिटीज) वाले लोगों में ब्लड शुगर के स्तर को कम और नियंत्रित करने में मदद करता है।",
+      "ar": "يساعد في خفض مستوى السكر في الدم والتحكم فيه لدى المصابين بداء السكري من النوع الثاني."
+    },
+    "howToTake": {
+      "en": "Take with or right after meals to reduce stomach upset. Swallow extended-release tablets whole without crushing or chewing.",
+      "es": "Tómelo con las comidas o justo después para reducir molestias estomacales. Trague enteras las tabletas de liberación prolongada sin triturarlas.",
+      "fr": "Prenez-le pendant ou juste après les repas pour limiter les troubles digestifs. Avalez entiers les comprimés à libération prolongée.",
+      "pt": "Tome durante ou logo após as refeições para reduzir desconforto no estômago. Engula inteiros os comprimidos de liberação prolongada.",
+      "hi": "पेट खराब होने से बचने के लिए इसे भोजन के साथ या तुरंत बाद लें। एक्सटेंडेड-रिलीज़ गोलियों को बिना तोड़े या चबाए पूरा निगलें।",
+      "ar": "تناوله مع الوجبات أو بعدها مباشرة لتقليل اضطراب المعدة. ابتلع الأقراص ممتدة المفعول كاملة دون سحقها أو مضغها."
+    },
+    "avoid": {
+      "en": "Avoid heavy alcohol drinking. Tell doctors before medical scans using contrast dye or if you have severe dehydration, kidney disease, or liver disease.",
+      "es": "Evite el consumo excesivo de alcohol. Avise a su médico antes de estudios con contraste o si tiene deshidratación grave, enfermedad renal o hepática.",
+      "fr": "Évitez l'alcool en excès. Prévenez votre médecin avant un examen avec produit de contraste ou en cas de maladie rénale, hépatique ou déshydratation sévère.",
+      "pt": "Evite excesso de álcool. Avise o médico antes de exames com contraste ou se tiver desidratação grave, problema nos rins ou no fígado.",
+      "hi": "अधिक शराब पीने से बचें। कंट्रास्ट डाई वाले स्कैन से पहले या गंभीर निर्जलीकरण, किडनी या लिवर रोग होने पर डॉक्टर को बताएं।",
+      "ar": "تجنب الإفراط في الكحول. أخبر الأطباء قبل فحوصات الأشعة بالصبغة أو إذا كنت تعاني من جفاف شديد أو مرض في الكلى أو الكبد."
+    },
+    "sideEffects": {
+      "en": "Nausea, loose stools, gas, or metallic taste are common when starting and often settle after a couple of weeks.",
+      "es": "Náuseas, heces blandas, gases o sabor metálico son frecuentes al inicio y suelen mejorar en un par de semanas.",
+      "fr": "Nausées, selles molles, ballonnements ou goût métallique sont fréquents au début et diminuent souvent après quelques semaines.",
+      "pt": "Náuseas, fezes moles, gases ou gosto metálico são comuns no início e costumam melhorar após algumas semanas.",
+      "hi": "शुरुआत में मतली, पतले दस्त, गैस या मुंह में धातु जैसा स्वाद आम है और अक्सर कुछ हफ्तों में ठीक हो जाता है।",
+      "ar": "الغثيان أو ليونة البراز أو الغازات أو الطعم المعدني شائعة في البداية وغالباً ما تخف بعد أسبوعين."
+    },
+    "seeDoctorIf": {
+      "en": "Seek urgent care for unusual extreme tiredness, muscle pain, rapid or difficult breathing, feeling cold, or persistent vomiting. Contact your local emergency services or a pharmacist.",
+      "es": "Busque atención urgente ante cansancio extremo inusual, dolor muscular, respiración rápida o difícil, sensación de frío o vómitos persistentes. Contacte a los servicios de emergencia locales o a un farmacéutico.",
+      "fr": "Consultez en urgence en cas de fatigue extrême inhabituelle, douleurs musculaires, respiration rapide, sensation de froid ou vomissements persistants. Contactez les services d'urgence locaux ou un pharmacien.",
+      "pt": "Procure atendimento urgente em caso de cansaço extremo incomum, dor muscular, respiração rápida, sensação de frio ou vômitos persistentes. Procure os serviços de emergência locais ou um farmacêutico.",
+      "hi": "असामान्य अत्यधिक थकान, मांसपेशियों में दर्द, तेज या कठिन सांस, ठंड लगना या लगातार उल्टी होने पर तुरंत मदद लें। अपनी स्थानीय आपातकालीन सेवाओं या फार्मासिस्ट से संपर्क करें।",
+      "ar": "اطلب رعاية عاجلة عند الشعور بإرهاق شديد غير معتاد أو ألم عضلي أو تنفس سريع أو صعب أو شعور بالبرد أو قيء مستمر. تواصل مع خدمات الطوارئ المحلية أو الصيدلي."
+    },
+    "translationReviewed": {
+      "en": true,
+      "es": false,
+      "fr": false,
+      "pt": false,
+      "hi": false,
+      "ar": false
+    },
+    "sources": [
+      "WHO Essential Medicines List",
+      "WHO ATC"
+    ],
+    "verified": false,
+    "instructionIcons": [
+      "with-food",
+      "do-not-crush",
+      "no-alcohol"
+    ],
+    "forms": [
+      "tablet"
+    ],
+    "visualsReviewed": false
+  },
+  {
+    "id": "amlodipine",
+    "inn": "Amlodipine",
+    "aliases": [
+      "amlodipine besylate",
+      "amlodipine besilate",
+      "amlodipine maleate",
+      "amlodipine mesylate"
+    ],
+    "brandExamples": [
+      "Norvasc",
+      "Istin",
+      "Amlor",
+      "Amlokind",
+      "Stamlo"
+    ],
+    "atcCode": "C08CA01",
+    "purpose": {
+      "en": "Lowers high blood pressure and helps prevent chest pain (angina) by relaxing blood vessels.",
+      "es": "Reduce la presión arterial alta y ayuda a prevenir el dolor de pecho (angina) al relajar los vasos sanguíneos.",
+      "fr": "Fait baisser l'hypertension artérielle et aide à prévenir les douleurs thoraciques (angine de poitrine) en relaxant les vaisseaux.",
+      "pt": "Baixa a pressão arterial alta e ajuda a prevenir dor no peito (angina) relaxando os vasos sanguíneos.",
+      "hi": "रक्त वाहिकाओं को आराम देकर उच्च रक्तचाप (हाई ब्लड प्रेशर) को कम करता है और सीने के दर्द (एंजाइना) को रोकने में मदद करता है।",
+      "ar": "يخفض ضغط الدم المرتفع ويساعد في الوقاية من ألم الصدر (الذبحة الصدرية) عبر إرخاء الأوعية الدموية."
+    },
+    "howToTake": {
+      "en": "Take once daily at the same time each day, with or without food. Keep taking it even if you feel fine, and do not stop suddenly without medical advice.",
+      "es": "Tómelo una vez al día a la misma hora, con o sin comida. Continúe tomándolo aunque se sienta bien y no lo suspenda de golpe sin indicación médica.",
+      "fr": "Prenez-le une fois par jour à heure fixe, avec ou sans nourriture. Continuez le traitement même si vous vous sentez bien, sans arrêt brutal.",
+      "pt": "Tome uma vez ao dia no mesmo horário, com ou sem alimentos. Continue usando mesmo se sentir bem e não pare de repente sem orientação médica.",
+      "hi": "रोज़ एक ही समय पर दिन में एक बार भोजन के साथ या बिना लें। अच्छा महसूस होने पर भी इसे जारी रखें और डॉक्टर की सलाह के बिना अचानक बंद न करें।",
+      "ar": "تناوله مرة واحدة يومياً في نفس الوقت، مع الطعام أو بدونه. استمر في تناوله حتى لو شعرت بالتحسن، ولا تتوقف فجأة دون استشارة طبية."
+    },
+    "avoid": {
+      "en": "Avoid large amounts of grapefruit or grapefruit juice. Rise slowly from sitting or lying down if you feel lightheaded.",
+      "es": "Evite grandes cantidades de toronja (pomelo) o su jugo. Levántese despacio si siente mareos.",
+      "fr": "Évitez de grandes quantités de pamplemousse ou de jus de pamplemousse. Levez-vous lentement en cas de vertige.",
+      "pt": "Evite grandes quantidades de toranja (grapefruit) ou seu suco. Levante-se devagar se sentir tontura.",
+      "hi": "अधिक मात्रा में चकोतरा (ग्रेपफ्रूट) या उसके जूस से बचें। चक्कर आने पर बैठने या लेटने के बाद धीरे उठें।",
+      "ar": "تجنب الكميات الكبيرة من الجريب فروت أو عصيره. انهض ببطء من الجلوس أو الاستلقاء إذا شعرت بدوار."
+    },
+    "sideEffects": {
+      "en": "Ankle or foot swelling, warm flushing of the face, mild headache, dizziness, or tiredness.",
+      "es": "Hinchazón de tobillos o pies, rubor facial, dolor de cabeza leve, mareos o cansancio.",
+      "fr": "Gonflement des chevilles ou pieds, bouffées de chaleur, léger mal de tête, vertiges ou fatigue.",
+      "pt": "Inchaço nos tornozelos ou pés, vermelhidão no rosto, dor de cabeça leve, tontura ou cansaço.",
+      "hi": "टखनों या पैरों में सूजन, चेहरे पर गर्मी या लालिमा, हल्का सिरदर्द, चक्कर आना या थकान।",
+      "ar": "تورم الكاحلين أو القدمين أو احمرار الوجه أو صداع خفيف أو دوخة أو تعب."
+    },
+    "seeDoctorIf": {
+      "en": "Seek prompt medical care for worsening chest pain, fainting, rapid or irregular heartbeat, or severe swelling. Contact your local emergency services or a pharmacist.",
+      "es": "Busque atención médica ante dolor de pecho que empeora, desmayos, latidos rápidos o irregulares o hinchazón intensa. Contacte a los servicios de emergencia locales o a un farmacéutico.",
+      "fr": "Consultez rapidement en cas d'aggravation d'une douleur thoracique, malaise, battements cardiaques rapides ou gonflement important. Contactez les services d'urgence locaux ou un pharmacien.",
+      "pt": "Procure atendimento médico se houver dor no peito piorando, desmaio, batimentos acelerados ou inchaço intenso. Procure os serviços de emergência locais ou um farmacêutico.",
+      "hi": "सीने में बढ़ता दर्द, बेहोशी, तेज या अनियमित धड़कन, या गंभीर सूजन होने पर तुरंत चिकित्सा सहायता लें। अपनी स्थानीय आपातकालीन सेवाओं या फार्मासिस्ट से संपर्क करें।",
+      "ar": "اطلب الرعاية الطبية فوراً عند تفاقم ألم الصدر أو الإغماء أو تسارع أو عدم انتظام نبضات القلب أو التورم الشديد. تواصل مع خدمات الطوارئ المحلية أو الصيدلي."
+    },
+    "translationReviewed": {
+      "en": true,
+      "es": false,
+      "fr": false,
+      "pt": false,
+      "hi": false,
+      "ar": false
+    },
+    "sources": [
+      "WHO Essential Medicines List",
+      "WHO ATC"
+    ],
+    "verified": false,
+    "instructionIcons": [],
+    "forms": [],
+    "visualsReviewed": false
+  },
+  {
+    "id": "omeprazole",
+    "inn": "Omeprazole",
+    "aliases": [
+      "omeprazole magnesium",
+      "omeprazole sodium",
+      "omeprazol"
+    ],
+    "brandExamples": [
+      "Prilosec",
+      "Losec",
+      "Omez",
+      "Mopral",
+      "Genoprazol"
+    ],
+    "atcCode": "A02BC01",
+    "purpose": {
+      "en": "Reduces stomach acid to relieve heartburn, acid reflux, and help heal stomach ulcers.",
+      "es": "Reduce el ácido del estómago para aliviar la acidez, el reflujo y ayudar a curar úlceras gástricas.",
+      "fr": "Réduit l'acidité de l'estomac pour soulager les brûlures d'estomac, le reflux et aider à cicatriser les ulcères.",
+      "pt": "Reduz o ácido do estômago para aliviar azia, refluxo e ajudar a cicatrizar úlceras gástricas.",
+      "hi": "सीने की जलन, एसिड रिफ्लक्स से राहत देने और पेट के अल्सर को ठीक करने के लिए पेट के एसिड को कम करता है।",
+      "ar": "يقلل حمض المعدة لتخفيف حرقة المعدة والارتجاع الحمضي والمساعدة في التئام قرحة المعدة."
+    },
+    "howToTake": {
+      "en": "Take 30 to 60 minutes before a meal, usually in the morning. Swallow capsules or tablets whole with water; do not crush or chew.",
+      "es": "Tómelo de 30 a 60 minutos antes de una comida, normalmente por la mañana. Trague las cápsulas o tabletas enteras con agua sin triturarlas.",
+      "fr": "Prenez-le 30 à 60 minutes avant un repas, généralement le matin. Avalez les gélules ou comprimés entiers sans les croquer.",
+      "pt": "Tome 30 a 60 minutos antes de uma refeição, geralmente pela manhã. Engula inteiro com água sem mastigar ou partir.",
+      "hi": "भोजन से 30 से 60 मिनट पहले, आमतौर पर सुबह लें। कैप्सूल या गोली को पानी के साथ पूरा निगलें; चबाएं या तोड़ें नहीं।",
+      "ar": "تناوله قبل الوجبة بـ 30 إلى 60 دقيقة، عادةً في الصباح. ابتلع الكبسولات أو الأقراص كاملة مع الماء دون مضغ أو سحق."
+    },
+    "avoid": {
+      "en": "Do not take for long periods without checking with a doctor. Tell your pharmacist if you take blood thinners, antifungal medicines, or HIV medicines.",
+      "es": "No lo tome durante largos periodos sin consultar a un médico. Avise a su farmacéutico si usa anticoagulantes u otros tratamientos crónicos.",
+      "fr": "Ne l'utilisez pas sur une longue durée sans avis médical. Informez votre pharmacien si vous prenez des anticoagulants ou d'autres traitements.",
+      "pt": "Não use por longos períodos sem acompanhamento médico. Avise o farmacêutico se usa anticoagulantes ou outros remédios contínuos.",
+      "hi": "डॉक्टर की सलाह के बिना लंबे समय तक न लें। यदि आप खून पतला करने की दवा या अन्य नियमित दवाएं लेते हैं तो फार्मासिस्ट को बताएं।",
+      "ar": "لا تستخدمه لفترات طويلة دون استشارة الطبيب. أخبر الصيدلي إذا كنت تتناول مميعات الدم أو أدوية أخرى."
+    },
+    "sideEffects": {
+      "en": "Headache, mild nausea, stomach ache, gas, or mild diarrhea or constipation.",
+      "es": "Dolor de cabeza, náuseas leves, dolor de estómago, gases, diarrea leve o estreñimiento.",
+      "fr": "Maux de tête, légères nausées, douleurs abdominales, gaz, diarrhée légère ou constipation.",
+      "pt": "Dor de cabeça, náusea leve, dor abdominal, gases, diarreia leve ou prisão de ventre.",
+      "hi": "सिरदर्द, हल्की मतली, पेट दर्द, गैस, या हल्का दस्त या कब्ज।",
+      "ar": "صداع أو غثيان خفيف أو ألم بسيط في المعدة أو غازات أو إسهال أو إمساك خفيف."
+    },
+    "seeDoctorIf": {
+      "en": "See a doctor promptly for trouble swallowing, unintended weight loss, persistent watery diarrhea, vomiting blood, or black stools. Contact your local emergency services or a pharmacist.",
+      "es": "Consulte pronto si tiene dificultad para tragar, pérdida de peso involuntaria, diarrea intensa, vómito con sangre o heces negras. Contacte a los servicios de emergencia locales o a un farmacéutico.",
+      "fr": "Consultez rapidement en cas de difficulté à avaler, perte de poids inexpliquée, diarrhée persistante, vomissements de sang ou selles noires. Contactez les services d'urgence locaux ou un pharmacien.",
+      "pt": "Procure um médico em caso de dificuldade para engolir, perda de peso sem causa, diarreia persistente, vômito com sangue ou fezes escuras. Procure os serviços de emergência locais ou um farmacêutico.",
+      "hi": "निगलने में कठिनाई, बिना कारण वजन कम होना, लगातार पतला दस्त, खून की उल्टी या काला मल आने पर तुरंत डॉक्टर को दिखाएं। अपनी स्थानीय आपातकालीन सेवाओं या फार्मासिस्ट से संपर्क करें।",
+      "ar": "راجع الطبيب فوراً عند صعوبة البلع أو فقدان الوزن غير المبرر أو الإسهال المائي المستمر أو قيء الدم أو البراز الأسود. تواصل مع خدمات الطوارئ المحلية أو الصيدلي."
+    },
+    "translationReviewed": {
+      "en": true,
+      "es": false,
+      "fr": false,
+      "pt": false,
+      "hi": false,
+      "ar": false
+    },
+    "sources": [
+      "WHO Essential Medicines List",
+      "WHO ATC"
+    ],
+    "verified": false,
+    "instructionIcons": [
+      "empty-stomach",
+      "morning",
+      "with-water",
+      "do-not-crush"
+    ],
+    "forms": [
+      "capsule",
+      "tablet"
+    ],
+    "visualsReviewed": false
+  },
+  {
+    "id": "salbutamol",
+    "inn": "Salbutamol",
+    "aliases": [
+      "albuterol",
+      "salbutamol sulfate",
+      "salbutamol sulphate",
+      "albuterol sulfate"
+    ],
+    "brandExamples": [
+      "Ventolin",
+      "Asthalin",
+      "ProAir",
+      "Airomir",
+      "Aerolin"
+    ],
+    "atcCode": "R03AC02",
+    "purpose": {
+      "en": "Quickly opens narrowed airways to relieve wheezing, shortness of breath, and chest tightness in asthma or breathing conditions.",
+      "es": "Abre rápidamente las vías respiratorias para aliviar silbidos en el pecho, falta de aire y opresión en asma u otros problemas respiratorios.",
+      "fr": "Ouvre rapidement les voies respiratoires pour soulager la respiration sifflante, l'essoufflement et l'oppression thoracique.",
+      "pt": "Abre rapidamente as vias aéreas para aliviar chiado no peito, falta de ar e aperto no peito na asma ou problemas respiratórios.",
+      "hi": "अस्थमा या सांस की समस्या में घरघराहट, सांस फूलने और सीने की जकड़न से राहत देने के लिए श्वासनली को तुरंत खोलता है।",
+      "ar": "يفتح الشعب الهوائية الضيقة بسرعة لتخفيف الصفير وضيق التنفس وضيق الصدر في الربو ومشكلات التنفس."
+    },
+    "howToTake": {
+      "en": "Shake the inhaler well before each puff. Breathe out fully, inhale slowly while pressing, and hold your breath for about 10 seconds if comfortable. Rinse mouth if advised.",
+      "es": "Agite bien el inhalador antes de cada inhalación. Suelte el aire, inhale despacio al presionar y mantenga el aire unos 10 segundos si puede.",
+      "fr": "Agitez bien l'inhalateur avant chaque bouffée. Expirez, inspirez lentement en pressant, puis retenez votre respiration environ 10 secondes si possible.",
+      "pt": "Agite bem o inalador antes de cada jato. Solte o ar, inspire devagar ao pressionar e segure a respiração por cerca de 10 segundos se possível.",
+      "hi": "हर पफ से पहले इनहेलर को अच्छी तरह हिलाएं। सांस बाहर छोड़ें, दबाते समय धीरे से सांस अंदर लें और आराम से लगभग 10 सेकंड रोकें।",
+      "ar": "رجّ البخاخ جيداً قبل كل بخة. أخرج النفس بالكامل، استنشق ببطء أثناء الضغط، واحبس نفسك حوالي 10 ثوانٍ إذا استطعت."
+    },
+    "avoid": {
+      "en": "Do not exceed the number of puffs prescribed. Tell a doctor if you have heart rhythm problems, high blood pressure, or thyroid disease.",
+      "es": "No supere el número de inhalaciones indicadas. Avise a su médico si tiene problemas del ritmo cardíaco, presión alta o enfermedad tiroidea.",
+      "fr": "Ne dépassez pas le nombre de bouffées prescrites. Informez votre médecin en cas de troubles du rythme cardiaque, hypertension ou maladie thyroïdienne.",
+      "pt": "Não ultrapasse a quantidade de jatos recomendada. Avise seu médico se tiver problemas cardíacos, pressão alta ou doença da tireoide.",
+      "hi": "निर्धारित पफ की संख्या से अधिक उपयोग न करें। यदि आपको दिल की धड़कन, हाई ब्लड प्रेशर या थायरॉइड की समस्या है तो डॉक्टर को बताएं।",
+      "ar": "لا تتجاوز عدد البخات الموصوفة. أخبر الطبيب إذا كنت تعاني من اضطراب نبض القلب أو ارتفاع الضغط أو أمراض الغدة الدرقية."
+    },
+    "sideEffects": {
+      "en": "Temporary shaky hands, faster heartbeat, mild nervousness, or headache for a short time after use.",
+      "es": "Temblor temporal en las manos, latidos más rápidos, nerviosismo leve o dolor de cabeza breve tras usarlo.",
+      "fr": "Tremblement passager des mains, battements cardiaques plus rapides, légère nervosité ou mal de tête.",
+      "pt": "Tremor passageiro nas mãos, coração acelerado, leve nervosismo ou dor de cabeça após o uso.",
+      "hi": "उपयोग के बाद कुछ समय के लिए हाथों में हल्का कंपन, तेज धड़कन, थोड़ी घबराहट या सिरदर्द।",
+      "ar": "ارتعاش مؤقت في اليدين أو تسارع نبض القلب أو توتر خفيف أو صداع لفترة قصيرة بعد الاستخدام."
+    },
+    "seeDoctorIf": {
+      "en": "Seek emergency help immediately if breathing does not improve after your reliever inhaler, if you struggle to speak full sentences, or if lips turn blue. Contact your local emergency services or a pharmacist.",
+      "es": "Busque ayuda de emergencia de inmediato si la respiración no mejora tras usar el inhalador, si le cuesta hablar frases completas o si los labios se ponen azulados. Contacte a los servicios de emergencia locales o a un farmacéutico.",
+      "fr": "Appelez une aide d'urgence immédiatement si la respiration ne s'améliore pas après l'inhalateur, si parler devient difficile ou si les lèvres bleuissent. Contactez les services d'urgence locaux ou un pharmacien.",
+      "pt": "Procure ajuda de emergência imediatamente se a respiração não melhorar após o inalador, se tiver dificuldade para falar ou se os lábios ficarem arroxeados. Procure os serviços de emergência locais ou um farmacêutico.",
+      "hi": "यदि इनहेलर के बाद भी सांस में सुधार न हो, पूरा वाक्य बोलने में कठिनाई हो या होंठ नीले पड़ें तो तुरंत आपातकालीन सहायता लें। अपनी स्थानीय आपातकालीन सेवाओं या फार्मासिस्ट से संपर्क करें।",
+      "ar": "اطلب مساعدة طارئة فوراً إذا لم يتحسن التنفس بعد استخدام البخاخ أو واجهت صعوبة في التحدث بجمل كاملة أو ازرقاق الشفتين. تواصل مع خدمات الطوارئ المحلية أو الصيدلي."
+    },
+    "translationReviewed": {
+      "en": true,
+      "es": false,
+      "fr": false,
+      "pt": false,
+      "hi": false,
+      "ar": false
+    },
+    "sources": [
+      "WHO Essential Medicines List",
+      "WHO ATC"
+    ],
+    "verified": false,
+    "instructionIcons": [
+      "shake-well"
+    ],
+    "forms": [
+      "inhaler"
+    ],
+    "visualsReviewed": false
+  },
+  {
+    "id": "cetirizine",
+    "inn": "Cetirizine",
+    "aliases": [
+      "cetirizine dihydrochloride",
+      "cetirizine hydrochloride",
+      "cetirizine hcl"
+    ],
+    "brandExamples": [
+      "Zyrtec",
+      "Reactine",
+      "Cetzine",
+      "Virlix",
+      "Alerid"
+    ],
+    "atcCode": "R06AE07",
+    "purpose": {
+      "en": "Relieves allergy symptoms such as sneezing, runny or itchy nose, watery eyes, and itchy skin hives.",
+      "es": "Alivia los síntomas de alergia como estornudos, congestión o picazón nasal, ojos llorosos y ronchas con picazón.",
+      "fr": "Soulage les symptômes d'allergie tels que les éternuements, le nez qui coule, les yeux larmoyants et l'urticaire.",
+      "pt": "Alivia sintomas de alergia como espirros, nariz escorrendo ou coçando, olhos lacrimejantes e urticária.",
+      "hi": "छींक आना, नाक बहना या खुजली, आंखों से पानी आना और त्वचा पर खुजली वाले दाने (पित्ती) जैसे एलर्जी के लक्षणों से राहत देता है।",
+      "ar": "يخفف أعراض الحساسية مثل العطس وسيلان أو حكة الأنف وتدميع العينين وحكة الجلد والشرى."
+    },
+    "howToTake": {
+      "en": "Take once daily with water, with or without food. Many people prefer taking it in the evening in case it causes sleepiness.",
+      "es": "Tómelo una vez al día con agua, con o sin alimentos. Muchas personas prefieren tomarlo por la noche por si causa sueño.",
+      "fr": "Prenez-le une fois par jour avec de l'eau, avec ou sans nourriture. Beaucoup préfèrent le soir en cas de somnolence.",
+      "pt": "Tome uma vez ao dia com água, com ou sem alimentos. Muitas pessoas preferem tomar à noite caso dê sono.",
+      "hi": "दिन में एक बार पानी के साथ, भोजन के साथ या बिना लें। यदि नींद आए तो कई लोग इसे शाम को लेना पसंद करते हैं।",
+      "ar": "تناوله مرة واحدة يومياً مع الماء، مع الطعام أو بدونه. يفضل الكثيرون تناوله مساءً تحسباً للنعاس."
+    },
+    "avoid": {
+      "en": "Avoid alcohol and other sedating medicines. Be careful driving or operating machinery until you know if it makes you drowsy. Ask a pharmacist if you have kidney disease.",
+      "es": "Evite el alcohol y otros medicamentos que den sueño. Tenga cuidado al conducir hasta saber si le produce somnolencia. Consulte a un farmacéutico si tiene enfermedad renal.",
+      "fr": "Évitez l'alcool et les médicaments sédatifs. Soyez prudent au volant tant que vous ne connaissez pas son effet sur votre vigilance. Demandez conseil en cas de maladie rénale.",
+      "pt": "Evite álcool e outros remédios que dão sono. Tenha cuidado ao dirigir até saber se causa sonolência. Consulte um farmacêutico se tiver doença renal.",
+      "hi": "शराब और नींद लाने वाली अन्य दवाओं से बचें। गाड़ी या मशीन चलाने से पहले देख लें कि कहीं इससे सुस्ती तो नहीं आ रही। किडनी रोग होने पर फार्मासिस्ट से पूछें।",
+      "ar": "تجنب الكحول والأدوية المهدئة الأخرى. احذر عند القيادة حتى تعرف مدى تأثيره على يقظتك. استشر الصيدلي إذا كنت تعاني من مرض في الكلى."
+    },
+    "sideEffects": {
+      "en": "Mild drowsiness, dry mouth, tiredness, or mild headache.",
+      "es": "Somnolencia leve, boca seca, cansancio o dolor de cabeza leve.",
+      "fr": "Légère somnolence, bouche sèche, fatigue ou mal de tête léger.",
+      "pt": "Sonolência leve, boca seca, cansaço ou dor de cabeça leve.",
+      "hi": "हल्की नींद या सुस्ती, मुंह सूखना, थकान या हल्का सिरदर्द।",
+      "ar": "نعاس خفيف أو جفاف الفم أو تعب أو صداع خفيف."
+    },
+    "seeDoctorIf": {
+      "en": "Seek urgent care if allergy symptoms include swollen lips, tongue, or throat, or trouble breathing—an oral tablet is not enough for a severe reaction. Contact your local emergency services or a pharmacist.",
+      "es": "Busque atención urgente si la alergia causa hinchazón de labios, lengua o garganta, o dificultad para respirar. Contacte a los servicios de emergencia locales o a un farmacéutico.",
+      "fr": "Consultez en urgence en cas de gonflement des lèvres, de la langue ou de la gorge, ou de difficulté à respirer. Contactez les services d'urgence locaux ou un pharmacien.",
+      "pt": "Procure atendimento urgente se houver inchaço nos lábios, língua ou garganta, ou falta de ar. Procure os serviços de emergência locais ou um farmacêutico.",
+      "hi": "यदि एलर्जी के साथ होंठ, जीभ या गले में सूजन हो या सांस लेने में दिक्कत हो तो तुरंत आपातकालीन मदद लें। अपनी स्थानीय आपातकालीन सेवाओं या फार्मासिस्ट से संपर्क करें।",
+      "ar": "اطلب رعاية عاجلة إذا شملت الحساسية تورم الشفتين أو اللسان أو الحلق أو صعوبة التنفس. تواصل مع خدمات الطوارئ المحلية أو الصيدلي."
+    },
+    "translationReviewed": {
+      "en": true,
+      "es": false,
+      "fr": false,
+      "pt": false,
+      "hi": false,
+      "ar": false
+    },
+    "sources": [
+      "WHO Essential Medicines List",
+      "WHO ATC"
+    ],
+    "verified": false,
+    "instructionIcons": [
+      "with-water",
+      "night",
+      "no-alcohol",
+      "may-cause-drowsiness",
+      "avoid-driving"
+    ],
+    "forms": [],
+    "visualsReviewed": false
+  },
+  {
+    "id": "aspirin",
+    "inn": "Acetylsalicylic acid",
+    "aliases": [
+      "aspirin",
+      "asa",
+      "acetylsalicylate",
+      "acido acetilsalicilico",
+      "acide acetylsalicylique"
+    ],
+    "brandExamples": [
+      "Bayer Aspirin",
+      "Disprin",
+      "Ecosprin",
+      "Kardégic",
+      "AAS"
+    ],
+    "atcCode": "B01AC06",
+    "purpose": {
+      "en": "At low daily doses prescribed by a doctor, helps prevent blood clots, heart attack, or stroke. At higher doses, relieves pain and fever in adults.",
+      "es": "En dosis bajas recetadas ayuda a prevenir coágulos, infartos o derrames. En dosis más altas alivia el dolor y la fiebre en adultos.",
+      "fr": "À faible dose prescrite, aide à prévenir les caillots sanguins, infarctus ou AVC. À dose plus élevée, soulage douleur et fièvre chez l'adulte.",
+      "pt": "Em doses baixas prescritas ajuda a prevenir coágulos, infarto ou AVC. Em doses maiores, alivia dor e febre em adultos.",
+      "hi": "डॉक्टर द्वारा बताई गई कम दैनिक खुराक में खून के थक्के, दिल के दौरे या स्ट्रोक को रोकने में मदद करता है। अधिक खुराक में वयस्कों के दर्द और बुखार में काम आता है।",
+      "ar": "بجرعات يومية منخفضة يصفها الطبيب يساعد في الوقاية من الجلطات والنوبات القلبية والسكتات. وبجرعات أعلى يخفف الألم والحمى لدى البالغين."
+    },
+    "howToTake": {
+      "en": "Take with water after food to reduce stomach irritation. Swallow enteric-coated tablets whole without crushing. Follow your doctor's exact daily dose.",
+      "es": "Tómelo con agua después de comer para reducir la irritación estomacal. Trague enteras las tabletas con cubierta entérica.",
+      "fr": "Prenez-le avec de l'eau après un repas pour limiter l'irritation gastrique. Avalez entiers les comprimés gastro-résistants.",
+      "pt": "Tome com água após comer para reduzir irritação no estômago. Engula inteiros os comprimidos revestidos.",
+      "hi": "पेट में जलन से बचने के लिए खाने के बाद पानी के साथ लें। एंटेरिक-कोटेड गोलियों को बिना तोड़े पूरा निगलें।",
+      "ar": "تناوله مع الماء بعد الطعام لتقليل تهيج المعدة. ابتلع الأقراص المغلفة معوياً كاملة دون سحقها."
+    },
+    "avoid": {
+      "en": "Never give to children or teenagers under 16 unless specifically prescribed by a specialist (risk of a rare serious condition). Avoid with stomach ulcers or bleeding disorders.",
+      "es": "Nunca lo dé a niños o adolescentes menores de 16 años salvo prescripción especialista. Evítelo si tiene úlceras o trastornos de sangrado.",
+      "fr": "Ne jamais donner aux enfants ou adolescents de moins de 16 ans sans avis spécialisé. Évitez en cas d'ulcère ou de troubles hémorragiques.",
+      "pt": "Nunca dê a crianças ou adolescentes menores de 16 anos sem prescrição especialista. Evite em caso de úlceras ou distúrbios de sangramento.",
+      "hi": "विशेषज्ञ डॉक्टर की सलाह के बिना 16 वर्ष से कम उम्र के बच्चों या किशोरों को कभी न दें। पेट के अल्सर या रक्तस्राव की समस्या में इससे बचें।",
+      "ar": "لا يُعطى أبداً للأطفال أو المراهقين دون 16 عاماً إلا بوصفة مختص. تجنبه مع قرحة المعدة أو اضطرابات النزيف."
+    },
+    "sideEffects": {
+      "en": "Indigestion, heartburn, mild stomach discomfort, or easier bruising.",
+      "es": "Indigestión, acidez, malestar estomacal leve o aparición más fácil de moretones.",
+      "fr": "Indigestion, brûlures d'estomac, léger inconfort digestif ou bleus plus faciles.",
+      "pt": "Indigestão, azia, desconforto estomacal leve ou hematomas mais fáceis.",
+      "hi": "अपच, सीने में जलन, पेट में हल्की असहजता या आसानी से नील पड़ना।",
+      "ar": "عسر الهضم أو حرقة المعدة أو اضطراب بسيط في المعدة أو سهولة ظهور الكدمات."
+    },
+    "seeDoctorIf": {
+      "en": "Seek urgent care for vomiting blood, black tarry stools, unusual heavy bleeding, ringing in the ears, or severe wheezing. Contact your local emergency services or a pharmacist.",
+      "es": "Busque atención urgente por vómito con sangre, heces negras, sangrado inusual, zumbido en oídos o falta de aire. Contacte a los servicios de emergencia locales o a un farmacéutico.",
+      "fr": "Consultez en urgence en cas de vomissements de sang, selles noires, saignements inhabituels, bourdonnements d'oreilles ou gêne respiratoire. Contactez les services d'urgence locaux ou un pharmacien.",
+      "pt": "Procure atendimento urgente em caso de vômito com sangue, fezes escuras, sangramento incomum, zumbido nos ouvidos ou falta de ar. Procure os serviços de emergência locais ou um farmacêutico.",
+      "hi": "खून की उल्टी, काला चिपचिपा मल, असामान्य भारी रक्तस्राव, कानों में घंटी बजना या तेज सांस फूलने पर तुरंत मदद लें। अपनी स्थानीय आपातकालीन सेवाओं या फार्मासिस्ट से संपर्क करें।",
+      "ar": "اطلب رعاية عاجلة عند قيء الدم أو البراز الأسود القطراني أو نزيف غير معتاد أو طنين الأذنين أو ضيق تنفس شديد. تواصل مع خدمات الطوارئ المحلية أو الصيدلي."
+    },
+    "translationReviewed": {
+      "en": true,
+      "es": false,
+      "fr": false,
+      "pt": false,
+      "hi": false,
+      "ar": false
+    },
+    "sources": [
+      "WHO Essential Medicines List",
+      "WHO ATC"
+    ],
+    "verified": false,
+    "instructionIcons": [
+      "with-water",
+      "with-food",
+      "do-not-crush"
+    ],
+    "forms": [
+      "tablet"
+    ],
+    "visualsReviewed": false
+  },
+  {
+    "id": "atorvastatin",
+    "inn": "Atorvastatin",
+    "aliases": [
+      "atorvastatin calcium",
+      "atorvastatina",
+      "atorvastatine"
+    ],
+    "brandExamples": [
+      "Lipitor",
+      "Atorva",
+      "Tahor",
+      "Storvas",
+      "Liponorm"
+    ],
+    "atcCode": "C10AA05",
+    "purpose": {
+      "en": "Lowers cholesterol and blood fats to reduce the risk of heart attack and stroke.",
+      "es": "Reduce el colesterol y las grasas en sangre para disminuir el riesgo de infarto y derrame cerebral.",
+      "fr": "Fait baisser le cholestérol et les lipides sanguins pour réduire le risque d'infarctus et d'AVC.",
+      "pt": "Reduz o colesterol e gorduras no sangue para diminuir o risco de infarto e AVC.",
+      "hi": "दिल के दौरे और स्ट्रोक के जोखिम को कम करने के लिए कोलेस्ट्रॉल और रक्त वसा को कम करता है।",
+      "ar": "يخفض الكوليسترول والدهون في الدم لتقليل خطر الإصابة بالنوبات القلبية والسكتات الدماغية."
+    },
+    "howToTake": {
+      "en": "Take once daily at any consistent time of day, with or without food. Continue daily unless your doctor tells you to stop.",
+      "es": "Tómelo una vez al día a una hora fija, con o sin alimentos. Continúe cada día salvo indicación médica.",
+      "fr": "Prenez-le une fois par jour à heure régulière, avec ou sans nourriture. Poursuivez chaque jour sauf avis médical.",
+      "pt": "Tome uma vez ao dia no mesmo horário, com ou sem alimentos. Continue diariamente salvo orientação médica.",
+      "hi": "दिन में एक बार किसी भी निश्चित समय पर भोजन के साथ या बिना लें। जब तक डॉक्टर न कहें, नियमित जारी रखें।",
+      "ar": "تناوله مرة واحدة يومياً في وقت ثابت، مع الطعام أو بدونه. استمر يومياً ما لم يطلب الطبيب التوقف."
+    },
+    "avoid": {
+      "en": "Do not use during pregnancy or breastfeeding. Avoid drinking large amounts of grapefruit juice or heavy alcohol.",
+      "es": "No lo use durante el embarazo o la lactancia. Evite grandes cantidades de jugo de toronja (pomelo) o alcohol en exceso.",
+      "fr": "Ne pas utiliser pendant la grossesse ou l'allaitement. Évitez de grandes quantités de jus de pamplemousse ou d'alcool.",
+      "pt": "Não use na gravidez ou amamentação. Evite grandes quantidades de suco de toranja ou excesso de álcool.",
+      "hi": "गर्भावस्था या स्तनपान के दौरान उपयोग न करें। अधिक मात्रा में ग्रेपफ्रूट जूस या भारी शराब से बचें।",
+      "ar": "لا يُستخدم أثناء الحمل أو الرضاعة. تجنب الكميات الكبيرة من عصير الجريب فروت أو الإفراط في الكحول."
+    },
+    "sideEffects": {
+      "en": "Mild muscle aches, joint stiffness, mild digestive upset, or headache.",
+      "es": "Dolores musculares leves, rigidez articular, malestar digestivo leve o dolor de cabeza.",
+      "fr": "Légères douleurs musculaires, raideur articulaire, inconfort digestif ou maux de tête.",
+      "pt": "Dores musculares leves, rigidez nas articulações, leve desconforto digestivo ou dor de cabeça.",
+      "hi": "मांसपेशियों में हल्का दर्द, जोड़ों में जकड़न, हल्की पाचन समस्या या सिरदर्द।",
+      "ar": "آلام عضلية خفيفة أو تيبس المفاصل أو اضطراب هضمي بسيط أو صداع."
+    },
+    "seeDoctorIf": {
+      "en": "Contact a doctor promptly for unexplained severe muscle pain, tenderness, weakness, dark brown urine, or yellowing of skin or eyes. Contact your local emergency services or a pharmacist.",
+      "es": "Consulte pronto ante dolor muscular intenso sin explicación, debilidad, orina oscura o color amarillento en piel u ojos. Contacte a los servicios de emergencia locales o a un farmacéutico.",
+      "fr": "Consultez rapidement en cas de douleurs musculaires intenses, faiblesse, urines foncées ou jaunissement de la peau ou des yeux. Contactez les services d'urgence locaux ou un pharmacien.",
+      "pt": "Procure um médico em caso de dor muscular forte sem explicação, fraqueza, urina escura ou pele/olhos amarelados. Procure os serviços de emergência locais ou um farmacêutico.",
+      "hi": "बिना कारण मांसपेशियों में तेज दर्द, कमजोरी, गहरे भूरे रंग का पेशाब या त्वचा/आंखों के पीले पड़ने पर तुरंत डॉक्टर से संपर्क करें। अपनी स्थानीय आपातकालीन सेवाओं या फार्मासिस्ट से संपर्क करें।",
+      "ar": "راجع الطبيب فوراً عند ألم أو ضعف عضلي شديد غير مبرر أو بول داكن أو اصفرار الجلد أو العينين. تواصل مع خدمات الطوارئ المحلية أو الصيدلي."
+    },
+    "translationReviewed": {
+      "en": true,
+      "es": false,
+      "fr": false,
+      "pt": false,
+      "hi": false,
+      "ar": false
+    },
+    "sources": [
+      "WHO Essential Medicines List",
+      "WHO ATC"
+    ],
+    "verified": false,
+    "instructionIcons": [
+      "no-alcohol"
+    ],
+    "forms": [],
+    "visualsReviewed": false
+  },
+  {
+    "id": "losartan",
+    "inn": "Losartan",
+    "aliases": [
+      "losartan potassium",
+      "losartana",
+      "losartan potasico"
+    ],
+    "brandExamples": [
+      "Cozaar",
+      "Losar",
+      "Aradois",
+      "Repace"
+    ],
+    "atcCode": "C09CA01",
+    "purpose": {
+      "en": "Lowers high blood pressure and helps protect the kidneys and heart from long-term strain.",
+      "es": "Reduce la presión arterial alta y ayuda a proteger los riñones y el corazón.",
+      "fr": "Fait baisser la tension artérielle et aide à protéger les reins et le cœur.",
+      "pt": "Baixa a pressão arterial alta e ajuda a proteger os rins e o coração.",
+      "hi": "हाई ब्लड प्रेशर को कम करता है और किडनी तथा हृदय को लंबे समय के नुकसान से बचाने में मदद करता है।",
+      "ar": "يخفض ضغط الدم المرتفع ويساعد على حماية الكلى والقلب من الإجهاد طويل الأمد."
+    },
+    "howToTake": {
+      "en": "Take once daily (or as prescribed) at the same time each day, with or without food. Keep taking it consistently even when you feel well.",
+      "es": "Tómelo una vez al día (o según receta) a la misma hora, con o sin alimentos. Manténgalo de forma constante aunque se sienta bien.",
+      "fr": "Prenez-le une fois par jour (ou selon l'ordonnance) à heure fixe, avec ou sans nourriture. Poursuivez régulièrement même si vous vous sentez bien.",
+      "pt": "Tome uma vez ao dia (ou conforme prescrição) no mesmo horário, com ou sem alimentos. Continue regularmente mesmo sentindo-se bem.",
+      "hi": "दिन में एक बार (या डॉक्टर के अनुसार) रोज़ एक ही समय पर भोजन के साथ या बिना लें। अच्छा महसूस होने पर भी नियमित लेते रहें।",
+      "ar": "تناوله مرة واحدة يومياً (أو حسب الوصفة) في نفس الوقت يومياً، مع الطعام أو بدونه. استمر بانتظام حتى لو شعرت بأنك بخير."
+    },
+    "avoid": {
+      "en": "Do not take during pregnancy. Avoid potassium supplements or potassium-based salt substitutes unless approved by your doctor.",
+      "es": "No lo tome durante el embarazo. Evite suplementos de potasio o sustitutos de sal con potasio salvo indicación médica.",
+      "fr": "Ne pas prendre pendant la grossesse. Évitez les compléments ou sels de substitution riches en potassium sans avis médical.",
+      "pt": "Não tome durante a gravidez. Evite suplementos de potássio ou substitutos do sal com potássio sem orientação médica.",
+      "hi": "गर्भावस्था के दौरान न लें। डॉक्टर की अनुमति के बिना पोटेशियम सप्लीमेंट या पोटेशियम वाले नमक के विकल्प से बचें।",
+      "ar": "لا يُؤخذ أثناء الحمل. تجنب مكملات البوتاسيوم أو بدائل الملح الغنية بالبوتاسيوم إلا بموافقة الطبيب."
+    },
+    "sideEffects": {
+      "en": "Dizziness when standing up, mild fatigue, or nasal congestion.",
+      "es": "Mareo al ponerse de pie, cansancio leve o congestión nasal.",
+      "fr": "Vertiges en se levant, fatigue légère ou nez bouché.",
+      "pt": "Tontura ao levantar, cansaço leve ou congestão nasal.",
+      "hi": "खड़े होने पर चक्कर आना, हल्की थकान या नाक बंद होना।",
+      "ar": "دوخة عند الوقوف أو تعب خفيف أو احتقان الأنف."
+    },
+    "seeDoctorIf": {
+      "en": "Seek urgent care for fainting, swelling of face, lips, or throat, very little urination, or irregular heartbeat. Contact your local emergency services or a pharmacist.",
+      "es": "Busque atención urgente ante desmayo, hinchazón de cara, labios o garganta, muy poca orina o latidos irregulares. Contacte a los servicios de emergencia locales o a un farmacéutico.",
+      "fr": "Consultez en urgence en cas de malaise, gonflement du visage ou de la gorge, urines très rares ou rythme cardiaque irrégulier. Contactez les services d'urgence locaux ou un pharmacien.",
+      "pt": "Procure atendimento urgente em caso de desmaio, inchaço no rosto ou garganta, pouquíssima urina ou batimentos irregulares. Procure os serviços de emergência locais ou um farmacêutico.",
+      "hi": "बेहोशी, चेहरे/होंठ/गले में सूजन, पेशाब बहुत कम होना या अनियमित धड़कन होने पर तुरंत मदद लें। अपनी स्थानीय आपातकालीन सेवाओं या फार्मासिस्ट से संपर्क करें।",
+      "ar": "اطلب رعاية عاجلة عند الإغماء أو تورم الوجه أو الشفتين أو الحلق أو قلة التبول الشديدة أو عدم انتظام نبض القلب. تواصل مع خدمات الطوارئ المحلية أو الصيدلي."
+    },
+    "translationReviewed": {
+      "en": true,
+      "es": false,
+      "fr": false,
+      "pt": false,
+      "hi": false,
+      "ar": false
+    },
+    "sources": [
+      "WHO Essential Medicines List",
+      "WHO ATC"
+    ],
+    "verified": false,
+    "instructionIcons": [],
+    "forms": [],
+    "visualsReviewed": false
+  },
+  {
+    "id": "azithromycin",
+    "inn": "Azithromycin",
+    "aliases": [
+      "azithromycin dihydrate",
+      "azithromycin monohydrate",
+      "azitromicina",
+      "azithromycine"
+    ],
+    "brandExamples": [
+      "Zithromax",
+      "Azithral",
+      "Z-Pak",
+      "Azee",
+      "Astro"
+    ],
+    "atcCode": "J01FA10",
+    "purpose": {
+      "en": "An antibiotic used to treat certain bacterial infections such as chest, sinus, throat, skin, or sexually transmitted infections. Does not treat viruses.",
+      "es": "Antibiótico para tratar ciertas infecciones bacterianas de pecho, senos nasales, garganta, piel o transmisión sexual. No trata virus.",
+      "fr": "Antibiotique utilisé contre certaines infections bactériennes (poumons, sinus, gorge, peau, infections sexuellement transmissibles). Inefficace contre les virus.",
+      "pt": "Antibiótico usado para certas infecções bacterianas no peito, seios da face, garganta, pele ou sexualmente transmissíveis. Não trata vírus.",
+      "hi": "यह एक एंटीबायोटिक है जो छाती, साइनस, गले, त्वचा या कुछ अन्य बैक्टीरियल संक्रमण का इलाज करता है। यह वायरल संक्रमण में काम नहीं करता।",
+      "ar": "مضاد حيوي يعالج أنواعاً محددة من العدوى البكتيرية مثل الصدر والجيوب والحلق والجلد. لا يعالج الفيروسات."
+    },
+    "howToTake": {
+      "en": "Take once daily with water, with or without food (taking with food can ease stomach upset). Complete every dose prescribed.",
+      "es": "Tómelo una vez al día con agua, con o sin alimentos. Complete todas las dosis recetadas.",
+      "fr": "Prenez-le une fois par jour avec de l'eau, avec ou sans nourriture. Terminez toutes les doses prescrites.",
+      "pt": "Tome uma vez ao dia com água, com ou sem alimentos. Complete todas as doses prescritas.",
+      "hi": "दिन में एक बार पानी के साथ, भोजन के साथ या बिना लें। डॉक्टर द्वारा बताई गई सभी खुराकें पूरी करें।",
+      "ar": "تناوله مرة واحدة يومياً مع الماء، مع الطعام أو بدونه. أكمل جميع الجرعات الموصوفة."
+    },
+    "avoid": {
+      "en": "Avoid if you have had allergies to macrolide antibiotics or liver problems after taking azithromycin. Tell a pharmacist if you have heart rhythm conditions.",
+      "es": "Evítelo si tuvo alergia a antibióticos macrólidos o problemas hepáticos previos con azitromicina. Informe al farmacéutico si tiene arritmias.",
+      "fr": "Évitez en cas d'allergie aux macrolides ou d'atteinte hépatique antérieure liée à ce médicament. Prévenez le pharmacien en cas de trouble du rythme cardiaque.",
+      "pt": "Evite se teve alergia a macrolídeos ou problema no fígado com azitromicina. Avise o farmacêutico se tiver arritmia cardíaca.",
+      "hi": "यदि आपको मैक्रोलाइड एंटीबायोटिक से एलर्जी या इससे पहले लिवर की समस्या हुई हो तो बचें। दिल की धड़कन की समस्या होने पर फार्मासिस्ट को बताएं।",
+      "ar": "تجنبه إذا كانت لديك حساسية من مضادات الماكروليد أو مشكلات سابقة في الكبد معه. أخبر الصيدلي إذا كنت تعاني من اضطرابات نبض القلب."
+    },
+    "sideEffects": {
+      "en": "Stomach cramps, nausea, loose stools, or mild headache.",
+      "es": "Cólicos estomacales, náuseas, heces blandas o dolor de cabeza leve.",
+      "fr": "Crampes d'estomac, nausées, selles molles ou léger mal de tête.",
+      "pt": "Cólicas no estômago, náuseas, fezes moles ou dor de cabeça leve.",
+      "hi": "पेट में ऐंठन, मतली, पतले दस्त या हल्का सिरदर्द।",
+      "ar": "تقلصات في المعدة أو غثيان أو ليونة البراز أو صداع خفيف."
+    },
+    "seeDoctorIf": {
+      "en": "Seek urgent care for fast or pounding heartbeat, dizziness or fainting, severe skin rash, yellowing of skin or eyes, or severe diarrhea. Contact your local emergency services or a pharmacist.",
+      "es": "Busque atención urgente ante palpitaciones rápidas, mareo o desmayo, sarpullido grave, piel u ojos amarillos o diarrea intensa. Contacte a los servicios de emergencia locales o a un farmacéutico.",
+      "fr": "Consultez en urgence en cas de palpitations rapides, malaise, éruption cutanée sévère, peau ou yeux jaunes ou diarrhée sévère. Contactez les services d'urgence locaux ou un pharmacien.",
+      "pt": "Procure atendimento urgente em caso de palpitações rápidas, tontura ou desmaio, erupção grave na pele, pele amarelada ou diarreia intensa. Procure os serviços de emergência locais ou um farmacêutico.",
+      "hi": "तेज या अनियमित धड़कन, चक्कर या बेहोशी, त्वचा पर गंभीर दाने, पीलिया या गंभीर दस्त होने पर तुरंत मदद लें। अपनी स्थानीय आपातकालीन सेवाओं या फार्मासिस्ट से संपर्क करें।",
+      "ar": "اطلب رعاية عاجلة عند خفقان القلب السريع أو الإغماء أو طفح جلدي شديد أو اصفرار الجلد أو العينين أو إسهال شديد. تواصل مع خدمات الطوارئ المحلية أو الصيدلي."
+    },
+    "translationReviewed": {
+      "en": true,
+      "es": false,
+      "fr": false,
+      "pt": false,
+      "hi": false,
+      "ar": false
+    },
+    "sources": [
+      "WHO Essential Medicines List",
+      "WHO ATC"
+    ],
+    "verified": false,
+    "instructionIcons": [
+      "with-water",
+      "complete-the-course"
+    ],
+    "forms": [],
+    "visualsReviewed": false
+  },
+  {
+    "id": "oral-rehydration-salts",
+    "inn": "Oral rehydration salts",
+    "aliases": [
+      "ors",
+      "oral rehydration solution",
+      "oral rehydration therapy",
+      "sales de rehidratacion oral",
+      "sels de rehydratation orale"
+    ],
+    "brandExamples": [
+      "Electral",
+      "Dioralyte",
+      "Pedialyte",
+      "Suero Oral",
+      "Hydralyte"
+    ],
+    "atcCode": "A07CA",
+    "purpose": {
+      "en": "Replaces lost water and essential salts to prevent or treat dehydration caused by diarrhea, vomiting, or heavy sweating.",
+      "es": "Repone el agua y las sales esenciales perdidas para prevenir o tratar la deshidratación por diarrea, vómitos o sudoración intensa.",
+      "fr": "Remplace l'eau et les sels essentiels perdus pour prévenir ou traiter la déshydratation due aux diarrhées, vomissements ou forte transpiration.",
+      "pt": "Repõe água e sais minerais perdidos para prevenir ou tratar desidratação por diarreia, vômitos ou suor intenso.",
+      "hi": "दस्त, उल्टी या अत्यधिक पसीने के कारण शरीर में पानी और जरूरी नमक की कमी (डिहाइड्रेशन) को पूरा करने और रोकने के लिए उपयोग होता है।",
+      "ar": "يعوض الماء والأملاح الأساسية المفقودة للوقاية من الجفاف أو علاجه بسبب الإسهال أو القيء أو التعرق الشديد."
+    },
+    "howToTake": {
+      "en": "Dissolve the full sachet in the exact amount of clean safe drinking water written on the packet. Sip slowly and frequently. Discard any unused mixed solution after 24 hours.",
+      "es": "Disuelva todo el sobre en la cantidad exacta de agua potable indicada en el paquete. Beba a sorbos lentos y frecuentes. Deseche el sobrante tras 24 horas.",
+      "fr": "Dissolvez tout le sachet dans la quantité exacte d'eau potable indiquée sur le paquet. Buvez par petites gorgées régulières. Jetez le reste après 24 heures.",
+      "pt": "Dissolva todo o sachê na quantidade exata de água potável indicada no pacote. Beba em pequenos goles frequentes. Descarte o restante após 24 horas.",
+      "hi": "पूरे पैकेट को पैक पर लिखी साफ पीने के पानी की सटीक मात्रा में घोलें। धीरे-धीरे बार-बार घूंट लें। 24 घंटे बाद बचा हुआ घोल फेंक दें।",
+      "ar": "أذب الكيس بالكامل في الكمية الدقيقة من ماء الشرب النظيف المكتوبة على العبوة. اشرب رشفات بطيئة ومتكررة. تخلص من المحلول المتبقي بعد 24 ساعة."
+    },
+    "avoid": {
+      "en": "Do not boil the solution after mixing, and do not mix with milk, juice, or extra sugar or salt. Ask a doctor if you have severe kidney or heart failure.",
+      "es": "No hierva la solución después de mezclarla ni la mezcle con leche, jugo, azúcar o sal extra. Consulte a un médico si tiene enfermedad renal o cardíaca grave.",
+      "fr": "Ne faites pas bouillir la solution après préparation et ne la mélangez pas avec du lait, du jus, du sucre ou du sel supplémentaire.",
+      "pt": "Não ferva a solução após misturar e não misture com leite, suco, açúcar ou sal extra. Consulte um médico em caso de doença renal ou cardíaca grave.",
+      "hi": "घोलने के बाद इसे उबालें नहीं और न ही दूध, जूस, अतिरिक्त चीनी या नमक मिलाएं। गंभीर किडनी या हृदय रोग में डॉक्टर से पूछें।",
+      "ar": "لا تغلِ المحلول بعد خلطه ولا تخلطه بالحليب أو العصير أو سكر أو ملح إضافي. استشر الطبيب في حالات قصور الكلى أو القلب الشديد."
+    },
+    "sideEffects": {
+      "en": "Very safe when mixed correctly. Drinking too quickly may trigger mild nausea or vomiting.",
+      "es": "Muy seguro si se prepara correctamente. Beber demasiado rápido puede causar náuseas o vómitos leves.",
+      "fr": "Très sûr s'il est correctement préparé. Boire trop vite peut provoquer de légères nausées.",
+      "pt": "Muito seguro quando preparado corretamente. Beber rápido demais pode causar leve náusea ou vômito.",
+      "hi": "सही मात्रा में घोलने पर यह बहुत सुरक्षित है। बहुत जल्दी पीने से हल्की मतली या उल्टी हो सकती है।",
+      "ar": "آمن جداً عند تحضيره بشكل صحيح. قد يسبب الشرب بسرعة كبيرة غثياناً أو قيئاً خفيفاً."
+    },
+    "seeDoctorIf": {
+      "en": "Seek urgent care if the person cannot keep fluids down, has sunken eyes, very little or no urine, blood in stool, high fever, or extreme drowsiness—especially in young children or older adults. Contact your local emergency services or a pharmacist.",
+      "es": "Busque atención urgente si no tolera líquidos, tiene ojos hundidos, muy poca orina, sangre en las heces, fiebre alta o somnolencia extrema. Contacte a los servicios de emergencia locales o a un farmacéutico.",
+      "fr": "Consultez en urgence en cas d'impossibilité de garder les liquides, yeux creux, urines très rares, sang dans les selles, forte fièvre ou somnolence extrême. Contactez les services d'urgence locaux ou un pharmacien.",
+      "pt": "Procure atendimento urgente se não conseguir reter líquidos, tiver olhos fundos, pouquíssima urina, sangue nas fezes, febre alta ou sonolência extrema. Procure os serviços de emergência locais ou um farmacêutico.",
+      "hi": "यदि व्यक्ति तरल नहीं पचा पा रहा, आंखें धंसी हों, पेशाब बहुत कम या बंद हो, मल में खून हो, तेज बुखार या अत्यधिक सुस्ती हो (खासकर बच्चों या बुजुर्गों में) तो तुरंत मदद लें। अपनी स्थानीय आपातकालीन सेवाओं या फार्मासिस्ट से संपर्क करें।",
+      "ar": "اطلب رعاية عاجلة عند عدم القدرة على الاحتفاظ بالسوائل أو غور العينين أو انقطاع البول أو وجود دم في البراز أو حمى شديدة أو خمول شديد، خاصة للأطفال وكبار السن. تواصل مع خدمات الطوارئ المحلية أو الصيدلي."
+    },
+    "translationReviewed": {
+      "en": true,
+      "es": false,
+      "fr": false,
+      "pt": false,
+      "hi": false,
+      "ar": false
+    },
+    "sources": [
+      "WHO Essential Medicines List",
+      "WHO ATC"
+    ],
+    "verified": false,
+    "instructionIcons": [
+      "with-water"
+    ],
+    "forms": [
+      "sachet"
+    ],
+    "visualsReviewed": false
+  },
+  {
+    "id": "warfarin",
+    "inn": "Warfarin",
+    "aliases": [
+      "warfarin sodium",
+      "varfarina",
+      "warfarine"
+    ],
+    "brandExamples": [
+      "Coumadin",
+      "Marevan",
+      "Warf",
+      "Jantoven"
+    ],
+    "atcCode": "B01AA03",
+    "purpose": {
+      "en": "A blood thinner (anticoagulant) that helps prevent dangerous blood clots in the legs, lungs, or heart.",
+      "es": "Anticoagulante que ayuda a prevenir coágulos sanguíneos peligrosos en piernas, pulmones o corazón.",
+      "fr": "Anticoagulant qui aide à prévenir les caillots sanguins dangereux dans les jambes, les poumons ou le cœur.",
+      "pt": "Anticoagulante que ajuda a prevenir coágulos sanguíneos perigosos nas pernas, pulmões ou coração.",
+      "hi": "यह खून पतला करने की दवा (एंटीकोआगुलेंट) है जो पैरों, फेफड़ों या हृदय में खतरनाक खून के थक्के बनने से रोकती है।",
+      "ar": "مميع للدم (مضاد للتخثر) يساعد على منع الجلطات الدموية الخطيرة في الساقين أو الرئتين أو القلب."
+    },
+    "howToTake": {
+      "en": "Take once daily at the exact same time each day, following your doctor's latest blood-test (INR) dose instructions. Never double up on a missed dose.",
+      "es": "Tómelo una vez al día exactamente a la misma hora según su último análisis de sangre (INR). Nunca duplique una dosis olvidada.",
+      "fr": "Prenez-le une fois par jour à la même heure selon votre dernier dosage sanguin (INR). Ne doublez jamais une dose oubliée.",
+      "pt": "Tome uma vez ao dia no mesmo horário seguindo seu último exame de sangue (INR). Nunca dobre uma dose esquecida.",
+      "hi": "रोज़ बिल्कुल एक ही समय पर डॉक्टर द्वारा बताई गई नवीनतम रक्त जांच (INR) खुराक के अनुसार लें। भूली हुई खुराक की भरपाई के लिए कभी दोहरी खुराक न लें।",
+      "ar": "تناوله مرة واحدة يومياً في نفس الوقت تماماً حسب آخر نتيجة فحص دم (INR) وتعليمات الطبيب. لا تضاعف الجرعة أبداً عند النسيان."
+    },
+    "avoid": {
+      "en": "Avoid sudden large changes in leafy green vegetables, cranberry juice, or alcohol. Do not start any new medicine, painkiller, or herbal supplement without asking a pharmacist. Avoid during pregnancy.",
+      "es": "Evite cambios bruscos en verduras de hoja verde, arándano o alcohol. No inicie ningún otro medicamento o suplemento herbal sin consultar al farmacéutico. Evite en el embarazo.",
+      "fr": "Évitez les changements brusques de légumes verts, jus de canneberge ou alcool. Ne commencez aucun autre médicament ou plante sans avis du pharmacien. Contre-indiqué pendant la grossesse.",
+      "pt": "Evite mudanças bruscas em folhas verdes, suco de cranberry ou álcool. Não inicie outro remédio ou erva sem consultar o farmacêutico. Evite na gravidez.",
+      "hi": "हरी पत्तेदार सब्जियों, क्रैनबेरी जूस या शराब की मात्रा में अचानक बड़ा बदलाव न करें। फार्मासिस्ट से पूछे बिना कोई नई दवा, दर्द निवारक या हर्बल उत्पाद न लें। गर्भावस्था में बचें।",
+      "ar": "تجنب التغييرات المفاجئة الكبيرة في الخضروات الورقية أو عصير التوت البري أو الكحول. لا تبدأ أي دواء أو مسكن أو عشبة جديدة دون استشارة الصيدلي. تجنبه أثناء الحمل."
+    },
+    "sideEffects": {
+      "en": "Easier bruising and slightly longer bleeding from small cuts or gums.",
+      "es": "Moretones más frecuentes y sangrado algo más prolongado ante pequeños cortes o en encías.",
+      "fr": "Bleus plus fréquents et saignements légèrement plus longs lors de petites coupures ou aux gencives.",
+      "pt": "Hematomas mais fáceis e sangramento um pouco mais demorado em pequenos cortes ou gengivas.",
+      "hi": "आसानी से नील पड़ना और छोटे कट या मसूड़ों से थोड़ा अधिक समय तक खून बहना।",
+      "ar": "سهولة ظهور الكدمات وطول مدة النزيف قليلاً من الجروح الصغيرة أو اللثة."
+    },
+    "seeDoctorIf": {
+      "en": "Seek urgent care immediately for bleeding that will not stop, pink/red/dark urine, black or bloody stools, coughing or vomiting blood, sudden severe headache, or a hard fall or head injury. Contact your local emergency services or a pharmacist.",
+      "es": "Busque ayuda urgente de inmediato ante sangrado que no para, orina roja u oscura, heces negras o con sangre, tos o vómito con sangre, dolor de cabeza súbito intenso o golpe en la cabeza. Contacte a los servicios de emergencia locales o a un farmacéutico.",
+      "fr": "Consultez en urgence immédiatement en cas de saignement persistant, urines rouges ou foncées, selles noires, vomissements de sang, mal de tête brutal intense ou chute avec choc à la tête. Contactez les services d'urgence locaux ou un pharmacien.",
+      "pt": "Procure ajuda urgente imediatamente em caso de sangramento contínuo, urina vermelha ou escura, fezes escuras, vômito com sangue, dor de cabeça súbita forte ou queda com batida na cabeça. Procure os serviços de emergência locais ou um farmacêutico.",
+      "hi": "यदि खून बहना न रुके, पेशाब लाल या गहरा हो, मल काला या खून वाला हो, खून की उल्टी/खांसी हो, अचानक तेज सिरदर्द हो या सिर में चोट लगे तो तुरंत आपातकालीन मदद लें। अपनी स्थानीय आपातकालीन सेवाओं या फार्मासिस्ट से संपर्क करें।",
+      "ar": "اطلب مساعدة عاجلة فوراً عند نزيف لا يتوقف أو بول أحمر أو داكن أو براز أسود أو دموي أو قيء أو سعال دموي أو صداع مفاجئ شديد أو إصابة بالرأس. تواصل مع خدمات الطوارئ المحلية أو الصيدلي."
+    },
+    "translationReviewed": {
+      "en": true,
+      "es": false,
+      "fr": false,
+      "pt": false,
+      "hi": false,
+      "ar": false
+    },
+    "sources": [
+      "WHO Essential Medicines List",
+      "WHO ATC"
+    ],
+    "verified": false,
+    "instructionIcons": [
+      "no-alcohol"
+    ],
+    "forms": [],
+    "visualsReviewed": false
+  },
+  {
+    "id": "enalapril",
+    "inn": "Enalapril",
+    "aliases": [
+      "enalapril maleate",
+      "enalaprilat"
+    ],
+    "brandExamples": [
+      "Vasotec",
+      "Renitec",
+      "Envas",
+      "Renitek"
+    ],
+    "atcCode": "C09AA02",
+    "purpose": {
+      "en": "Lowers high blood pressure and helps support a weakened heart (heart failure) by widening blood vessels.",
+      "es": "Reduce la presión arterial alta y ayuda al corazón debilitado (insuficiencia cardíaca) al ensanchar los vasos sanguíneos.",
+      "fr": "Fait baisser la tension artérielle et aide un cœur affaibli (insuffisance cardiaque) en dilatant les vaisseaux sanguins.",
+      "pt": "Baixa a pressão arterial alta e ajuda o coração enfraquecido (insuficiência cardíaca) dilatando os vasos sanguíneos.",
+      "hi": "रक्त वाहिकाओं को चौड़ा करके हाई ब्लड प्रेशर कम करता है और कमजोर हृदय (हार्ट फेल्योर) को सहारा देता है।",
+      "ar": "يخفض ضغط الدم المرتفع ويساعد القلب الضعيف (قصور القلب) عبر توسيع الأوعية الدموية."
+    },
+    "howToTake": {
+      "en": "Take at the same time each day, with or without food. Because the first dose can sometimes cause dizziness, doctors often recommend taking the first dose at bedtime.",
+      "es": "Tómelo a la misma hora cada día, con o sin alimentos. Como la primera dosis puede marear, a veces se recomienda tomarla al acostarse.",
+      "fr": "Prenez-le à la même heure chaque jour, avec ou sans nourriture. La première dose pouvant donner des vertiges, elle est parfois conseillée au coucher.",
+      "pt": "Tome no mesmo horário todos os dias, com ou sem alimentos. Como a primeira dose pode causar tontura, às vezes recomenda-se tomá-la ao deitar.",
+      "hi": "रोज़ एक ही समय पर भोजन के साथ या बिना लें। पहली खुराक से कभी-कभी चक्कर आ सकते हैं, इसलिए अक्सर डॉक्टर इसे रात को सोने के समय लेने की सलाह देते हैं।",
+      "ar": "تناوله في نفس الوقت يومياً مع الطعام أو بدونه. لأن الجرعة الأولى قد تسبب دوخة، ينصح الأطباء أحياناً بأخذها قبل النوم."
+    },
+    "avoid": {
+      "en": "Do not take during pregnancy. Avoid potassium supplements or potassium salt substitutes unless prescribed. Stay well hydrated.",
+      "es": "No lo tome durante el embarazo. Evite suplementos de potasio o sustitutos de sal con potasio salvo receta. Manténgase bien hidratado.",
+      "fr": "Ne pas utiliser pendant la grossesse. Évitez les compléments ou sels riches en potassium sans prescription. Restez bien hydraté.",
+      "pt": "Não tome durante a gravidez. Evite suplementos de potássio ou substitutos do sal com potássio sem prescrição. Mantenha-se hidratado.",
+      "hi": "गर्भावस्था में न लें। डॉक्टर के बताए बिना पोटेशियम सप्लीमेंट या पोटेशियम वाले नमक से बचें। शरीर में पानी की कमी न होने दें।",
+      "ar": "لا يُؤخذ أثناء الحمل. تجنب مكملات البوتاسيوم أو بدائل الملح الغنية بالبوتاسيوم دون وصفة. حافظ على شرب الماء جيداً."
+    },
+    "sideEffects": {
+      "en": "A persistent dry tickly cough, dizziness when standing up, mild headache, or tiredness.",
+      "es": "Tos seca persistente, mareo al levantarse, dolor de cabeza leve o cansancio.",
+      "fr": "Toux sèche persistante, vertiges au lever, léger mal de tête ou fatigue.",
+      "pt": "Tosse seca persistente, tontura ao levantar, dor de cabeça leve ou cansaço.",
+      "hi": "लगातार सूखी खांसी, खड़े होने पर चक्कर आना, हल्का सिरदर्द या थकान।",
+      "ar": "سعال جاف مستمر أو دوخة عند الوقوف أو صداع خفيف أو تعب."
+    },
+    "seeDoctorIf": {
+      "en": "Seek emergency help immediately for swelling of the face, lips, tongue, or throat, trouble breathing, fainting, or very little urine. Contact your local emergency services or a pharmacist.",
+      "es": "Busque ayuda de emergencia de inmediato ante hinchazón de cara, labios, lengua o garganta, dificultad para respirar o desmayo. Contacte a los servicios de emergencia locales o a un farmacéutico.",
+      "fr": "Appelez une aide d'urgence immédiatement en cas de gonflement du visage, des lèvres, de la langue ou de la gorge, gêne respiratoire ou malaise. Contactez les services d'urgence locaux ou un pharmacien.",
+      "pt": "Procure ajuda de emergência imediatamente em caso de inchaço no rosto, lábios, língua ou garganta, falta de ar ou desmaio. Procure os serviços de emergência locais ou um farmacêutico.",
+      "hi": "चेहरे, होंठ, जीभ या गले में सूजन, सांस लेने में कठिनाई, बेहोशी या पेशाब बहुत कम आने पर तुरंत आपातकालीन मदद लें। अपनी स्थानीय आपातकालीन सेवाओं या फार्मासिस्ट से संपर्क करें।",
+      "ar": "اطلب مساعدة طارئة فوراً عند تورم الوجه أو الشفتين أو اللسان أو الحلق أو صعوبة التنفس أو الإغماء أو قلة التبول. تواصل مع خدمات الطوارئ المحلية أو الصيدلي."
+    },
+    "translationReviewed": {
+      "en": true,
+      "es": false,
+      "fr": false,
+      "pt": false,
+      "hi": false,
+      "ar": false
+    },
+    "sources": [
+      "WHO Essential Medicines List",
+      "WHO ATC"
+    ],
+    "verified": false,
+    "instructionIcons": [
+      "before-sleep"
+    ],
+    "forms": [],
+    "visualsReviewed": false
+  },
+  {
+    "id": "prednisolone",
+    "inn": "Prednisolone",
+    "aliases": [
+      "prednisolone sodium phosphate",
+      "prednisolone acetate",
+      "prednisolona"
+    ],
+    "brandExamples": [
+      "Omnacortil",
+      "Wysolone",
+      "Solupred",
+      "Prelone",
+      "Predsol"
+    ],
+    "atcCode": "H02AB06",
+    "purpose": {
+      "en": "A steroid medicine that calms strong inflammation and allergic reactions, used for asthma flare-ups, severe allergies, or inflammatory conditions.",
+      "es": "Corticosteroide que calma la inflamación intensa y reacciones alérgicas, usado en crisis de asma, alergias graves o enfermedades inflamatorias.",
+      "fr": "Corticoïde qui calme une forte inflammation ou réaction allergique, utilisé lors de crises d'asthme, allergies sévères ou maladies inflammatoires.",
+      "pt": "Corticoide que reduz inflamações fortes e reações alérgicas, usado em crises de asma, alergias graves ou doenças inflamatórias.",
+      "hi": "यह एक स्टेरॉयड दवा है जो तेज सूजन और एलर्जी को शांत करती है, इसका उपयोग अस्थमा के दौरे, गंभीर एलर्जी या सूजन संबंधी स्थितियों में होता है।",
+      "ar": "دواء ستيرويدي يهدئ الالتهابات القوية والتفاعلات التحسسية، ويُستخدم في نوبات الربو والحساسية الشديدة والأمراض الالتهابية."
+    },
+    "howToTake": {
+      "en": "Take in the morning with breakfast or food to protect your stomach and reduce sleep trouble. If you have taken it for more than a couple of weeks, never stop suddenly without your doctor's tapering plan.",
+      "es": "Tómelo por la mañana con el desayuno o comida para proteger el estómago y dormir mejor. Si lo usa más de dos semanas, no lo suspenda de golpe sin pauta médica.",
+      "fr": "Prenez-le le matin avec le petit-déjeuner pour protéger l'estomac et limiter les troubles du sommeil. Après un traitement prolongé, n'arrêtez jamais brutalement sans avis médical.",
+      "pt": "Tome pela manhã com o café da manhã ou comida para proteger o estômago e evitar insônia. Se usar por mais de duas semanas, nunca pare de repente sem orientação médica.",
+      "hi": "पेट की सुरक्षा और नींद खराब होने से बचने के लिए इसे सुबह नाश्ते या भोजन के साथ लें। यदि दो सप्ताह से अधिक समय से ले रहे हों तो डॉक्टर की सलाह के बिना अचानक बंद न करें।",
+      "ar": "تناوله صباحاً مع الإفطار أو الطعام لحماية المعدة وتقليل الأرق. إذا استخدمته لأكثر من أسبوعين فلا تتوقف فجأة دون خطة تخفيض تدريجي من الطبيب."
+    },
+    "avoid": {
+      "en": "Avoid close contact with chickenpox or measles while taking high doses. Tell your doctor if you have diabetes, high blood pressure, stomach ulcers, or untreated infections.",
+      "es": "Evite el contacto cercano con varicela o sarampión en dosis altas. Avise a su médico si tiene diabetes, presión alta, úlceras o infecciones.",
+      "fr": "Évitez le contact étroit avec la varicelle ou la rougeole à forte dose. Prévenez votre médecin en cas de diabète, hypertension, ulcère ou infection.",
+      "pt": "Evite contato próximo com catapora ou sarampo em doses altas. Avise seu médico se tiver diabetes, pressão alta, úlceras ou infecções.",
+      "hi": "अधिक खुराक लेते समय चिकनपॉक्स या खसरा के संपर्क से बचें। यदि आपको डायबिटीज, हाई ब्लड प्रेशर, पेट का अल्सर या कोई संक्रमण है तो डॉक्टर को बताएं।",
+      "ar": "تجنب المخالطة المباشرة لمرضى الجدري المائي أو الحصبة أثناء الجرعات العالية. أخبر طبيبك إذا كنت مصاباً بالسكري أو ارتفاع الضغط أو قرحة المعدة أو عدوى."
+    },
+    "sideEffects": {
+      "en": "Increased appetite, mild stomach upset, mood changes, restlessness, or trouble sleeping.",
+      "es": "Aumento del apetito, malestar estomacal leve, cambios de humor, inquietud o dificultad para dormir.",
+      "fr": "Augmentation de l'appétit, léger inconfort gastrique, changements d'humeur, agitation ou troubles du sommeil.",
+      "pt": "Aumento do apetite, desconforto estomacal leve, mudanças de humor, agitação ou dificuldade para dormir.",
+      "hi": "भूख बढ़ना, पेट में हल्की असहजता, मूड में बदलाव, बेचैनी या नींद आने में कठिनाई।",
+      "ar": "زيادة الشهية أو اضطراب بسيط في المعدة أو تقلبات مزاجية أو قلق أو صعوبة في النوم."
+    },
+    "seeDoctorIf": {
+      "en": "Seek prompt medical care for black stools, severe stomach pain, sudden vision changes, fever or signs of serious infection, or severe mood distress. Contact your local emergency services or a pharmacist.",
+      "es": "Busque atención médica ante heces negras, dolor estomacal intenso, cambios bruscos de visión, fiebre o signos de infección grave. Contacte a los servicios de emergencia locales o a un farmacéutico.",
+      "fr": "Consultez rapidement en cas de selles noires, douleur abdominale sévère, troubles visuels, fièvre ou signes d'infection grave. Contactez les services d'urgence locaux ou un pharmacien.",
+      "pt": "Procure atendimento médico em caso de fezes escuras, dor forte no estômago, alteração na visão, febre ou sinais de infecção grave. Procure os serviços de emergência locais ou um farmacêutico.",
+      "hi": "काला मल, पेट में तेज दर्द, आंखों की रोशनी में अचानक बदलाव, बुखार या गंभीर संक्रमण के लक्षण या गंभीर मानसिक परेशानी होने पर तुरंत मदद लें। अपनी स्थानीय आपातकालीन सेवाओं या फार्मासिस्ट से संपर्क करें।",
+      "ar": "اطلب الرعاية الطبية فوراً عند البراز الأسود أو ألم المعدة الشديد أو تغيرات مفاجئة في الرؤية أو الحمى أو علامات عدوى خطيرة. تواصل مع خدمات الطوارئ المحلية أو الصيدلي."
+    },
+    "translationReviewed": {
+      "en": true,
+      "es": false,
+      "fr": false,
+      "pt": false,
+      "hi": false,
+      "ar": false
+    },
+    "sources": [
+      "WHO Essential Medicines List",
+      "WHO ATC"
+    ],
+    "verified": false,
+    "instructionIcons": [
+      "morning",
+      "with-food"
+    ],
+    "forms": [],
+    "visualsReviewed": false
+  },
+  {
+    "id": "epinephrine",
+    "inn": "Epinephrine",
+    "aliases": [
+      "adrenaline",
+      "epinephrine hydrochloride",
+      "epinephrine bitartrate",
+      "adrenaline acid tartrate",
+      "adrenalina"
+    ],
+    "brandExamples": [
+      "EpiPen",
+      "Jext",
+      "Emerade",
+      "Anapen",
+      "Adrenalin"
+    ],
+    "atcCode": "C01CA24",
+    "purpose": {
+      "en": "Emergency medicine used to rapidly treat severe, life-threatening allergic reactions (anaphylaxis) by opening airways and supporting blood pressure.",
+      "es": "Medicamento de emergencia que trata rápidamente reacciones alérgicas graves (anafilaxia) abriendo las vías respiratorias y sosteniendo la presión arterial.",
+      "fr": "Médicament d'urgence utilisé pour traiter rapidement les réactions allergiques graves (anaphylaxie) en ouvrant les voies respiratoires et en soutenant la tension.",
+      "pt": "Medicamento de emergência usado para tratar rapidamente reações alérgicas graves (anafilaxia), abrindo as vias aéreas e sustentando a pressão arterial.",
+      "hi": "यह एक आपातकालीन दवा है जो गंभीर, जानलेवा एलर्जी (एनाफिलेक्सिस) के तुरंत इलाज के लिए श्वासनली खोलती है और रक्तचाप को संभालती है।",
+      "ar": "دواء طارئ يُستخدم لعلاج التفاعلات التحسسية الشديدة المهددة للحياة (التأق) بسرعة عبر فتح مجرى الهواء ودعم ضغط الدم."
+    },
+    "howToTake": {
+      "en": "Use only as trained for an emergency allergic reaction, injected into the outer mid-thigh (even through light clothing if using an auto-injector). Always seek emergency medical care immediately after use.",
+      "es": "Úselo solo según las instrucciones para una reacción alérgica grave, inyectándolo en la parte externa del muslo. Busque atención médica de emergencia de inmediato tras usarlo.",
+      "fr": "Utilisez uniquement selon la formation reçue en cas de réaction allergique grave, dans la face externe de la cuisse. Consultez immédiatement un service d'urgence après utilisation.",
+      "pt": "Use apenas conforme orientado em reação alérgica grave, aplicando na parte externa da coxa. Procure atendimento de emergência imediatamente após o uso.",
+      "hi": "गंभीर एलर्जी की आपात स्थिति में प्रशिक्षित विधि से जांघ के बाहरी मध्य हिस्से में लगाएं। उपयोग के तुरंत बाद हमेशा आपातकालीन चिकित्सा सहायता लें।",
+      "ar": "يُستخدم فقط كما تم التدريب عليه عند حدوث حساسية شديدة، بالحقن في الجزء الخارجي من منتصف الفخذ. اطلب الرعاية الطارئة فوراً بعد الاستخدام."
+    },
+    "avoid": {
+      "en": "Do not inject into fingers, hands, feet, or buttocks. Check the viewing window regularly and replace if the liquid looks cloudy, discolored, or expired.",
+      "es": "No lo inyecte en dedos, manos, pies ni glúteos. Revise el visor periódicamente y reemplácelo si el líquido está turbio, descolorido o caducado.",
+      "fr": "N'injectez jamais dans les doigts, mains, pieds ou fesses. Vérifiez régulièrement la fenêtre et remplacez si le liquide est trouble, coloré ou périmé.",
+      "pt": "Não aplique nos dedos, mãos, pés ou nádegas. Verifique o líquido regularmente e substitua se estiver turvo, alterado ou vencido.",
+      "hi": "उंगलियों, हाथों, पैरों या कूल्हों में इंजेक्शन न लगाएं। नियमित रूप से जांचें और यदि तरल धुंधला, बदरंग या एक्सपायर हो गया हो तो बदल दें।",
+      "ar": "لا تحقن في الأصابع أو اليدين أو القدمين أو الأرداف. افحص السائل بانتظام واستبدله إذا بدا عكراً أو متغير اللون أو منتهي الصلاحية."
+    },
+    "sideEffects": {
+      "en": "Fast or pounding heartbeat, trembling, sweating, anxiety, paleness, dizziness, or headache are expected short-term effects after an emergency dose.",
+      "es": "Latidos rápidos o fuertes, temblor, sudoración, ansiedad, palidez, mareo o dolor de cabeza son efectos breves esperables tras una dosis de emergencia.",
+      "fr": "Battements cardiaques rapides, tremblements, sueurs, anxiété, pâleur, vertiges ou maux de tête sont des effets brefs attendus après une dose d'urgence.",
+      "pt": "Batimentos acelerados, tremores, suor, ansiedade, palidez, tontura ou dor de cabeça são efeitos temporários esperados após uma dose de emergência.",
+      "hi": "आपातकालीन खुराक के बाद तेज धड़कन, कंपकंपी, पसीना, बेचैनी, पीलापन, चक्कर या सिरदर्द थोड़े समय के लिए हो सकते हैं।",
+      "ar": "تسارع نبض القلب أو الارتعاش أو التعرق أو القلق أو الشحوب أو الدوخة أو الصداع آثار قصيرة متوقعة بعد الجرعة الطارئة."
+    },
+    "seeDoctorIf": {
+      "en": "Always contact your local emergency services immediately whenever epinephrine is used, even if symptoms quickly improve, because allergic symptoms can return.",
+      "es": "Contacte siempre a los servicios de emergencia locales de inmediato cada vez que use epinefrina, aunque los síntomas mejoren rápido, porque pueden reaparecer.",
+      "fr": "Contactez toujours les services d'urgence locaux immédiatement après toute utilisation d'adrénaline, même si les symptômes s'améliorent vite, car ils peuvent revenir.",
+      "pt": "Procure sempre os serviços de emergência locais imediatamente após usar epinefrina, mesmo que os sintomas melhorem rápido, pois podem voltar.",
+      "hi": "एपिनेफ्रीन (एड्रेनालाईन) का उपयोग करने पर हमेशा तुरंत अपनी स्थानीय आपातकालीन सेवाओं से संपर्क करें, भले ही लक्षण जल्दी ठीक लगें, क्योंकि लक्षण वापस आ सकते हैं।",
+      "ar": "تواصل دائماً مع خدمات الطوارئ المحلية فوراً كلما استُخدم الإبينفرين، حتى لو تحسنت الأعراض سريعاً، لأن الأعراض قد تعود."
+    },
+    "translationReviewed": {
+      "en": true,
+      "es": false,
+      "fr": false,
+      "pt": false,
+      "hi": false,
+      "ar": false
+    },
+    "sources": [
+      "WHO Essential Medicines List",
+      "WHO ATC"
+    ],
+    "verified": false,
+    "instructionIcons": [],
+    "forms": [
+      "injection"
+    ],
+    "visualsReviewed": false
+  }
+]

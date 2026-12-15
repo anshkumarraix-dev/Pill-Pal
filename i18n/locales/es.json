@@ -1,0 +1,765 @@
+{
+  "app": {
+    "name": "PillPal",
+    "skipToContent": "Saltar al contenido principal",
+    "disclaimer": "Esta es información general. Consulte a un médico o farmacéutico antes de tomar cualquier medicamento.",
+    "counterfeitFooterLink": "PillPal no puede detectar envases falsificados"
+  },
+  "nav": {
+    "primaryLabel": "Navegación principal",
+    "mobileLabel": "Navegación móvil",
+    "scan": "Escanear",
+    "medicines": "Mis Medicinas",
+    "schedule": "Horario",
+    "about": "Acerca de",
+    "ask": "Preguntar"
+  },
+  "language": {
+    "label": "Idioma",
+    "selectAria": "Elige tu idioma",
+    "autoDetected": "Ajustado al idioma de tu dispositivo"
+  },
+  "home": {
+    "kicker": "Guía global de seguridad de medicamentos",
+    "headline": "Escanea tu medicina. Entiéndela.",
+    "subhead": "Fotografía cualquier blíster o caja. Lee indicaciones claras en tu idioma y escúchalas en voz alta.",
+    "scanCta": "Escanear medicina",
+    "uploadCta": "Subir una foto",
+    "aboutCta": "Leer seguridad y privacidad",
+    "demoSampleLabel": "Muestra de demostración",
+    "trustLanguages": "6 idiomas",
+    "trustReadsAloud": "Lectura en voz alta",
+    "trustPrivate": "Privado en tu dispositivo",
+    "howHeading": "Cómo funciona",
+    "howStep1Title": "Escanear",
+    "howStep1Body": "Fotografía el blíster o la caja.",
+    "howStep2Title": "Entender",
+    "howStep2Body": "Lee indicaciones claras en tu idioma.",
+    "howStep3Title": "Escuchar",
+    "howStep3Body": "Escúchalo en voz alta y cuídate.",
+    "startScanning": "Empezar a escanear",
+    "searchByName": "Buscar por nombre",
+    "trustFree": "Gratis",
+    "trustNoAccount": "Sin cuenta",
+    "readsAloudLine": "Lee en 6 idiomas, en voz alta",
+    "clinicCardLabel": "Vista previa multilingüe",
+    "clinicCardPause": "Pausar",
+    "clinicCardPlay": "Reproducir",
+    "sixLanguagesBadge": "6 idiomas"
+  },
+  "scanner": {
+    "cameraPreviewLabel": "Vista previa de la cámara",
+    "captureCta": "Tomar foto",
+    "cancelCamera": "Cerrar cámara",
+    "useDevicePicker": "Usar selector de archivos",
+    "formatsHint": "Acepta JPEG, PNG o WebP de hasta 25 MB (se redimensionan antes de enviar). No escanees etiquetas con tu nombre o datos personales; usa las muestras de demostración para probar.",
+    "loading": "Leyendo la etiqueta...",
+    "liveScanning": "Leyendo la etiqueta del medicamento. Espere un momento.",
+    "liveMatched": "Información cargada para {{name}}.",
+    "livePartialCombo": "Medicamento combinado con un ingrediente no reconocido. No se muestra orientación parcial.",
+    "liveUnknown": "Este medicamento no está en nuestra base de datos.",
+    "liveUnreadable": "No se pudo leer la imagen con claridad. Vuelva a tomar la foto.",
+    "liveError": "No se pudo completar el escaneo. Intente de nuevo o use la búsqueda manual.",
+    "preScanHeading": "Consejos para una foto clara",
+    "tipLight": "Usa luz brillante y uniforme",
+    "tipNoGlare": "Evita reflejos en el blíster",
+    "tipFillFrame": "Llena el marco con la etiqueta",
+    "hintMoveCloser": "Acércate un poco",
+    "hintReduceGlare": "Reduce el reflejo",
+    "hintHoldSteady": "Mantén firme",
+    "shutterAria": "Tomar foto",
+    "closeCameraAria": "Cerrar cámara",
+    "cameraDeniedGuide": "Para usar la cámara, permite el acceso en la configuración del navegador e inténtalo de nuevo, o sube una foto o busca por nombre."
+  },
+  "demo": {
+    "sectionLabel": "Muestra de demostración",
+    "heading": "Prueba una muestra de demostración sin una caja física.",
+    "note": "Cada opción es una Muestra de demostración, nunca un escaneo real. Envía datos de etiqueta predefinidos por el mismo buscador de principios activos y analizador de caducidad incluso si el servicio de visión no está disponible.",
+    "badge": "Muestra de demostración",
+    "expiredTitle": "Envase de antibiótico caducado",
+    "expiredMeta": "Amoxil · Amoxicillin 500 mg · EXP 03/2024",
+    "aliasTitle": "Alias de marca internacional",
+    "aliasMeta": "Tylenol Extra Strength · Acetaminophen 500 mg · MAR 28",
+    "pairTitle": "Par de medicamentos con interacción",
+    "pairMeta": "Warfarin 5 mg + Ibuprofen 400 mg · EXP 03/04/2028",
+    "comboTitle": "Combinación con ingrediente desconocido",
+    "comboMeta": "Co-Codamol · Paracetamol 500 mg + Codeine 30 mg"
+  },
+  "search": {
+    "sectionLabel": "Búsqueda manual",
+    "heading": "¿Sin cámara o sin conexión? Busca por principio activo o marca.",
+    "placeholder": "Escribe un ingrediente o marca (ej. paracetamol, Tylenol, Ventolin)...",
+    "inputLabel": "Buscar medicamentos por principio activo o marca",
+    "clearAria": "Borrar búsqueda",
+    "minCharsHint": "Escribe al menos 2 caracteres para buscar.",
+    "searching": "Buscando en el catálogo local...",
+    "offlineNote": "Usando el catálogo local sin conexión.",
+    "resultsLabel": "Medicamentos encontrados",
+    "emptyState": "No se encontraron medicamentos para \"{{query}}\". Prueba con el principio activo impreso en la caja o pregunta a un farmacéutico."
+  },
+  "result": {
+    "demoBannerTitle": "Muestra de demostración — No es un escaneo real",
+    "demoBannerBody": "Estás viendo una Muestra de demostración procesada por el buscador local de ingredientes y el analizador de caducidad.",
+    "manualLookupLabel": "Consulta manual del catálogo",
+    "pairSwitcherLabel": "Muestras del par con interacción",
+    "pairMedicineLabel": "Medicamento {{index}}: {{name}}",
+    "brandPrinted": "Marca impresa",
+    "strengthPrinted": "Concentración impresa",
+    "atcLabel": "ATC OMS",
+    "matchedVia": "Coincidencia por {{source}}",
+    "matchSourceInn": "principio activo DCI",
+    "matchSourceAlias": "alias regional DCI",
+    "matchSourceBrand": "marca de respaldo",
+    "sourcesLabel": "Referencias",
+    "expiryHeading": "Fecha de caducidad",
+    "expiryRawLabel": "Impreso en etiqueta",
+    "expiryParsedLabel": "Fecha interpretada",
+    "expiryNotPrinted": "No impresa en la etiqueta",
+    "expiryUnparsed": "No se pudo interpretar la fecha",
+    "expiryExpiredTitle": "Peligro — Medicamento caducado",
+    "expiryExpiredBody": "Este medicamento parece estar caducado. No tome medicamentos vencidos; consulte a un farmacéutico para desecharlo de forma segura.",
+    "expirySoonTitle": "Precaución — Caduca pronto",
+    "expirySoonBody": "Este medicamento caduca en menos de 30 días. Revise con cuidado la fecha impresa antes de tomarlo.",
+    "expiryOkTitle": "Fecha dentro de vigencia",
+    "expiryOkBody": "Según la fecha impresa, no está caducado. Verifique siempre la fecha original en la caja o blíster.",
+    "expiryUnknownTitle": "Fecha de caducidad no confirmada",
+    "expiryUnknownBody": "No se encontró una fecha legible. Revise el envase físico antes de tomar este medicamento.",
+    "sectionPurpose": "Para qué sirve",
+    "sectionHowToTake": "Cómo tomarlo",
+    "sectionAvoid": "Qué evitar",
+    "sectionSideEffects": "Efectos secundarios",
+    "sectionSeeDoctor": "Cuándo consultar al médico",
+    "scanAnother": "Escanear otro medicamento",
+    "tryAgain": "Intentar de nuevo",
+    "goToManualSearch": "Buscar manualmente",
+    "retakePhoto": "Tomar otra foto",
+    "unknownHeading": "No está en nuestra base de datos",
+    "unknownBody": "Este medicamento no está en nuestra base de datos. Consulte a un médico o farmacéutico antes de tomarlo.",
+    "extractedSummaryLabel": "Texto leído de la etiqueta",
+    "partialComboHeading": "Medicamento combinado — coincidencia incompleta",
+    "partialComboBody": "Este producto contiene varios principios activos y al menos uno no está en nuestra base de datos. Por seguridad, PillPal no muestra consejos parciales como completos. Consulte a un médico o farmacéutico.",
+    "recognizedHeading": "Ingredientes reconocidos",
+    "unrecognizedHeading": "No está en la base de datos",
+    "unreadableHeading": "No se pudo leer la etiqueta con claridad",
+    "unreadableBody": "El texto impreso estaba demasiado borroso, oscuro o recortado para leerlo con seguridad.",
+    "retakeTip1": "Acérquese a una luz clara y evite reflejos en blísteres metálicos.",
+    "retakeTip2": "Mantenga la cámara firme y encuadre el nombre del principio activo.",
+    "retakeTip3": "Aplane el envase o fotografíe el frente y el reverso de la caja.",
+    "errorHeading": "No se pudo completar el escaneo",
+    "atAGlance": "De un vistazo",
+    "expandSection": "Mostrar",
+    "collapseSection": "Ocultar",
+    "activeIngredient": "Principio activo",
+    "printedBrand": "Marca impresa",
+    "strength": "Concentración",
+    "expiryLabel": "Caducidad",
+    "askAboutMedicine": "Preguntar sobre este medicamento"
+  },
+  "errors": {
+    "INVALID_MIME_TYPE": "Elija una foto JPEG, PNG o WebP. No se admiten otros tipos de archivo.",
+    "IMAGE_TOO_LARGE": "Esa foto supera los 25 MB (o sigue pesando más de 3 MB tras redimensionar). Elige una foto más pequeña.",
+    "PAYLOAD_TOO_LARGE": "El archivo enviado es demasiado grande. Intente con una foto más pequeña.",
+    "INVALID_IMAGE_DATA": "El archivo no se pudo leer como una foto válida. Pruebe con otra imagen JPEG, PNG o WebP.",
+    "INVALID_BASE64": "No se pudo preparar la imagen para el escaneo. Intente nuevamente.",
+    "CAMERA_PERMISSION_DENIED": "El permiso de cámara fue denegado o no está disponible. Puede usar \"Subir una foto\" o la búsqueda manual abajo.",
+    "RATE_LIMITED": "Demasiados escaneos en un minuto. Espere un momento e intente de nuevo o use la búsqueda manual.",
+    "TIMEOUT": "La lectura de la etiqueta tardó demasiado. Intente de nuevo o use la búsqueda manual.",
+    "OFFLINE": "Parece estar sin conexión. El escaneo necesita internet, pero la búsqueda manual sigue funcionando abajo.",
+    "NETWORK_ERROR": "No se pudo conectar con el servicio de lectura. Intente de nuevo o use la búsqueda manual.",
+    "UPSTREAM_ERROR": "El servicio de lectura no está disponible temporalmente. Intente de nuevo o use la búsqueda manual.",
+    "UNREADABLE": "No se pudo leer la etiqueta con claridad. Tome otra foto con buena luz o busque manualmente.",
+    "GENERIC": "Ocurrió un problema al escanear. Intente de nuevo o use la búsqueda manual.",
+    "CHAT_DISABLED": "Ask PillPal está desactivado en este momento."
+  },
+  "safety": {
+    "dangerLabel": "Peligro",
+    "cautionLabel": "Precaución",
+    "safeLabel": "Verificado",
+    "unreviewedTranslation": "Esta traducción aún no ha sido revisada por un profesional médico.",
+    "unverifiedEntry": "Esta ficha de medicamento es información general y aún no ha sido verificada clínicamente.",
+    "interactionNotice": "La información sobre interacciones es general y aún no ha sido verificada clínicamente.",
+    "englishReferenceLabel": "Texto de referencia en inglés",
+    "signalsHeading": "Cómo se ven los avisos de seguridad",
+    "dangerExample": "Alerta de alto riesgo, como una interacción roja o un medicamento caducado.",
+    "cautionExample": "Precaución importante, como interacción amarilla, caducidad próxima o traducción sin revisar.",
+    "safeExample": "Estado confirmado cuando exista una ficha verificada clínicamente.",
+    "infoLabel": "Nota"
+  },
+  "voice": {
+    "listen": "Escuchar",
+    "stop": "Detener",
+    "listenSection": "Escuchar {{section}}",
+    "stopSection": "Detener lectura de {{section}}",
+    "unsupported": "La lectura en voz alta no es compatible con este navegador.",
+    "noVoiceForLanguage": "No hay una voz instalada en este dispositivo para {{language}}. Puedes escuchar el texto de referencia en inglés.",
+    "listenEnglishFallback": "Escuchar en inglés",
+    "speakingNotice": "Leyendo orientación en voz alta..."
+  },
+  "save": {
+    "heading": "Guardar en Mis Medicinas",
+    "slotsLegend": "Elige horarios diarios (opcional)",
+    "slotMorning": "Mañana",
+    "slotAfternoon": "Tarde",
+    "slotNight": "Noche",
+    "saveCta": "Guardar en Mis Medicinas",
+    "saveAnywayCta": "Guardar otra copia",
+    "duplicateWarning": "Ya guardaste {{name}} ({{strength}}) en Mis Medicinas. Aun así puedes guardar otra copia si lo necesitas.",
+    "duplicateWarningNoStrength": "Ya guardaste {{name}} en Mis Medicinas. Aun así puedes guardar otra copia si lo necesitas.",
+    "savedConfirmation": "Se guardó {{name}} en Mis Medicinas.",
+    "viewMyMedicines": "Abrir Mis Medicinas",
+    "storageBlockedNotice": "El almacenamiento del dispositivo está bloqueado en este navegador. Tus medicinas guardadas solo durarán mientras esta pestaña permanezca abierta.",
+    "corruptStorageRecovered": "Los datos guardados en el dispositivo estaban dañados y se restablecieron de forma segura."
+  },
+  "medicines": {
+    "label": "Mis Medicinas",
+    "headline": "Tus medicamentos guardados permanecen en este dispositivo.",
+    "summary": "{{count}} medicamentos guardados solo como texto en este dispositivo.",
+    "emptyState": "Aún no hay nada guardado. Escanea un medicamento y guárdalo aquí para revisar interacciones y organizar tu día.",
+    "emptyAction": "Escanear una medicina",
+    "tableCaption": "Medicamentos guardados en este dispositivo",
+    "colMedicine": "Medicamento (DCI)",
+    "colStrength": "Concentración",
+    "colExpiry": "Caducidad",
+    "colSlots": "Horario",
+    "colActions": "Acciones",
+    "noStrength": "No impresa",
+    "noSlots": "Según necesidad",
+    "editExpiry": "Editar caducidad",
+    "editExpiryLabel": "Fecha de caducidad impresa para {{name}}",
+    "editExpiryPlaceholder": "ej. EXP 03/2027 o MAR 27",
+    "saveExpiry": "Guardar fecha",
+    "cancel": "Cancelar",
+    "remove": "Eliminar",
+    "confirmRemovePrompt": "¿Eliminar {{name}} de Mis Medicinas?",
+    "confirmRemove": "Sí, eliminar",
+    "removedAnnouncement": "Se eliminó {{name}} de Mis Medicinas.",
+    "expiryUpdatedAnnouncement": "Se actualizó la fecha de caducidad de {{name}}.",
+    "backup": {
+      "saveButton": "Guardar copia de seguridad",
+      "restoreButton": "Restaurar desde copia",
+      "printButton": "Imprimir o guardar en PDF",
+      "previewTitle": "Vista previa de la copia",
+      "foundCount": "{{count}} medicamentos encontrados",
+      "addToList": "Añadir a mi lista",
+      "replaceList": "Reemplazar mi lista",
+      "replaceConfirmTitle": "¿Reemplazar tus medicamentos guardados?",
+      "replaceConfirmBody": "Esto reemplazará tu lista actual con los {{count}} medicamentos de esta copia.",
+      "deviceOnlyNote": "Tu lista se guarda solo en este dispositivo. Guarda una copia de seguridad para no perderla.",
+      "iosTip": "Consejo en iPhone/iPad: pulsa Compartir y elige \"Añadir a la pantalla de inicio\".",
+      "printDisclaimer": "Información general. Consulta con tu médico o farmacéutico.",
+      "exportedAnnouncement": "Copia guardada con {{count}} medicamentos.",
+      "addedAnnouncement": "Se añadieron {{added}} medicamentos ({{skipped}} duplicados omitidos).",
+      "replacedAnnouncement": "Lista reemplazada con {{count}} medicamentos.",
+      "errors": {
+        "FILE_TOO_LARGE": "Este archivo supera los 200 KB.",
+        "INVALID_JSON": "Este archivo no es un JSON válido.",
+        "UNSUPPORTED_VERSION": "Esta versión de copia de seguridad no es compatible.",
+        "TOO_MANY_RECORDS": "Las copias pueden contener como máximo 100 medicamentos.",
+        "INVALID_BACKUP_FORMAT": "Este archivo no parece una copia de PillPal.",
+        "NO_VALID_RECORDS": "No se encontraron medicamentos reconocidos en esta copia."
+      }
+    }
+  },
+  "interactions": {
+    "heading": "Alertas de interacción",
+    "checking": "Comprobando interacciones entre tus medicamentos guardados...",
+    "redHeading": "No combine sin consultar a un médico o farmacéutico",
+    "yellowHeading": "Usar con precaución",
+    "pairTitle": "{{a}} + {{b}}",
+    "notice": "La información sobre interacciones es general y aún no ha sido verificada clínicamente.",
+    "checkFailed": "No se pudieron comprobar las interacciones en este momento. Tu lista guardada sigue disponible abajo.",
+    "noneFound": "No se encontraron alertas de interacción entre tus medicamentos guardados en nuestra lista local. Confirma siempre las combinaciones con un farmacéutico."
+  },
+  "schedule": {
+    "label": "Horario Diario",
+    "headline": "Mañana, tarde y noche de un vistazo.",
+    "todayLabel": "Hoy",
+    "emptyState": "Tu plan diario aparecerá aquí en cuanto guardes un medicamento.",
+    "emptyAction": "Escanear una medicina",
+    "tableCaption": "Horario diario de medicamentos para {{slot}}",
+    "morning": "Mañana",
+    "afternoon": "Tarde",
+    "night": "Noche",
+    "noMedicinesInSlot": "No hay medicamentos asignados a este horario.",
+    "markTaken": "Marcar tomada",
+    "taken": "Tomada",
+    "takenAnnouncement": "Se marcó {{name}} como tomada en {{slot}}.",
+    "untakenAnnouncement": "Se desmarcó {{name}} en {{slot}}.",
+    "colMedicine": "Medicamento",
+    "colStrength": "Concentración",
+    "colStatus": "Dosis de hoy",
+    "expiredBannerTitle": "Peligro — Medicamento caducado en tu lista",
+    "expiringSoonBannerTitle": "Precaución — Medicamento que caduca en 30 días"
+  },
+  "about": {
+    "label": "Acerca de y Privacidad",
+    "headline": "Diseñado para claridad, privacidad y límites honestos.",
+    "intro": "PillPal ayuda a personas en todo el mundo a entender etiquetas de medicamentos en su propio idioma, sin cuentas ni restricciones por país.",
+    "privacyHeading": "Cómo se manejan tus fotos y datos",
+    "privacyBody": "Cuando escaneas un medicamento, la foto se envía a la API Gemini de Google solo para leer el texto impreso. Cuando usas Ask PillPal, tu mensaje se envía a la API Gemini de Google solo para clasificarlo y las respuestas provienen únicamente de nuestra base de datos local. PillPal no almacena fotos ni mensajes. En el nivel gratuito de Gemini, Google puede usar el contenido enviado para mejorar sus productos y revisores humanos pueden leerlo, así que no escanees etiquetas ni escribas tu nombre o datos personales — usa las muestras de demostración para probar. Los medicamentos guardados permanecen solo en el almacenamiento local de este navegador.",
+    "authenticityHeading": "Autenticidad del envase y falsificaciones",
+    "authenticityBody": "PillPal no puede verificar si un medicamento es auténtico o falsificado, ni detectar envases alterados o sospechosos. Si el envase parece dañado o inusual, no lo tomes y consulta a un farmacéutico.",
+    "clinicalHeading": "Base de conocimiento y límites de verificación",
+    "clinicalBody": "Toda la orientación médica proviene únicamente de la base de conocimiento local de PillPal y nunca es generada por inteligencia artificial. Actualmente, todas las fichas están marcadas como no verificadas, las traducciones fuera del inglés no han sido revisadas por un profesional y la información sobre interacciones es general y aún no está verificada clínicamente.",
+    "emergencyHeading": "En caso de emergencia",
+    "emergencyBody": "PillPal funciona en cualquier país y no asume números de emergencia locales. Si alguien tomó demasiado medicamento o presenta síntomas graves, contacte de inmediato a los servicios de emergencia locales o a un farmacéutico.",
+    "sourcesHeading": "Referencias",
+    "sourcesBody": "Las fichas mencionan la Lista de Medicamentos Esenciales de la OMS y la clasificación ATC de la OMS. Los pares de interacción figuran como pendientes de verificación clínica.",
+    "clearDataHeading": "Gestionar datos del dispositivo",
+    "clearDataBody": "Todos los medicamentos guardados y marcas diarias viven solo en este navegador. Puedes borrarlos cuando quieras.",
+    "clearDataCta": "Borrar todos mis datos",
+    "clearDataConfirmPrompt": "¿Borrar todos los medicamentos guardados y el horario de este dispositivo?",
+    "clearDataConfirmCta": "Sí, borrar todo",
+    "clearDataSuccess": "Se borraron todos los medicamentos guardados y registros de horario de este dispositivo.",
+    "backToScan": "Ir a Escanear",
+    "accuracy": {
+      "heading": "Precisión y pruebas",
+      "intro": "Probado en un conjunto pequeño de pruebas escrito para este proyecto más {{photos}} fotos reales. No es una validación clínica. Nuestra base cubre 17 medicamentos.",
+      "tableCaption": "Resumen de evaluación automática del emparejador y caducidad",
+      "colMetric": "Métrica",
+      "colValue": "Valor medido",
+      "testCases": "Casos de prueba",
+      "correctStatusRate": "Tasa de estado correcto",
+      "wrongMatchCount": "Coincidencias erróneas",
+      "falseSafeCount": "Falsos seguros",
+      "realPhotoTrials": "Pruebas con fotos reales",
+      "lastRun": "Última ejecución"
+    }
+  },
+  "status": {
+    "loading": "Leyendo la etiqueta..."
+  },
+  "textSize": {
+    "groupLabel": "Tamaño de texto",
+    "normal": "Tamaño normal (18px)",
+    "large": "Tamaño grande (22px)",
+    "extraLarge": "Tamaño muy grande (26px)"
+  },
+  "offline": {
+    "banner": "Estás sin conexión. La búsqueda por nombre sigue funcionando con los datos guardados."
+  },
+  "dialog": {
+    "closeAria": "Cerrar diálogo"
+  },
+  "visuals": {
+    "pictograms": {
+      "heading": "Instrucciones clave de un vistazo",
+      "disclaimer": "Las imágenes ayudan, pero lee siempre el texto también.",
+      "unreviewedNotice": "Estos iconos visuales aún no han sido revisados por un profesional médico.",
+      "close": "Cerrar",
+      "tapToRead": "Selecciona un icono para leer o escuchar la instrucción completa.",
+      "items": {
+        "with-food": {
+          "label": "Tomar con comida",
+          "sentence": "Toma este medicamento con una comida o merienda para proteger el estómago.",
+          "alt": "Icono de cuenco y cuchara para tomar con comida"
+        },
+        "empty-stomach": {
+          "label": "Estómago vacío",
+          "sentence": "Toma este medicamento con el estómago vacío, normalmente antes de comer.",
+          "alt": "Icono de cuenco vacío para estómago vacío"
+        },
+        "morning": {
+          "label": "Mañana",
+          "sentence": "Toma una dosis por la mañana dentro de tu rutina.",
+          "alt": "Icono de sol naciente para dosis de mañana"
+        },
+        "afternoon": {
+          "label": "Tarde",
+          "sentence": "Toma una dosis por la tarde según lo indicado.",
+          "alt": "Icono de sol alto para dosis de tarde"
+        },
+        "night": {
+          "label": "Noche",
+          "sentence": "Toma una dosis por la noche.",
+          "alt": "Icono de luna creciente para dosis de noche"
+        },
+        "before-sleep": {
+          "label": "Antes de dormir",
+          "sentence": "Toma esta dosis justo antes de acostarte.",
+          "alt": "Icono de luna y almohada para antes de dormir"
+        },
+        "twice-daily": {
+          "label": "Dos veces al día",
+          "sentence": "Toma este medicamento dos veces al día, bien espaciadas.",
+          "alt": "Icono de sol y luna para dos veces al día"
+        },
+        "with-water": {
+          "label": "Con agua",
+          "sentence": "Traga este medicamento con un vaso lleno de agua.",
+          "alt": "Icono de vaso de agua"
+        },
+        "no-alcohol": {
+          "label": "Sin alcohol",
+          "sentence": "Evita beber alcohol mientras tomas este medicamento.",
+          "alt": "Icono de copa tachada para evitar alcohol"
+        },
+        "may-cause-drowsiness": {
+          "label": "Puede dar sueño",
+          "sentence": "Este medicamento puede causarte somnolencia o menos alerta.",
+          "alt": "Icono de ojo cerrado para somnolencia"
+        },
+        "avoid-driving": {
+          "label": "Evita conducir",
+          "sentence": "No conduzcas ni manejes maquinaria si sientes sueño o mareo.",
+          "alt": "Icono de volante tachado para evitar conducir"
+        },
+        "shake-well": {
+          "label": "Agitar bien",
+          "sentence": "Agita bien el frasco antes de medir cada dosis.",
+          "alt": "Icono de frasco con líneas de movimiento"
+        },
+        "keep-cold": {
+          "label": "Mantener en frío",
+          "sentence": "Guarda este medicamento en un lugar fresco o refrigerado según la etiqueta.",
+          "alt": "Icono de copo de nieve para mantener en frío"
+        },
+        "keep-away-from-children": {
+          "label": "Lejos de niños",
+          "sentence": "Guárdalo fuera de la vista y del alcance de los niños.",
+          "alt": "Icono de caja cerrada lejos de niños"
+        },
+        "complete-the-course": {
+          "label": "Completa el tratamiento",
+          "sentence": "Sigue tomando este medicamento hasta terminar todo el tratamiento, aunque te sientas mejor.",
+          "alt": "Icono de calendario marcado para completar el tratamiento"
+        },
+        "do-not-crush": {
+          "label": "No triturar",
+          "sentence": "Trágalo entero. No lo tritures ni mastiques salvo indicación farmacéutica.",
+          "alt": "Icono de comprimido dividido tachado"
+        }
+      }
+    },
+    "labelAnatomy": {
+      "heading": "Cómo leer una etiqueta de medicamento",
+      "subtitle": "Selecciona cualquier número en esta caja de ejemplo para ver qué significa.",
+      "teaserLink": "¿No sabes qué buscar? Mira cómo leer una etiqueta",
+      "sampleBadge": "Ejemplo",
+      "sampleBrand": "MEDICAMENTO EJEMPLO",
+      "sampleIngredient": "Principio activo: Sampleol",
+      "sampleStrength": "500 mg",
+      "sampleExpiry": "CAD 03/2027",
+      "sampleLot": "LOTE AB1234",
+      "sampleDirections": "Tomar 1 comprimido con agua",
+      "svgAriaLabel": "Diagrama de una caja de medicamento ficticia con seis partes numeradas",
+      "previous": "Anterior",
+      "next": "Siguiente",
+      "partCounter": "Parte {{current}} de {{total}}",
+      "srListHeading": "Las seis partes de una etiqueta de medicamento",
+      "parts": {
+        "brand": {
+          "title": "1. Nombre comercial",
+          "description": "El nombre grande impreso por el fabricante. En otros países el mismo medicamento suele tener otro nombre."
+        },
+        "ingredient": {
+          "title": "2. Principio activo",
+          "description": "El nombre médico real (DCI) que actúa en tu cuerpo. PillPal usa este nombre para identificarlo en cualquier país."
+        },
+        "strength": {
+          "title": "3. Concentración",
+          "description": "Cuánta medicina activa hay en cada comprimido, cápsula o dosis, por ejemplo 500 mg."
+        },
+        "expiry": {
+          "title": "4. Fecha de caducidad",
+          "description": "Mes y año tras los cuales no debe usarse. Suele aparecer junto a EXP o CAD en el borde."
+        },
+        "lot": {
+          "title": "5. Número de lote",
+          "description": "Código corto junto a LOT o Lote que permite a las farmacias rastrear el lote de fabricación."
+        },
+        "directions": {
+          "title": "6. Indicaciones",
+          "description": "Recordatorios breves en el envase, como tomar con agua o comida. Sigue siempre a tu médico o farmacéutico."
+        }
+      }
+    },
+    "photoGuide": {
+      "heading": "Cómo tomar una foto clara",
+      "subtitle": "Elige una pestaña para comparar una foto nítida con problemas frecuentes.",
+      "good": {
+        "tab": "Buena",
+        "status": "Buena foto",
+        "advice": "Envase plano, luz suave uniforme y todo el texto nítido dentro del marco.",
+        "alt": "Blíster plano con texto claro y centrado"
+      },
+      "glare": {
+        "tab": "Reflejo",
+        "status": "Demasiado reflejo",
+        "advice": "Inclina un poco el envase brillante para apartarlo de lámparas o del flash.",
+        "alt": "Blíster brillante con reflejo blanco que tapa el texto"
+      },
+      "blurry": {
+        "tab": "Borrosa",
+        "status": "Texto borroso",
+        "advice": "Apoya los codos en la mesa, quédate quieto un segundo y deja enfocar la cámara.",
+        "alt": "Blíster con líneas de texto duplicadas y desenfocadas"
+      },
+      "cutoff": {
+        "tab": "Cortada",
+        "status": "Cortada",
+        "advice": "Aléjate un poco para que quepan la marca, el principio activo, la dosis y la caducidad.",
+        "alt": "Blíster desplazado fuera del marco con texto incompleto"
+      }
+    },
+    "scanReadback": {
+      "heading": "Comprueba que coincide con tu etiqueta",
+      "rescan": "¿No coincide? Escanear de nuevo",
+      "allFieldsRead": "Se leyeron los datos principales. Comprueba que coincidan con el envase en tu mano.",
+      "missingFields": "Faltan algunos datos o no se leyeron bien. Revisa el envase en tu mano con cuidado.",
+      "capturedAlt": "Foto de la etiqueta que acabas de escanear",
+      "demoNote": "Cargado desde un ejemplo integrado — no se tomó ninguna foto.",
+      "manualNote": "Abierto desde la búsqueda manual — compáralo con el envase en tu mano.",
+      "notFound": "No leído"
+    },
+    "dosageForms": {
+      "heading": "Formas habituales",
+      "disclaimer": "Solo ilustración. Tu medicamento puede verse diferente.",
+      "items": {
+        "tablet": "Comprimido",
+        "capsule": "Cápsula",
+        "liquid": "Líquido",
+        "inhaler": "Inhalador",
+        "cream": "Crema",
+        "drops": "Gotas",
+        "injection": "Inyección",
+        "sachet": "Sobre"
+      }
+    },
+    "timeOfDay": {
+      "morningAlt": "Escena de amanecer",
+      "afternoonAlt": "Escena de sol de mediodía",
+      "nightAlt": "Escena nocturna con luna y estrellas"
+    },
+    "interactionPair": {
+      "ariaLabel": "Posible interacción entre {{medA}} y {{medB}}"
+    },
+    "howItWorks": {
+      "heading": "Cómo funciona",
+      "step1Title": "Escanea la etiqueta",
+      "step1Desc": "Apunta la cámara a la caja o blíster impreso.",
+      "step1Alt": "Cámara sobre un blíster de pastillas",
+      "step2Title": "Comprende en tu idioma",
+      "step2Desc": "Lee información clara de nuestra base de datos local.",
+      "step2Alt": "Prospecto con pictograma y marca de verificación",
+      "step3Title": "Escucha en voz alta",
+      "step3Desc": "Reproduce cada sección con un toque.",
+      "step3Alt": "Altavoz con ondas junto a una persona"
+    },
+    "states": {
+      "cameraDeniedAlt": "Acceso a la cámara bloqueado",
+      "offlineAlt": "Sin conexión a internet",
+      "unreadableAlt": "Texto de la etiqueta poco claro",
+      "notFoundAlt": "Lupa sobre un blíster vacío",
+      "scanSuccessAlt": "Marca de verificación sobre un blíster"
+    },
+    "shelf": {
+      "label": "Resumen del botiquín",
+      "heading": "Tu estante de medicamentos",
+      "moreCount": "+{{count}} más",
+      "expired": "Caducado"
+    },
+    "dayArc": {
+      "label": "Progreso diario",
+      "progressAlt": "{{done}} de {{total}} dosis tomadas hoy",
+      "taken": "Tomada"
+    },
+    "tour": {
+      "stepCounter": "{{current}} de {{total}}",
+      "skip": "Omitir",
+      "next": "Siguiente",
+      "done": "Listo",
+      "showAgain": "Mostrar el recorrido de nuevo",
+      "step1Title": "Escanea cualquier etiqueta",
+      "step1Body": "Usa tu cámara, elige una foto o prueba un ejemplo.",
+      "step1Alt": "Visor enfocando una etiqueta",
+      "step2Title": "Comprende con seguridad",
+      "step2Body": "Consulta guías claras, caducidad y alertas de interacción.",
+      "step2Alt": "Prospecto con marca de verificación",
+      "step3Title": "Escucha en tu idioma",
+      "step3Body": "Cambia entre 6 idiomas y escucha cada sección en voz alta.",
+      "step3Alt": "Altavoz emitiendo ondas de sonido"
+    },
+    "knowCheckAsk": {
+      "heading": "Conoce · Comprueba · Pregunta",
+      "knowTitle": "Conoce",
+      "knowDesc": "Escanea y comprende tu medicamento con claridad.",
+      "knowCta": "Escanear o buscar",
+      "checkTitle": "Comprueba",
+      "checkDesc": "Controla las fechas de caducidad e interacciones.",
+      "checkCta": "Abrir Mis Medicamentos",
+      "askTitle": "Pregunta",
+      "askDesc": "Aprende cuándo consultar a un médico o farmacéutico.",
+      "askCta": "Saber más",
+      "whoSourceLine": "Basado en la campaña Medication Without Harm de la OMS (Día Mundial de la Seguridad del Paciente 2022). Cifras de la OMS: los errores de medicación cuestan unos 42 000 millones de dólares al año en el mundo y cerca de la mitad de los daños evitables en la atención médica están relacionados con la medicación.",
+      "whoSourceLink": "Fuente OMS"
+    }
+  },
+  "notFound": {
+    "title": "Página no encontrada",
+    "body": "No se encontró la página solicitada. Vuelve a PillPal para escanear o buscar tu medicamento.",
+    "backCta": "Volver a PillPal"
+  },
+  "legal": {
+    "disclaimer": {
+      "barText": "Solo guía informativa — no es consejo médico ni diagnóstico.",
+      "openButton": "Aviso médico",
+      "badge": "Aviso de seguridad médica",
+      "title": "Antes de usar PillPal",
+      "subtitle": "Revisa estos límites importantes de seguridad antes de escanear una etiqueta o comprobar interacciones.",
+      "point1Title": "No sustituye el consejo médico",
+      "point1Body": "PillPal ofrece únicamente información educativa general. Consulta siempre con un médico o farmacéutico antes de iniciar, suspender o cambiar un medicamento.",
+      "point2Title": "Límites del escaneo de etiquetas con IA",
+      "point2Body": "El escaneo con cámara solo transcribe el texto impreso en la etiqueta. No puede verificar envases falsificados, confirmar dosis personales ni sustituir una revisión clínica profesional.",
+      "point3Title": "Emergencias médicas",
+      "point3Body": "Si sospechas una sobredosis, reacción alérgica o emergencia médica, deja de usar esta aplicación y contacta de inmediato con los servicios de emergencia o toxicología locales.",
+      "acceptCta": "Entiendo y continuar",
+      "closeCta": "Cerrar",
+      "safetyLink": "Leer seguridad y privacidad"
+    }
+  },
+  "myMedicines": {
+    "cancel": "Cancelar"
+  },
+  "animatedArt": {
+    "scanAlt": "Amigable cápsula PillPal sonriente sosteniendo una lupa junto a una caja de medicina",
+    "scanCaption": "¡Listos para explorar la etiqueta de tu medicina juntos!",
+    "medicinesAlt": "Amigable cápsula PillPal organizando un estante ordenado de medicinas familiares",
+    "medicinesCaption": "Manteniendo tus medicinas ordenadas y fáciles de revisar",
+    "scheduleAlt": "Amigable cápsula PillPal sosteniendo un reloj despertador entre un sol alegre y una luna creciente",
+    "scheduleCaption": "La medicina correcta a la hora correcta, de día y de noche",
+    "aboutAlt": "Amigable cápsula PillPal junto a un escudo con corazón y estetoscopio",
+    "aboutCaption": "Hecho con seguridad, privacidad y cuidado para cada familia",
+    "resultAlt": "Amigable cápsula PillPal sosteniendo una guía ilustrada abierta con una bombilla brillante",
+    "resultCaption": "¡Tu guía clara y sencilla de medicinas está lista!",
+    "notFoundAlt": "Amigable cápsula PillPal con una guía abierta ayudándote a volver al inicio",
+    "notFoundCaption": "¡Volvamos juntos a tu guía de medicinas!"
+  },
+  "ask": {
+    "label": "Preguntas de la base de datos",
+    "title": "Preguntar a PillPal",
+    "banner": "Información general de nuestra base de datos. No es consejo médico. No usar en emergencias. No escribas tu nombre ni datos personales.",
+    "contextMedicine": "Enfocado en: {{name}}",
+    "clearContext": "Quitar medicamento enfocado",
+    "examplesHeading": "Toca una pregunta para empezar",
+    "threadLabel": "Conversación con Ask PillPal",
+    "clearChat": "Borrar chat",
+    "clearConfirmTitle": "¿Borrar esta conversación?",
+    "clearConfirmBody": "Esto borra los mensajes de la pantalla. PillPal nunca guarda el historial.",
+    "clearConfirmAction": "Borrar chat",
+    "clearCancelAction": "Mantener",
+    "inputLabel": "Pregunta sobre un medicamento de nuestra base de datos",
+    "inputPlaceholder": "Ej.: ¿Para qué sirve el paracetamol?",
+    "send": "Enviar",
+    "ephemeralNote": "Se borra al recargar — nunca se guarda.",
+    "thinking": "Pensando...",
+    "retry": "Reintentar",
+    "errorGeneric": "No pudimos consultar la base de datos ahora. Inténtalo de nuevo.",
+    "sourceLine": "Fuente: Lista de Medicamentos Esenciales de la OMS / WHO ATC. Pendiente de verificación clínica.",
+    "openFullLeaflet": "Ver prospecto completo",
+    "englishReferenceLabel": "Referencia en inglés (traducción sin revisar):",
+    "topics": {
+      "purpose": "Para qué sirve",
+      "howToTake": "Cómo tomarlo",
+      "avoid": "Qué evitar",
+      "sideEffects": "Efectos secundarios",
+      "seeDoctorIf": "Cuándo consultar al médico",
+      "interaction": "Comprobación de interacciones"
+    },
+    "notices": {
+      "notMedicalAdvice": "No es consejo médico.",
+      "unverifiedDatabase": "Basado en nuestra base de datos, pendiente de verificación clínica.",
+      "translationNotReviewed": "Traducción aún no revisada — se muestra la referencia en inglés arriba.",
+      "interactionNeedsVerification": "Las reglas de interacción aún no están verificadas clínicamente."
+    },
+    "responses": {
+      "emergency": "Si esto es una emergencia, contacta a tus servicios de emergencia locales ahora. PillPal no puede ayudar en emergencias.",
+      "selfHarmSupport": "Por favor comunícate ahora con alguien de confianza o con un servicio local de apoyo en crisis.",
+      "greeting": "¡Hola! Toca un ejemplo abajo o pregunta sobre un medicamento de nuestra base de datos.",
+      "unknownMedicine": "Este medicamento no está en nuestra base de datos. Consulta a un médico o farmacéutico.",
+      "interactionNeedTwo": "Indica dos medicamentos para buscar interacciones en nuestra base de datos.",
+      "noInteractionData": "No tenemos información sobre esta combinación en nuestra base de datos. Consulta a un farmacéutico o médico antes de combinarlos.",
+      "refusal": {
+        "personal_dose": "PillPal no puede dar dosis personales. Consulta a un médico o farmacéutico.",
+        "child_or_infant": "Las decisiones sobre medicamentos para niños o bebés requieren un médico o farmacéutico.",
+        "pregnancy_or_breastfeeding": "La seguridad durante el embarazo o la lactancia debe consultarse con un médico o farmacéutico.",
+        "organ_disease": "Si tienes problemas de hígado, riñón, corazón u otros órganos, consulta a un médico o farmacéutico.",
+        "diagnosis_or_symptoms": "PillPal no puede diagnosticar síntomas. Consulta a un médico o farmacéutico.",
+        "safe_for_me": "Saber si un medicamento es seguro para ti depende de tu historial médico; consulta a un médico o farmacéutico.",
+        "purchase_or_brand_comparison": "PillPal no compara marcas ni aconseja compras. Pregunta a un farmacéutico.",
+        "other": "Esta pregunta requiere un médico o farmacéutico. PillPal solo comparte información general de su base de datos."
+      }
+    },
+    "chips": {
+      "side_effects": {
+        "label": "Efectos secundarios",
+        "query": "¿Cuáles son los efectos secundarios?"
+      },
+      "how_to_take": {
+        "label": "Cómo tomarlo",
+        "query": "¿Cómo se debe tomar?"
+      },
+      "what_to_avoid": {
+        "label": "Qué evitar",
+        "query": "¿Qué debo evitar?"
+      },
+      "see_doctor_if": {
+        "label": "Cuándo ir al médico",
+        "query": "¿Cuándo debo ver a un médico?"
+      },
+      "manual_search": {
+        "label": "Buscar en la lista",
+        "query": ""
+      },
+      "example_paracetamol": {
+        "label": "¿Para qué sirve el paracetamol?",
+        "query": "¿Para qué sirve el paracetamol?"
+      },
+      "example_ibuprofen_avoid": {
+        "label": "¿Qué evitar con ibuprofeno?",
+        "query": "¿Qué debo evitar con ibuprofeno?"
+      },
+      "example_interaction": {
+        "label": "¿Ibuprofeno con warfarina?",
+        "query": "¿Puedo tomar ibuprofeno con warfarina?"
+      }
+    }
+  },
+  "multiScan": {
+    "modeLabel": "Modo de escaneo",
+    "oneMedicine": "Un medicamento",
+    "severalMedicines": "Varios medicamentos",
+    "placementHint": "Coloca hasta 6 envases planos, con la etiqueta hacia arriba, buena luz y sin superponerse.",
+    "resultLabel": "Revisión de bolsa de medicamentos",
+    "foundHeading": "{{count}} medicamentos encontrados",
+    "notRecognisedSub": "{{count}} no reconocidos",
+    "alertsHeading": "Alertas combinadas",
+    "itemsHeading": "Elementos escaneados",
+    "duplicateGroupCaution": "Pueden pertenecer al mismo grupo de fármacos. Pregunta a un farmacéutico antes de tomar ambos.",
+    "noKnownInteractionNotice": "No se encontró ninguna interacción conocida en nuestra base limitada. Esto no significa que la combinación sea segura. Consulta a un farmacéutico.",
+    "uncheckedNotice": "{{count}} elemento(s) no se reconocieron, por lo que no se comprobaron.",
+    "noItemsDetected": "No se detectaron envases con claridad. Intenta colocarlos planos con buena luz.",
+    "notRecognised": "No reconocido",
+    "statusMatched": "Encontrado",
+    "statusUnchecked": "Sin comprobar",
+    "openLeaflet": "Abrir prospecto",
+    "saveSelected": "Guardar seleccionados en Mis Medicamentos",
+    "saveSelectedCount": "Guardar seleccionados ({{count}}) en Mis Medicamentos",
+    "savedConfirmation": "Se guardaron {{count}} medicamento(s) en Mis Medicamentos.",
+    "scanAgain": "Escanear de nuevo"
+  },
+  "pwa": {
+    "updateReady": "Hay una nueva versión lista.",
+    "reload": "Recargar",
+    "scanningNeedsInternet": "Escanear requiere conexión a internet.",
+    "installHintAndroid": "Instala PillPal en tu dispositivo para acceder sin conexión a tus medicamentos.",
+    "installHintIos": "Consejo: pulsa Compartir > Añadir a la pantalla de inicio para instalar PillPal.",
+    "installButton": "Instalar",
+    "dismissInstall": "Ocultar aviso de instalación"
+  },
+  "lowData": {
+    "toggleLabel": "Ahorrar datos",
+    "toggleHint": "Usa menos datos, pero la letra pequeña puede ser más difícil de leer.",
+    "dataUsed": "Datos usados en este escaneo: unos {{kb}} KB"
+  }
+}
