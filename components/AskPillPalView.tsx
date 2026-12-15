@@ -84,6 +84,7 @@ export default function AskPillPalView({
   const [clearOpen, setClearOpen] = useState(false);
   const logEndRef = useRef<HTMLDivElement | null>(null);
   const abortRef = useRef<AbortController | null>(null);
+  const turnSeqRef = useRef(0);
 
   useEffect(() => {
     logEndRef.current?.scrollIntoView({
@@ -102,7 +103,7 @@ export default function AskPillPalView({
     const clean = rawText.trim().slice(0, CHAT_MESSAGE_MAX_LENGTH);
     if (!clean || isSending) return;
 
-    const userTurnId = `user-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`;
+    const userTurnId = `user-${++turnSeqRef.current}`;
     const userTurn: AskChatTurn = {
       id: userTurnId,
       role: 'user',
@@ -130,7 +131,7 @@ export default function AskPillPalView({
       onTurnsChange((prev) => [
         ...prev,
         {
-          id: `assistant-${Date.now()}-${Math.random().toString(36).slice(2, 7)}`,
+          id: `assistant-${++turnSeqRef.current}`,
           role: 'assistant',
           response,
         },
